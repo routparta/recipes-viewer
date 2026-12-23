@@ -12,7 +12,8 @@ const app = initializeApp(firebaseConfig);
 const db = getFirestore(app);
 const recipeGrid = document.querySelector("#recipe-grid");
 const status = document.querySelector("#status");
-const searchInput = document.querySelector("#search-input");
+const titleSearchInput = document.querySelector("#title-search-input");
+const fulltextSearchInput = document.querySelector("#fulltext-search-input");
 const categorySelect = document.querySelector("#category-select");
 const resultCount = document.querySelector("#result-count");
 const exportButton = document.querySelector("#export-button");
@@ -103,11 +104,13 @@ function setStatus(message, isError = false, loading = false) {
 }
 
 function renderRecipes() {
-  const query = normalize(searchInput.value.trim());
+  const titleQuery = normalize(titleSearchInput.value.trim());
+  const fulltextQuery = normalize(fulltextSearchInput.value.trim());
   const category = categorySelect.value;
   const filtered = recipes.filter(({ id, data }) => (
     (!category || data.general?.category === category)
-    && (!query || recipeText(data).includes(query))
+    && (!titleQuery || normalize(data.title).includes(titleQuery))
+    && (!fulltextQuery || recipeText(data).includes(fulltextQuery))
   ));
 
   resultCount.textContent = `${filtered.length} ${filtered.length === 1 ? "recept" : "receptů"}`;
@@ -234,7 +237,8 @@ async function exportRecipes() {
   }
 }
 
-searchInput.addEventListener("input", renderRecipes);
+titleSearchInput.addEventListener("input", renderRecipes);
+fulltextSearchInput.addEventListener("input", renderRecipes);
 categorySelect.addEventListener("change", renderRecipes);
 exportButton.addEventListener("click", exportRecipes);
 document.querySelector("#close-dialog").addEventListener("click", () => recipeDialog.close());

@@ -35,14 +35,14 @@ button { cursor: pointer; }
 }
 
 .brand {
+  margin: 0;
   color: #283322;
   font-family: "Playfair Display", serif;
   font-size: 1.65rem;
   font-weight: 700;
-  text-decoration: none;
 }
 
-.brand span { color: #b7794d; }
+.brand a { color: inherit; text-decoration: none; }
 
 .button {
   min-height: 42px;
@@ -53,17 +53,24 @@ button { cursor: pointer; }
   font-weight: 600;
 }
 
-.button-outline { color: var(--green); background: transparent; }
-.button-outline:hover:not(:disabled) { color: white; background: var(--green); }
 .button:disabled { cursor: not-allowed; opacity: .48; }
+.button-export {
+  position: fixed;
+  z-index: 5;
+  right: max(5vw, calc((100vw - 1200px) / 2));
+  bottom: 24px;
+  color: white;
+  background: var(--green);
+  box-shadow: 0 4px 16px #20251b35;
+}
+.button-export:hover:not(:disabled) { background: #405437; }
 
 main {
   width: min(1120px, 90%);
   margin: 0 auto;
-  padding: 65px 0 90px;
+  padding: 50px 0 110px;
 }
 
-.intro { margin-bottom: 35px; text-align: center; }
 .eyebrow {
   margin: 0 0 10px;
   color: var(--green);
@@ -74,12 +81,10 @@ main {
 }
 
 h1, h2, h3 { font-family: "Playfair Display", serif; }
-h1 { margin: 0; font-size: clamp(2.2rem, 5vw, 3.35rem); font-weight: 600; letter-spacing: -.035em; }
-.intro-copy { margin: 12px 0 0; color: var(--muted); font-size: 1rem; }
 
 .controls {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 230px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
   margin-bottom: 25px;
 }
@@ -170,7 +175,7 @@ h1 { margin: 0; font-size: clamp(2.2rem, 5vw, 3.35rem); font-weight: 600; letter
 .recipe-source { margin-top: 20px; color: var(--muted); font-size: .85rem; overflow-wrap: anywhere; }
 
 @media (max-width: 760px) {
-  main { padding-top: 48px; }
+  main { padding-top: 38px; }
   .recipe-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
   .card-image { height: 175px; }
 }
@@ -179,9 +184,8 @@ h1 { margin: 0; font-size: clamp(2.2rem, 5vw, 3.35rem); font-weight: 600; letter
   .site-header { height: 66px; padding: 0 5%; }
   .brand { font-size: 1.45rem; }
   .button { min-height: 39px; padding: 0 12px; }
-  main { width: 90%; padding-top: 40px; }
-  .intro { margin-bottom: 26px; }
-  .intro-copy { font-size: .92rem; }
+  .button-export { right: 5%; bottom: 16px; }
+  main { width: 90%; padding-top: 30px; }
   .controls { grid-template-columns: 1fr; }
   .recipe-grid { grid-template-columns: 1fr; }
   .card-image { height: 210px; }

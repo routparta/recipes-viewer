@@ -4,29 +4,25 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f3eb">
-    <title>Recepty</title>
+    <title>Kuchařka Aleny Urbanové</title>
     <link rel="stylesheet" href="./styles.css">
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="./" aria-label="Recepty – úvodní stránka">Recepty<span>.</span></a>
-      <button id="export-button" class="button button-outline" type="button" disabled>
-        Exportovat vše
-      </button>
+      <h1 class="brand"><a href="./">Kuchařka Aleny Urbanové</a></h1>
     </header>
 
     <main>
-      <section class="intro" aria-labelledby="page-title">
-        <p class="eyebrow">Vaše kuchařka</p>
-        <h1 id="page-title">Co dnes uvaříme?</h1>
-        <p class="intro-copy">Všechny oblíbené recepty na jednom místě.</p>
-      </section>
-
       <section class="controls" aria-label="Hledání a filtrování receptů">
         <label class="search">
-          <span class="sr-only">Hledat v receptech</span>
+          <span class="sr-only">Filtrovat podle názvu receptu</span>
           <span class="search-icon" aria-hidden="true">⌕</span>
-          <input id="search-input" type="search" placeholder="Hledat recept, surovinu…" autocomplete="off">
+          <input id="title-search-input" type="search" placeholder="Filtrovat podle názvu…" autocomplete="off">
+        </label>
+        <label class="search">
+          <span class="sr-only">Fulltextové hledání v receptech</span>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="fulltext-search-input" type="search" placeholder="Hledat surovinu, postup…" autocomplete="off">
         </label>
         <label class="category-select">
           <span class="sr-only">Filtrovat podle kategorie</span>
@@ -43,6 +39,10 @@
         <span>Načítám recepty…</span>
       </section>
     </main>
+
+    <button id="export-button" class="button button-export" type="button" disabled>
+      Exportovat vše
+    </button>
 
     <dialog id="recipe-dialog" class="recipe-dialog" aria-labelledby="dialog-title">
       <button id="close-dialog" class="close-button" type="button" aria-label="Zavřít recept">×</button>
