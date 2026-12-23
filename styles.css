@@ -165,21 +165,22 @@ h1, h2, h3 { font-family: "Playfair Display", serif; }
 .recipe-back-link {
   position: absolute;
   top: clamp(24px, 5vw, 56px);
-  left: 18px;
+  left: clamp(0px, calc(5vw - 24px), 18px);
   transform: translateY(6px);
   display: flex;
-  width: 18px;
-  height: 40px;
+  width: clamp(24px, 3vw, 32px);
+  height: clamp(24px, 3vw, 32px);
   align-items: center;
   justify-content: center;
   padding: 0;
-  border: 0;
+  border: 1px solid #deded3;
+  border-radius: 50%;
   color: var(--green);
   background: transparent;
-  font-size: 1.4rem;
+  font-size: 1.15rem;
   line-height: 1;
 }
-.recipe-back-link:hover { color: #405437; }
+.recipe-back-link:hover { color: white; border-color: var(--green); background: var(--green); }
 .recipe-heading {
   display: grid;
   grid-template-columns: minmax(0, 1fr) clamp(100px, 30vw, 220px);

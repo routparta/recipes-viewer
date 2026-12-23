@@ -188,7 +188,7 @@ function renderRecipeDetail(id) {
   ].filter(Boolean);
 
   recipeDetail.innerHTML = `
-    <button id="recipe-back-button" class="recipe-back-link" type="button" aria-label="Zpět na recepty">⇐</button>
+    <button id="recipe-back-button" class="recipe-back-link" type="button" aria-label="Zpět na recepty">←</button>
     <div class="recipe-heading">
       <h2 id="recipe-page-title">${escapeHtml(recipe.title || id)}</h2>
       <span class="recipe-heading-image"></span>
