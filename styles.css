@@ -1,0 +1,188 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap");
+
+:root {
+  color-scheme: light;
+  font-family: "DM Sans", sans-serif;
+  color: #25291f;
+  background: #f6f3eb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --green: #526647;
+  --muted: #77796e;
+  --paper: #fffefa;
+  --line: #e7e4da;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+
+.site-header {
+  height: 76px;
+  padding: 0 max(5vw, calc((100vw - 1200px) / 2));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  background: rgba(255, 254, 250, .72);
+}
+
+.brand {
+  color: #283322;
+  font-family: "Playfair Display", serif;
+  font-size: 1.65rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand span { color: #b7794d; }
+
+.button {
+  min-height: 42px;
+  padding: 0 17px;
+  border: 1px solid var(--green);
+  border-radius: 7px;
+  font-size: .88rem;
+  font-weight: 600;
+}
+
+.button-outline { color: var(--green); background: transparent; }
+.button-outline:hover:not(:disabled) { color: white; background: var(--green); }
+.button:disabled { cursor: not-allowed; opacity: .48; }
+
+main {
+  width: min(1120px, 90%);
+  margin: 0 auto;
+  padding: 65px 0 90px;
+}
+
+.intro { margin-bottom: 35px; text-align: center; }
+.eyebrow {
+  margin: 0 0 10px;
+  color: var(--green);
+  font-size: .73rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+h1, h2, h3 { font-family: "Playfair Display", serif; }
+h1 { margin: 0; font-size: clamp(2.2rem, 5vw, 3.35rem); font-weight: 600; letter-spacing: -.035em; }
+.intro-copy { margin: 12px 0 0; color: var(--muted); font-size: 1rem; }
+
+.controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 230px;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.search, .category-select { position: relative; }
+.search input, .category-select select {
+  width: 100%;
+  height: 50px;
+  border: 1px solid #deded3;
+  border-radius: 7px;
+  outline: none;
+  color: #30342b;
+  background: var(--paper);
+}
+
+.search input { padding: 0 16px 0 45px; }
+.search input:focus, .category-select select:focus { border-color: var(--green); box-shadow: 0 0 0 3px #5266471a; }
+.search input::placeholder { color: #999a91; }
+.search-icon { position: absolute; z-index: 1; top: 9px; left: 16px; color: #77796e; font-size: 1.7rem; }
+.category-select select { padding: 0 35px 0 14px; cursor: pointer; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.result-count { margin: 0 0 14px; color: var(--muted); font-size: .83rem; }
+
+.recipe-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.recipe-card {
+  min-width: 0;
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  text-align: left;
+  color: inherit;
+  background: var(--paper);
+  box-shadow: 0 3px 12px #292d2010;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.recipe-card:hover { transform: translateY(-3px); box-shadow: 0 9px 22px #292d201a; }
+.card-image { display: flex; width: 100%; height: 205px; align-items: center; justify-content: center; overflow: hidden; background: #e8e9de; }
+.card-image img { width: 100%; height: 100%; object-fit: cover; }
+.tile-placeholder {
+  width: 100%;
+  height: 100%;
+  padding: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #526647;
+  font-family: "Playfair Display", serif;
+  font-size: 1.45rem;
+  text-align: center;
+  background: radial-gradient(ellipse at 75% 15%, #f5eedb 0, transparent 48%), #e6e9dc;
+}
+
+.card-content { display: flex; min-height: 100px; flex-direction: column; justify-content: center; gap: 7px; padding: 15px 17px; }
+.card-category { color: var(--green); font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.card-title { font-family: "Playfair Display", serif; font-size: 1.2rem; line-height: 1.35; }
+
+.status { display: flex; min-height: 80px; align-items: center; justify-content: center; gap: 10px; color: var(--muted); text-align: center; }
+.status[hidden] { display: none; }
+.status-error { color: #a34432; }
+.loader { width: 17px; height: 17px; border: 2px solid #d5dacd; border-top-color: var(--green); border-radius: 50%; animation: spin .8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.recipe-dialog {
+  position: fixed;
+  width: min(720px, calc(100% - 28px));
+  max-width: none;
+  max-height: min(88vh, 900px);
+  padding: 50px clamp(23px, 6vw, 64px);
+  border: 0;
+  border-radius: 12px;
+  color: #30342b;
+  background: var(--paper);
+  box-shadow: 0 18px 70px #171a1680;
+}
+
+.recipe-dialog::backdrop { background: #192017a6; backdrop-filter: blur(3px); }
+.close-button { position: absolute; top: 12px; right: 18px; width: 38px; height: 38px; border: 0; color: #66695e; background: transparent; font-size: 2rem; }
+.recipe-detail h2 { margin: 0; padding-right: 20px; font-size: clamp(1.9rem, 5vw, 2.7rem); line-height: 1.2; }
+.recipe-meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 13px 0 28px; color: var(--muted); font-size: .9rem; }
+.recipe-meta span { color: #c3bcae; }
+.recipe-section { padding: 20px 0; border-top: 1px solid var(--line); }
+.recipe-section h3 { margin: 0 0 13px; font-size: 1.4rem; }
+.recipe-section h4 { margin: 17px 0 8px; color: var(--green); font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
+.recipe-section ul, .recipe-section ol { margin: 0; padding-left: 22px; }
+.recipe-section li { padding: 0 0 7px 3px; line-height: 1.6; }
+.recipe-source { margin-top: 20px; color: var(--muted); font-size: .85rem; overflow-wrap: anywhere; }
+
+@media (max-width: 760px) {
+  main { padding-top: 48px; }
+  .recipe-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .card-image { height: 175px; }
+}
+
+@media (max-width: 520px) {
+  .site-header { height: 66px; padding: 0 5%; }
+  .brand { font-size: 1.45rem; }
+  .button { min-height: 39px; padding: 0 12px; }
+  main { width: 90%; padding-top: 40px; }
+  .intro { margin-bottom: 26px; }
+  .intro-copy { font-size: .92rem; }
+  .controls { grid-template-columns: 1fr; }
+  .recipe-grid { grid-template-columns: 1fr; }
+  .card-image { height: 210px; }
+}
