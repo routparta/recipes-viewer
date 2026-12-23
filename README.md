@@ -1,8 +1,9 @@
 # Recepty
 
 A simple Czech recipe browser backed only by Firebase Cloud Firestore.
-The app supports title/ingredient/step search, category filtering, recipe detail
-dialogs, matching image tiles, and ZIP export.
+The app supports title/ingredient/step search, category filtering, shareable
+recipe detail pages with browser-back navigation, matching image tiles, and ZIP
+export. Recipe links use the `#recipe/<document-id>` URL fragment.
 
 ## Firebase setup
 

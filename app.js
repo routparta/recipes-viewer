@@ -11,14 +11,17 @@ import { firebaseConfig } from "./firebase-config.js";
 const app = initializeApp(firebaseConfig);
 const db = getFirestore(app);
 const recipeGrid = document.querySelector("#recipe-grid");
+const recipeListView = document.querySelector("#recipe-list-view");
+const recipePage = document.querySelector("#recipe-page");
+const backToRecipesButton = document.querySelector("#back-to-recipes");
 const status = document.querySelector("#status");
 const titleSearchInput = document.querySelector("#title-search-input");
 const fulltextSearchInput = document.querySelector("#fulltext-search-input");
 const categorySelect = document.querySelector("#category-select");
 const resultCount = document.querySelector("#result-count");
 const exportButton = document.querySelector("#export-button");
-const recipeDialog = document.querySelector("#recipe-dialog");
 const recipeDetail = document.querySelector("#recipe-detail");
+const siteTitle = "Kuchařka Aleny Urbanové";
 const recipes = [];
 const imageCache = new Map();
 const imageContentTypes = new Set(["image/avif", "image/gif", "image/jpeg", "image/png", "image/webp"]);
@@ -116,18 +119,15 @@ function renderRecipes() {
   resultCount.textContent = `${filtered.length} ${filtered.length === 1 ? "recept" : "receptů"}`;
   recipeGrid.innerHTML = filtered.map(({ id, data }) => {
     return `
-      <button class="recipe-card" type="button" data-recipe-id="${escapeHtml(id)}" aria-label="Otevřít recept ${escapeHtml(data.title || id)}">
+      <a class="recipe-card" href="#recipe/${escapeHtml(encodeURIComponent(id))}" aria-label="Otevřít recept ${escapeHtml(data.title || id)}">
         <span class="card-image" data-recipe-id="${escapeHtml(id)}"><span class="tile-placeholder">${escapeHtml(data.title || id)}</span></span>
         <span class="card-content">
           <span class="card-category">${escapeHtml(data.general?.category || "Bez kategorie")}</span>
           <span class="card-title">${escapeHtml(data.title || id)}</span>
         </span>
-      </button>`;
+      </a>`;
   }).join("");
 
-  recipeGrid.querySelectorAll(".recipe-card").forEach((card) => {
-    card.addEventListener("click", () => openRecipe(card.dataset.recipeId));
-  });
   recipeGrid.querySelectorAll(".card-image[data-recipe-id]").forEach((element) => {
     if (imageObserver) imageObserver.observe(element);
     else loadTileImage(element);
@@ -138,9 +138,23 @@ function renderRecipes() {
   else setStatus("");
 }
 
-function openRecipe(id) {
+function currentRecipeId() {
+  const match = window.location.hash.match(/^#recipe\/(.+)$/);
+  if (!match) return null;
+  try {
+    return decodeURIComponent(match[1]);
+  } catch {
+    return null;
+  }
+}
+
+function renderRecipeDetail(id) {
   const recipe = recipes.find((item) => item.id === id)?.data;
-  if (!recipe) return;
+  if (!recipe) {
+    recipeDetail.innerHTML = '<h2 id="recipe-page-title">Recept nebyl nalezen</h2>';
+    document.title = siteTitle;
+    return;
+  }
 
   const general = recipe.general ?? {};
   const meta = [
@@ -152,7 +166,7 @@ function openRecipe(id) {
 
   recipeDetail.innerHTML = `
     <p class="eyebrow">${escapeHtml(general.category || "Recept")}</p>
-    <h2 id="dialog-title">${escapeHtml(recipe.title || id)}</h2>
+    <h2 id="recipe-page-title">${escapeHtml(recipe.title || id)}</h2>
     ${meta.length ? `<p class="recipe-meta">${meta.map(escapeHtml).join(" <span>·</span> ")}</p>` : ""}
     ${(recipe.sections ?? []).map((section, index) => `
       <section class="recipe-section">
@@ -165,7 +179,47 @@ function openRecipe(id) {
           <ol>${section.steps.map((step) => `<li>${escapeHtml(step)}</li>`).join("")}</ol>` : ""}
       </section>`).join("")}
     ${recipe.source ? `<p class="recipe-source">Zdroj: ${escapeHtml(recipe.source)}</p>` : ""}`;
-  recipeDialog.showModal();
+  document.title = `${recipe.title || id} | ${siteTitle}`;
+}
+
+function renderCurrentPage() {
+  const recipeId = currentRecipeId();
+  const showingRecipe = recipeId !== null;
+  recipeListView.hidden = showingRecipe;
+  recipePage.hidden = !showingRecipe;
+  document.title = siteTitle;
+  if (showingRecipe) renderRecipeDetail(recipeId);
+}
+
+function handleRecipeCardClick(event) {
+  if (!(event.target instanceof Element)) return;
+  const card = event.target.closest("a.recipe-card");
+  if (!card || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  history.replaceState(
+    { ...history.state, recipeListScrollY: window.scrollY },
+    "",
+    window.location.href,
+  );
+  history.pushState({ fromRecipeList: true }, "", card.href);
+  renderCurrentPage();
+  window.scrollTo(0, 0);
+}
+
+function handleHistoryChange(event) {
+  renderCurrentPage();
+  if (currentRecipeId()) window.scrollTo(0, 0);
+  else window.scrollTo(0, event.state?.recipeListScrollY ?? 0);
+}
+
+function backToRecipes() {
+  if (history.state?.fromRecipeList) {
+    history.back();
+    return;
+  }
+  history.replaceState(null, "", `${window.location.pathname}${window.location.search}`);
+  renderCurrentPage();
+  window.scrollTo(0, 0);
 }
 
 async function loadRecipes() {
@@ -190,6 +244,7 @@ async function loadRecipes() {
     exportButton.disabled = recipes.length === 0;
     renderRecipes();
     if (recipes.length === 0) setStatus("Zatím tu nejsou žádné recepty.");
+    renderCurrentPage();
   } catch (error) {
     console.error("Could not load recipes:", error);
     setStatus("Recepty se nepodařilo načíst. Zkontrolujte připojení a pravidla Firebase.", true);
@@ -241,10 +296,9 @@ titleSearchInput.addEventListener("input", renderRecipes);
 fulltextSearchInput.addEventListener("input", renderRecipes);
 categorySelect.addEventListener("change", renderRecipes);
 exportButton.addEventListener("click", exportRecipes);
-document.querySelector("#close-dialog").addEventListener("click", () => recipeDialog.close());
-recipeDialog.addEventListener("click", (event) => {
-  if (event.target === recipeDialog) recipeDialog.close();
-});
+recipeGrid.addEventListener("click", handleRecipeCardClick);
+backToRecipesButton.addEventListener("click", backToRecipes);
+window.addEventListener("popstate", handleHistoryChange);
 
 const imageObserver = "IntersectionObserver" in window
   ? new IntersectionObserver((entries, observer) => {
