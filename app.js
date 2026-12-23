@@ -11,17 +11,22 @@ import { firebaseConfig } from "./firebase-config.js";
 const app = initializeApp(firebaseConfig);
 const db = getFirestore(app);
 const recipeGrid = document.querySelector("#recipe-grid");
+const recipeListView = document.querySelector("#recipe-list-view");
+const recipePage = document.querySelector("#recipe-page");
+const recipeDetail = document.querySelector("#recipe-detail");
 const status = document.querySelector("#status");
-const searchInput = document.querySelector("#search-input");
+const titleSearchInput = document.querySelector("#title-search-input");
+const fulltextSearchInput = document.querySelector("#fulltext-search-input");
 const categorySelect = document.querySelector("#category-select");
 const resultCount = document.querySelector("#result-count");
 const exportButton = document.querySelector("#export-button");
-const recipeDialog = document.querySelector("#recipe-dialog");
-const recipeDetail = document.querySelector("#recipe-detail");
+const welcomeScreen = document.querySelector("#welcome-screen");
+const siteTitle = "Kuchařka Aleny Urbanové";
 const recipes = [];
 const imageCache = new Map();
 const imageContentTypes = new Set(["image/avif", "image/gif", "image/jpeg", "image/png", "image/webp"]);
 let imageLoadError = false;
+let welcomeDismissed = false;
 
 function isConfigured() {
   return firebaseConfig.apiKey !== "YOUR_FIREBASE_API_KEY"
@@ -94,6 +99,30 @@ async function loadTileImage(element) {
   }
 }
 
+async function loadDetailImage(element, recipeId, title) {
+  try {
+    const image = await getRecipeImage(recipeId);
+    if (!element.isConnected) return;
+    if (!image) {
+      element.closest(".recipe-heading").classList.add("recipe-heading-no-image");
+      element.remove();
+      return;
+    }
+    if (!isValidImage(image)) throw new Error(`Invalid image document for recipe ${recipeId}`);
+    const img = document.createElement("img");
+    img.src = `data:${image.contentType};base64,${image.data}`;
+    img.alt = `Obrázek receptu ${title}`;
+    element.replaceChildren(img);
+  } catch (error) {
+    console.error(`Could not load detail image for recipe ${recipeId}:`, error);
+    imageCache.delete(recipeId);
+    if (element.isConnected) {
+      element.textContent = "Obrázek se nepodařilo načíst.";
+      element.classList.add("recipe-heading-image-error");
+    }
+  }
+}
+
 function setStatus(message, isError = false, loading = false) {
   status.hidden = !message;
   status.classList.toggle("status-error", isError);
@@ -103,28 +132,27 @@ function setStatus(message, isError = false, loading = false) {
 }
 
 function renderRecipes() {
-  const query = normalize(searchInput.value.trim());
+  const titleQuery = normalize(titleSearchInput.value.trim());
+  const fulltextQuery = normalize(fulltextSearchInput.value.trim());
   const category = categorySelect.value;
   const filtered = recipes.filter(({ id, data }) => (
     (!category || data.general?.category === category)
-    && (!query || recipeText(data).includes(query))
+    && (!titleQuery || normalize(data.title).includes(titleQuery))
+    && (!fulltextQuery || recipeText(data).includes(fulltextQuery))
   ));
 
   resultCount.textContent = `${filtered.length} ${filtered.length === 1 ? "recept" : "receptů"}`;
   recipeGrid.innerHTML = filtered.map(({ id, data }) => {
     return `
-      <button class="recipe-card" type="button" data-recipe-id="${escapeHtml(id)}" aria-label="Otevřít recept ${escapeHtml(data.title || id)}">
+      <a class="recipe-card" href="#recipe/${escapeHtml(encodeURIComponent(id))}" aria-label="Otevřít recept ${escapeHtml(data.title || id)}">
         <span class="card-image" data-recipe-id="${escapeHtml(id)}"><span class="tile-placeholder">${escapeHtml(data.title || id)}</span></span>
         <span class="card-content">
           <span class="card-category">${escapeHtml(data.general?.category || "Bez kategorie")}</span>
           <span class="card-title">${escapeHtml(data.title || id)}</span>
         </span>
-      </button>`;
+      </a>`;
   }).join("");
 
-  recipeGrid.querySelectorAll(".recipe-card").forEach((card) => {
-    card.addEventListener("click", () => openRecipe(card.dataset.recipeId));
-  });
   recipeGrid.querySelectorAll(".card-image[data-recipe-id]").forEach((element) => {
     if (imageObserver) imageObserver.observe(element);
     else loadTileImage(element);
@@ -135,9 +163,23 @@ function renderRecipes() {
   else setStatus("");
 }
 
-function openRecipe(id) {
+function currentRecipeId() {
+  const match = window.location.hash.match(/^#recipe\/(.+)$/);
+  if (!match) return null;
+  try {
+    return decodeURIComponent(match[1]);
+  } catch {
+    return null;
+  }
+}
+
+function renderRecipeDetail(id) {
   const recipe = recipes.find((item) => item.id === id)?.data;
-  if (!recipe) return;
+  if (!recipe) {
+    recipeDetail.innerHTML = '<h2 id="recipe-page-title">Recept nebyl nalezen</h2>';
+    document.title = siteTitle;
+    return;
+  }
 
   const general = recipe.general ?? {};
   const meta = [
@@ -148,8 +190,11 @@ function openRecipe(id) {
   ].filter(Boolean);
 
   recipeDetail.innerHTML = `
-    <p class="eyebrow">${escapeHtml(general.category || "Recept")}</p>
-    <h2 id="dialog-title">${escapeHtml(recipe.title || id)}</h2>
+    <button id="recipe-back-button" class="recipe-back-link" type="button" aria-label="Zpět na recepty">←</button>
+    <div class="recipe-heading">
+      <h2 id="recipe-page-title">${escapeHtml(recipe.title || id)}</h2>
+      <span class="recipe-heading-image"></span>
+    </div>
     ${meta.length ? `<p class="recipe-meta">${meta.map(escapeHtml).join(" <span>·</span> ")}</p>` : ""}
     ${(recipe.sections ?? []).map((section, index) => `
       <section class="recipe-section">
@@ -161,8 +206,63 @@ function openRecipe(id) {
           <h4>Postup</h4>
           <ol>${section.steps.map((step) => `<li>${escapeHtml(step)}</li>`).join("")}</ol>` : ""}
       </section>`).join("")}
-    ${recipe.source ? `<p class="recipe-source">Zdroj: ${escapeHtml(recipe.source)}</p>` : ""}`;
-  recipeDialog.showModal();
+    `;
+  const imageContainer = recipeDetail.querySelector(".recipe-heading-image");
+  loadDetailImage(imageContainer, id, recipe.title || id);
+  document.title = `${recipe.title || id} | ${siteTitle}`;
+}
+
+function renderCurrentPage() {
+  const recipeId = currentRecipeId();
+  const showingRecipe = recipeId !== null;
+  recipeListView.hidden = showingRecipe;
+  recipePage.hidden = !showingRecipe;
+  welcomeScreen.hidden = showingRecipe || welcomeDismissed;
+  document.title = siteTitle;
+  if (showingRecipe) renderRecipeDetail(recipeId);
+}
+
+function dismissWelcomeScreen() {
+  welcomeDismissed = true;
+  welcomeScreen.hidden = true;
+}
+
+function handleWelcomeKeydown(event) {
+  if (event.key === "Escape" && !welcomeScreen.hidden) {
+    event.preventDefault();
+    dismissWelcomeScreen();
+  }
+}
+
+function handleRecipeCardClick(event) {
+  if (!(event.target instanceof Element)) return;
+  const card = event.target.closest("a.recipe-card");
+  if (!card || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  history.replaceState(
+    { ...history.state, recipeListScrollY: window.scrollY },
+    "",
+    window.location.href,
+  );
+  history.pushState({ fromRecipeList: true }, "", card.href);
+  renderCurrentPage();
+  window.scrollTo(0, 0);
+}
+
+function handleHistoryChange(event) {
+  renderCurrentPage();
+  if (currentRecipeId()) window.scrollTo(0, 0);
+  else window.scrollTo(0, event.state?.recipeListScrollY ?? 0);
+}
+
+function returnToRecipeList() {
+  if (history.state?.fromRecipeList) {
+    history.back();
+    return;
+  }
+  history.replaceState(null, "", `${window.location.pathname}${window.location.search}`);
+  renderCurrentPage();
+  window.scrollTo(0, 0);
 }
 
 async function loadRecipes() {
@@ -187,6 +287,7 @@ async function loadRecipes() {
     exportButton.disabled = recipes.length === 0;
     renderRecipes();
     if (recipes.length === 0) setStatus("Zatím tu nejsou žádné recepty.");
+    renderCurrentPage();
   } catch (error) {
     console.error("Could not load recipes:", error);
     setStatus("Recepty se nepodařilo načíst. Zkontrolujte připojení a pravidla Firebase.", true);
@@ -234,13 +335,19 @@ async function exportRecipes() {
   }
 }
 
-searchInput.addEventListener("input", renderRecipes);
+titleSearchInput.addEventListener("input", renderRecipes);
+fulltextSearchInput.addEventListener("input", renderRecipes);
 categorySelect.addEventListener("change", renderRecipes);
 exportButton.addEventListener("click", exportRecipes);
-document.querySelector("#close-dialog").addEventListener("click", () => recipeDialog.close());
-recipeDialog.addEventListener("click", (event) => {
-  if (event.target === recipeDialog) recipeDialog.close();
+recipeGrid.addEventListener("click", handleRecipeCardClick);
+recipeDetail.addEventListener("click", (event) => {
+  if (event.target instanceof Element && event.target.closest("#recipe-back-button")) {
+    returnToRecipeList();
+  }
 });
+window.addEventListener("popstate", handleHistoryChange);
+welcomeScreen.addEventListener("click", dismissWelcomeScreen);
+window.addEventListener("keydown", handleWelcomeKeydown);
 
 const imageObserver = "IntersectionObserver" in window
   ? new IntersectionObserver((entries, observer) => {
@@ -253,4 +360,5 @@ const imageObserver = "IntersectionObserver" in window
   }, { rootMargin: "150px" })
   : null;
 
+renderCurrentPage();
 loadRecipes();
