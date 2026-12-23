@@ -165,9 +165,9 @@ h1, h2, h3 { font-family: "Playfair Display", serif; }
 .recipe-back-link {
   position: absolute;
   top: clamp(24px, 5vw, 56px);
-  left: 0;
+  left: 6px;
   display: flex;
-  width: 24px;
+  width: 18px;
   height: 40px;
   align-items: center;
   justify-content: center;
