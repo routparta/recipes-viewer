@@ -33,9 +33,10 @@ button { cursor: pointer; }
   display: grid;
   place-items: center;
   overflow: hidden;
-  padding: 0;
+  padding: clamp(20px, 5vw, 72px);
   border: 0;
-  background: #25291f;
+  background: rgba(37, 41, 31, .45);
+  backdrop-filter: blur(2px);
 }
 .welcome-screen[hidden] { display: none; }
 .welcome-screen img {
