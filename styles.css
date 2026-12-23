@@ -165,8 +165,8 @@ h1, h2, h3 { font-family: "Playfair Display", serif; }
 .recipe-back-link {
   position: absolute;
   top: clamp(24px, 5vw, 56px);
-  left: 12px;
-  transform: translateY(3px);
+  left: 18px;
+  transform: translateY(6px);
   display: flex;
   width: 18px;
   height: 40px;
@@ -177,7 +177,6 @@ h1, h2, h3 { font-family: "Playfair Display", serif; }
   color: var(--green);
   background: transparent;
   font-size: 1.4rem;
-  font-weight: 700;
   line-height: 1;
 }
 .recipe-back-link:hover { color: #405437; }
