@@ -20,11 +20,13 @@ const fulltextSearchInput = document.querySelector("#fulltext-search-input");
 const categorySelect = document.querySelector("#category-select");
 const resultCount = document.querySelector("#result-count");
 const exportButton = document.querySelector("#export-button");
+const welcomeScreen = document.querySelector("#welcome-screen");
 const siteTitle = "Kuchařka Aleny Urbanové";
 const recipes = [];
 const imageCache = new Map();
 const imageContentTypes = new Set(["image/avif", "image/gif", "image/jpeg", "image/png", "image/webp"]);
 let imageLoadError = false;
+let welcomeDismissed = false;
 
 function isConfigured() {
   return firebaseConfig.apiKey !== "YOUR_FIREBASE_API_KEY"
@@ -215,8 +217,21 @@ function renderCurrentPage() {
   const showingRecipe = recipeId !== null;
   recipeListView.hidden = showingRecipe;
   recipePage.hidden = !showingRecipe;
+  welcomeScreen.hidden = showingRecipe || welcomeDismissed;
   document.title = siteTitle;
   if (showingRecipe) renderRecipeDetail(recipeId);
+}
+
+function dismissWelcomeScreen() {
+  welcomeDismissed = true;
+  welcomeScreen.hidden = true;
+}
+
+function handleWelcomeKeydown(event) {
+  if (event.key === "Escape" && !welcomeScreen.hidden) {
+    event.preventDefault();
+    dismissWelcomeScreen();
+  }
 }
 
 function handleRecipeCardClick(event) {
@@ -331,6 +346,8 @@ recipeDetail.addEventListener("click", (event) => {
   }
 });
 window.addEventListener("popstate", handleHistoryChange);
+welcomeScreen.addEventListener("click", dismissWelcomeScreen);
+window.addEventListener("keydown", handleWelcomeKeydown);
 
 const imageObserver = "IntersectionObserver" in window
   ? new IntersectionObserver((entries, observer) => {
@@ -343,4 +360,5 @@ const imageObserver = "IntersectionObserver" in window
   }, { rootMargin: "150px" })
   : null;
 
+renderCurrentPage();
 loadRecipes();
