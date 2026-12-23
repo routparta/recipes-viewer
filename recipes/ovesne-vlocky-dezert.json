@@ -1,0 +1,33 @@
+{
+  "title": "Ovesné vločky",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "40 minut",
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto a pečení",
+      "color": "yellow",
+      "ingredients": [
+        "10 dkg ovesných vloček",
+        "200 ml mléka (na zalití)",
+        "2 vejce",
+        "vanilkový extrakt",
+        "2 banány (rozmačkat)",
+        "1 jablko (na kostky)",
+        "brusinky",
+        "posekané vlašské ořechy"
+      ],
+      "steps": [
+        "Vše zamíchat.",
+        "Dortovou formu vyložit mokrým zmačkaným pečicím papírem a nalít do ní hmotu.",
+        "Posypat brusinkami a posekanými vlašskými ořechy.",
+        "Péct na 180 °C 40 minut."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_115646.jpg"
+}

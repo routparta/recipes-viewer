@@ -1,0 +1,40 @@
+{
+  "title": "Nakládaná červená řepa",
+  "general": {
+    "category": "Zavařování",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "red"
+  },
+  "sections": [
+    {
+      "name": "Nálev",
+      "color": "red",
+      "ingredients": [
+        "1 l vody",
+        "1/2 l octa",
+        "5 dkg soli",
+        "25 dkg cukru",
+        "4 g anýzu",
+        "6 g kmínu",
+        "6 g fenyklu"
+      ],
+      "steps": [
+        "Svařit a nechat odstát do druhého dne."
+      ]
+    },
+    {
+      "name": "Řepa a sterilování",
+      "color": "red",
+      "ingredients": [
+        "uvařená červená řepa"
+      ],
+      "steps": [
+        "Uvařenou řepu nakrájet přes kolečko na brambory, promíchat a napěchovat do sklenic.",
+        "Sterilovat 15 minut."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_115531.jpg"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Nálev na okurky (Marta)",
+  "general": {
+    "category": "Zavařování",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Nálev",
+      "color": "green",
+      "ingredients": [
+        "1,5 l vody",
+        "1/2 l octa 8%",
+        "15 dkg cukru (Marta: 20-25 dkg, 40-45)",
+        "20-25 cukerínů",
+        "6,5 dkg soli"
+      ],
+      "steps": []
+    },
+    {
+      "name": "Do sklenice",
+      "color": "green",
+      "ingredients": [
+        "3 kolečka mrkve",
+        "3 kolečka cibule",
+        "1 kolečko křenu",
+        "1 stroužek česneku",
+        "1 hlavička kopru",
+        "kousek bobkového listu",
+        "snítka kopru",
+        "2 celé pepře",
+        "1 nové koření"
+      ],
+      "steps": []
+    }
+  ],
+  "source": "IMG_20261223_115513.jpg"
+}

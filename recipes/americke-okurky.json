@@ -1,0 +1,42 @@
+{
+  "title": "Americké okurky",
+  "general": {
+    "category": "Zavařování",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Okurky",
+      "color": "green",
+      "ingredients": [
+        "2,5 kg okurek na plátky",
+        "6 cibulí",
+        "3 lžíce soli"
+      ],
+      "steps": [
+        "Promíchat a nechat 2 hodiny odstát."
+      ]
+    },
+    {
+      "name": "Nálev a zavaření",
+      "color": "green",
+      "ingredients": [
+        "6 dcl octa",
+        "4 dkg cukru",
+        "1 lžíce kopru",
+        "1 lžička pepře",
+        "1 lžička kari",
+        "1 lžička čili",
+        "hořčičné semínko"
+      ],
+      "steps": [
+        "Svařit nálev a nalít na okurky.",
+        "Sterilovat 20 minut, vyndat a otočit sklenice."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_115525.jpg"
+}

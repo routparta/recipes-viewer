@@ -1,0 +1,41 @@
+{
+  "title": "Červená řepa - čalamáda",
+  "general": {
+    "category": "Zavařování",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "red"
+  },
+  "sections": [
+    {
+      "name": "Zelenina",
+      "color": "red",
+      "ingredients": [
+        "2,5 kg červené řepy",
+        "2,5 kg zelí",
+        "0,5 kg cibule"
+      ],
+      "steps": [
+        "Řepu uvařit ve slupce cca 1,5 hod, oloupat a nastrouhat.",
+        "Zelí nakrájet, cibuli pomačkat."
+      ]
+    },
+    {
+      "name": "Nálev a zavaření",
+      "color": "red",
+      "ingredients": [
+        "0,5 l octa",
+        "1,5 l vody",
+        "450 g cukru (lze i méně)",
+        "4 rovné lžíce soli",
+        "kmín"
+      ],
+      "steps": [
+        "Svařit nálev, nalít na zeleninu, promíchat a nechat odstát do druhého dne.",
+        "Plnit do sklenic rovnoměrně i s nálevem, sterilovat cca 20 minut."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_115537.jpg"
+}

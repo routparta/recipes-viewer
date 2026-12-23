@@ -1,0 +1,34 @@
+{
+  "title": "Ciabatta s olivami a sušenými rajčaty",
+  "general": {
+    "category": "Pečivo",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto a pečení",
+      "color": "yellow",
+      "ingredients": [
+        "500 g hladké mouky",
+        "1/2 kostky droždí",
+        "1 lžička soli",
+        "1 lžička cukru",
+        "350 ml vlažné vody",
+        "3 lžíce olivového oleje",
+        "olivy",
+        "sušená rajčata",
+        "parmazán"
+      ],
+      "steps": [
+        "Smíchat suroviny a zadělat těsto.",
+        "Nakrýt a nechat vykynout.",
+        "Vmíchat rajčata, olivy a parmazán, vytvarovat.",
+        "Péct na 200 °C cca 20 minut."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_115445.jpg"
+}

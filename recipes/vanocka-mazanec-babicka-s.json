@@ -1,0 +1,54 @@
+{
+  "title": "Vánočka (mazanec) - babička Š.",
+  "general": {
+    "category": "Pečivo",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "yellow",
+      "ingredients": [
+        "1 kg polohrubé mouky",
+        "1/4 kg tuku",
+        "22 dkg cukru",
+        "3-4 žloutky",
+        "sůl (do mouky)",
+        "3/8 l vlažného mléka",
+        "7-8 dkg kvasnic (nebo instantních kvasnic)",
+        "vanilka",
+        "citronová kůra",
+        "ořechy a čokoláda (přidat po vykynutí)",
+        "kandované ovoce, pomerančová kůra",
+        "1 vejce na potření"
+      ],
+      "steps": [
+        "Do vlažného mléka dát kvasnice, zadělat těsto a nechat kynout.",
+        "Poté přidat ořechy a čokoládu (případně kandované ovoce a pomerančovou kůru).",
+        "Nechat ještě kynout na plechu, potřít vajíčkem.",
+        "Uplést vánočku (4, 3, 2), nechat ještě hodinu kynout v teple, přikrýt alobalem a upéct."
+      ]
+    },
+    {
+      "name": "Varianta: koláče / buchty",
+      "color": "yellow",
+      "ingredients": [
+        "stejný základ, ale méně cukru (-15 dkg)",
+        "celá polohrubá mouka + 25 dkg hladké mouky",
+        "tvaroh na náplň",
+        "tuk (Hera) na rozpuštění a promazání",
+        "povidlí nebo švestková omáčka po upečení"
+      ],
+      "steps": [
+        "Vytvořit bochánky, nechat kynout, rozválet a nandat tvaroh.",
+        "Znovu nechat kynout na plechu.",
+        "Rozpustit tuk (Hera), promastit i mezi sebou, udělat nahoru důlek.",
+        "Po upečení doplnit povidlí nebo švestkovou omáčku."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_115355.jpg"
+}

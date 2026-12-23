@@ -1,0 +1,57 @@
+{
+  "title": "Lísko-ořechové bezé s mascarpone",
+  "general": {
+    "category": "Dezerty",
+    "portions": 12,
+    "difficulty": "Střední",
+    "prep_time": "60 minut",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Lísko-ořechové korpusy",
+      "color": "green",
+      "ingredients": [
+        "6 bílků",
+        "1 lžíce kukuřičného škrobu",
+        "špetka soli",
+        "200 g moučkového třtinového cukru",
+        "100 g mletých lískových ořechů",
+        "150 g kvalitní hořké čokolády"
+      ],
+      "steps": [
+        "Předehřijte troubu na 140 °C a připravte dva plechy vyložené pečicím papírem.",
+        "Na papír obkreslete dvě kružnice o průměru asi 20 cm; při nedostatku místa pečte dvě várky.",
+        "Bílky s špetkou soli ušlehejte na pevný sníh. Postupně zašlehávejte moučkový cukr a poté ještě chvíli šlehejte, aby se cukr rozpustil.",
+        "Opatrně vmíchejte kukuřičný škrob a mleté lískové ořechy.",
+        "Hmotu rozdělte na čtyři kruhy a stěrkou ji rozetřete.",
+        "Pečte přibližně 55 minut.",
+        "Čokoládu rozpustěte ve vodní lázni a upečené korpusy jí potřete."
+      ]
+    },
+    {
+      "name": "Mascarpone krém",
+      "color": "green",
+      "ingredients": [
+        "500 g mascarpone",
+        "600 ml smetany ke šlehání",
+        "50 g nastrouhané kvalitní čokolády"
+      ],
+      "steps": [
+        "Smetanu ušlehejte do pevné šlehačky.",
+        "Maskarpone chvíli našlehejte a postupně do něj vmíchejte šlehačku a nastrouhanou čokoládu."
+      ]
+    },
+    {
+      "name": "Dokončení dortu",
+      "color": "green",
+      "steps": [
+        "Každou vrstvu dortu pokryjte čtvrtinou krému.",
+        "Korpusy a krém střídavě položte na sebe.",
+        "Dort dozdobte opraženými lískovými ořechy, čokoládou nebo ovocem.",
+        "Podávejte vychlazený a necháte ho alespoň 2–3 hodiny odležet, aby se vrstvy spojily."
+      ]
+    }
+  ],
+  "source": "https://kitchenette.cz/clanek/83-lisko-orechove-beze-s-mascarpone"
+}

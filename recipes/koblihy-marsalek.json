@@ -1,0 +1,48 @@
+{
+  "title": "Koblihy Maršálek",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "yellow",
+      "ingredients": [
+        "400 g hladké mouky (poznámka: 533)",
+        "150 g hrubé mouky (poznámka: 200)",
+        "3 vejce M (poznámka: 4)",
+        "50 g cukru krupice (poznámka: 66)",
+        "20 g rumu (poznámka: 26)",
+        "90 g másla (poznámka: 120)",
+        "225 g mléka (poznámka: 300)",
+        "30 g droždí (poznámka: 40)",
+        "5 g soli (poznámka: 6,6)",
+        "olej na smažení"
+      ],
+      "steps": [
+        "Smažit na oleji při cca 170 °C (stupeň 3,5-4,5 / 5)."
+      ]
+    },
+    {
+      "name": "Vanilkový krém",
+      "color": "yellow",
+      "ingredients": [
+        "300 g mléka",
+        "120 g smetany 33%",
+        "50 g másla",
+        "70 g cukru krupice",
+        "10 g vanilkového cukru",
+        "25 g kukuřičného škrobu",
+        "1 vejce M"
+      ],
+      "steps": [
+        "Uvařit krém (vařit alespoň 2 minuty)."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_115705.jpg"
+}

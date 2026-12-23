@@ -1,0 +1,35 @@
+{
+  "title": "Paštika",
+  "general": {
+    "category": "Hlavní jídla / uzeniny",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "cca 120 minut",
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Základ a příprava",
+      "color": "yellow",
+      "ingredients": [
+        "1 díl jater (cca 1 kg)",
+        "3 díly masa (tučné, např. bůček, lalok apod.)",
+        "3 velké lžíce sádla",
+        "nové koření (cca 7-10 kuliček)",
+        "mletý pepř",
+        "2 lžičky muškátového květu",
+        "mletá skořice",
+        "špetka cukru",
+        "cca 250 ml vývaru",
+        "5 syrových vajec",
+        "sůl"
+      ],
+      "steps": [
+        "Játra a maso namlít najemno (nebo játra namixovat).",
+        "Maso je možné předpéct, ale nevysušit – při 160 °C cca 2 hodiny, aby neudělalo kůrku.",
+        "Vmíchat koření, vývar a vejce, případně doladit tyčovým mixérem / v mixéru."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_115640.jpg"
+}
