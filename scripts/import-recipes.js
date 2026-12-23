@@ -91,7 +91,11 @@ async function main() {
       .filter((entry) => entry.isFile() && isSupportedImage(entry.name))
       .map((entry) => [path.parse(entry.name).name, entry.name]),
   );
+  const totalImages = recipeFiles.filter(({ name }) => (
+    imageByBaseName.has(path.basename(name, ".json"))
+  )).length;
   const batchSize = 4;
+  let imagesProcessed = 0;
   for (let offset = 0; offset < recipeFiles.length; offset += batchSize) {
     const batch = db.batch();
     const slice = recipeFiles.slice(offset, offset + batchSize);
@@ -123,10 +127,11 @@ async function main() {
     await batch.commit();
 
     const processed = Math.min(offset + slice.length, recipeFiles.length);
+    imagesProcessed += recipes.filter(({ image }) => image).length;
     recipes.forEach(({ id, compressedSizeBytes }) => {
       if (compressedSizeBytes) console.log(`Compressed ${id}: ${(compressedSizeBytes / 1024).toFixed(0)} KiB (WebP).`);
     });
-    console.log(`Imported ${processed} / ${recipeFiles.length} recipes and ${recipes.filter(({ image }) => image).length} images in this batch.`);
+    console.log(`Progress: ${processed}/${recipeFiles.length} recipe files and ${imagesProcessed}/${totalImages} images.`);
   }
 }
 
