@@ -1,0 +1,33 @@
+{
+  "title": "Knedlíky kynuté ovocné (Míla)",
+  "general": {
+    "category": "Sladká jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto a vaření",
+      "color": "yellow",
+      "ingredients": [
+        "1/4 kg polohrubé mouky",
+        "1 celé vejce",
+        "1 lžíce sádla",
+        "sůl",
+        "6 lžiček krystalového cukru",
+        "1/2 sáčku kvasnic",
+        "přiměřeně vlažné vody",
+        "ovoce na náplň"
+      ],
+      "steps": [
+        "Zadělat těsto a nechat kynout cca 1,5 hodiny.",
+        "Udělat bochánky velikosti velké lžíce, naplnit a nechat znovu kynout.",
+        "Vařit v osolené vodě, tím uzavřeným dolů – 3 minuty pomalým varem, potom otočit a cca 2 minuty po druhé straně.",
+        "Při vyndávání z vody hned propíchnout vidličkou nebo špejlí, aby se nesrazily."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_204933.jpg"
+}

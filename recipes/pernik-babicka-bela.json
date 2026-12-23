@@ -1,0 +1,35 @@
+{
+  "title": "Perník (babička Bělá)",
+  "general": {
+    "category": "Dezerty / cukroví",
+    "portions": "5 dílů (válečků)",
+    "difficulty": null,
+    "prep_time": null,
+    "color": "brown"
+  },
+  "sections": [
+    {
+      "name": "Těsto a postup",
+      "color": "brown",
+      "ingredients": [
+        "1/2 kg práškového cukru",
+        "40 zrnek nového koření",
+        "15 hřebíčků",
+        "1 kávová lžička skořice",
+        "na špičku nože jedlé sody",
+        "4 celá vejce",
+        "30 dkg medu",
+        "rozinky, fíky, mandle, ořechy",
+        "1 kg hladké mouky",
+        "vajíčko na potření"
+      ],
+      "steps": [
+        "Vše (kromě ovoce, ořechů a mouky) se míchá 1/2 hodiny.",
+        "Potom se přidají rozinky, fíky, mandle, ořechy a 1 kg hladké mouky.",
+        "Těsto se rozdělí na 5 dílů, udělají se válečky, přejedou se válečkem a potřou vajíčkem.",
+        "Upečené se šikmo krájí."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210701.jpg"
+}

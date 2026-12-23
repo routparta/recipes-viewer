@@ -1,0 +1,47 @@
+{
+  "title": "Řezy Míša",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "brown"
+  },
+  "sections": [
+    {
+      "name": "Piškot",
+      "color": "brown",
+      "ingredients": [
+        "6 vajec (z bílků sníh)",
+        "12 dkg cukru",
+        "12 dkg polohrubé mouky"
+      ],
+      "steps": [
+        "Z bílků ušlehat sníh a připravit piškot."
+      ]
+    },
+    {
+      "name": "Náplň",
+      "color": "brown",
+      "ingredients": [
+        "1 máslo",
+        "20 dkg cukru",
+        "2 tvarohy"
+      ],
+      "steps": []
+    },
+    {
+      "name": "Poleva",
+      "color": "brown",
+      "ingredients": [
+        "2 ledové kaštany",
+        "5 dkg tuku"
+      ],
+      "steps": [
+        "Rozehřát nad párou.",
+        "Polevu nalijeme na piškot potřený tvarohem."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210511.jpg"
+}

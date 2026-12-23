@@ -1,0 +1,47 @@
+{
+  "title": "František",
+  "general": {
+    "category": "Dezerty / pečivo",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "yellow",
+      "ingredients": [
+        "400 g polohrubé mouky",
+        "1/2 kostky kvasnic",
+        "40 g cukru",
+        "1,5 lžičky soli",
+        "2 lžičky skořice",
+        "200 ml vlažného mléka",
+        "2 vejce",
+        "70 g másla"
+      ],
+      "steps": [
+        "Zaděláme těsto, necháme 20 minut kynout na teplém místě.",
+        "Na pomoučněném vále se vyválí plát 30 × 70 cm, nahoře se naplní, zaroluje a nakrájí na špalíčky široké 5 cm.",
+        "Uprostřed se střenkou nože zmáčknou.",
+        "Na plechu se nechají ještě 10 minut kynout.",
+        "Potřou se rozšlehaným vejcem a při 220 °C pečeme 12 minut."
+      ]
+    },
+    {
+      "name": "Náplň",
+      "color": "yellow",
+      "ingredients": [
+        "100 g másla",
+        "70 g cukru",
+        "1 lžíce skořice",
+        "jablko (může se přidat)"
+      ],
+      "steps": [
+        "Máslo, cukr a skořici utřít (možno přidat jablko)."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_204847.jpg"
+}

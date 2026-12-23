@@ -1,0 +1,37 @@
+{
+  "title": "Játrová paštika",
+  "general": {
+    "category": "Hlavní jídla / uzeniny",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "brown"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "brown",
+      "ingredients": [
+        "1 kg jater",
+        "3 kg tučného masa (tučný bůček apod.)",
+        "5 větších cibulí",
+        "5 zrnek nového koření (roztlouct)",
+        "mletá skořice (cca 2 lžičky)",
+        "6 stroužků česneku (podle chuti)",
+        "pepř",
+        "špetka muškátového oříšku",
+        "6-8 syrových vajec",
+        "sůl"
+      ],
+      "steps": [
+        "Maso předpéct v troubě – pomalu, přikryté, podlít trochou vody, lehce osolit – cca 1,5 hodiny, aby maso změklo, ale nevysušilo se. Trouba cca 160 °C, aby nemělo kůrku. Vychladnout.",
+        "Játra namixovat najemno.",
+        "Maso pomlít také najemno.",
+        "Přidat sůl, pepř a ostatní koření (dle chuti).",
+        "Dát do sklenic – naplnit jen do 3/4 výšky sklenice.",
+        "Vařit 1 hodinu, zchladit, potom znovu 1 hodinu (nebo 2. den)."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_204718.jpg, IMG_20261223_204724.jpg"
+}

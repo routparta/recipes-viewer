@@ -1,0 +1,38 @@
+{
+  "title": "Rijet (Dita P.) - Francouzská delikatesa",
+  "general": {
+    "category": "Pomazánky / maso",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "brown"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "brown",
+      "ingredients": [
+        "1/2 kg plece",
+        "1/2 kg krkovice",
+        "1/2 kg bůčku",
+        "1 kg sádla na škvarky",
+        "1/2 kg kotlety",
+        "3/4 l vody",
+        "2 lžíce soli",
+        "pepř (možno i česnek)"
+      ],
+      "steps": [
+        "Maso nakrájet na kousky.",
+        "Prvně dát škvařit sádlo do velkého hrnce dozlatova. Potom přihodit všechno maso do toho sádla.",
+        "Nechat osmahnut, nalít 3/4 l vody a 1 hodinu vařit.",
+        "Přikrýt hrnec alobalem a dát do trouby předehřáté na 160 °C na 3 hodiny.",
+        "Přidat 2 lžíce soli a znovu 3 hodiny péct v troubě.",
+        "Opepřit (lze i česnek), ještě půl hodiny péct.",
+        "Vybrat všechen tuk do kastrůlku. Rozmačkat vidličkou maso na nudličky.",
+        "Do malých porcelánových nebo skleněných nádobek natlačit maso a zalít je odebraným sádlem.",
+        "Vydrží v lednici 14 dní. Pěkně ztuhne a maže se na chleba."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210612.jpg, IMG_20261223_210616.jpg"
+}

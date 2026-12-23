@@ -1,0 +1,25 @@
+{
+  "title": "Svítek",
+  "general": {
+    "category": "Přílohy / zavářky",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Suroviny",
+      "color": "yellow",
+      "ingredients": [
+        "5 vajec",
+        "1/2 l mléka",
+        "sůl",
+        "trochu hladké mouky (řidší těsto)",
+        "studené sádlo (na vymazání)"
+      ],
+      "steps": []
+    }
+  ],
+  "source": "IMG_20261223_212038.jpg"
+}

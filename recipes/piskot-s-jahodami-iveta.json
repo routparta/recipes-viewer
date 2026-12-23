@@ -1,0 +1,40 @@
+{
+  "title": "Piškot s jahodami - IVETA",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "red"
+  },
+  "sections": [
+    {
+      "name": "Piškot",
+      "color": "red",
+      "ingredients": [
+        "6 žloutků",
+        "5 lžic polohrubé mouky",
+        "5 lžic cukru",
+        "1 prášek do pečiva",
+        "6 bílků (sníh)"
+      ],
+      "steps": [
+        "Umíchat těsto a upéct piškot."
+      ]
+    },
+    {
+      "name": "Poleva",
+      "color": "red",
+      "ingredients": [
+        "3/4 l dřeně (jahodové)",
+        "1/4 l vody",
+        "3 vanilkové pudinky"
+      ],
+      "steps": [
+        "3/4 l dřeně dát skoro vařit, do 1/4 l vody rozmíchat 3 vanilkové pudinky.",
+        "Zamíchat do dřeně – ne úplně vařit, chvíli míchat a natřít na piškot."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210713.jpg"
+}

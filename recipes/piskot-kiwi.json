@@ -1,0 +1,40 @@
+{
+  "title": "Piškot KIWI",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "green",
+      "ingredients": [
+        "4 vejce",
+        "25 dkg cukru",
+        "10 lžic vlažné vody",
+        "10 lžic oleje",
+        "1/2 prášku do pečiva",
+        "25 dkg hladké mouky"
+      ],
+      "steps": []
+    },
+    {
+      "name": "Krém a poleva",
+      "color": "green",
+      "ingredients": [
+        "1 šlehačka + 2 bílé jogurty (nebo zakysaná smetana)",
+        "1/2 l vody",
+        "1 dcl kiwi šťávy",
+        "1 pudink"
+      ],
+      "steps": [
+        "Na upečený piškot dát směs šlehačky a bílých jogurtů (nebo zakysané smetany).",
+        "Na to nalít polevu uvařenou z vody, kiwi šťávy a pudinku."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210655.jpg"
+}

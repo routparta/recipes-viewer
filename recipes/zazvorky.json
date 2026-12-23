@@ -1,0 +1,41 @@
+{
+  "title": "Zázvorky",
+  "general": {
+    "category": "Dezerty / cukroví",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "yellow",
+      "ingredients": [
+        "28 dkg cukru",
+        "1 vejce",
+        "4 žloutky",
+        "lžička zázvoru",
+        "špetka citronové kůry",
+        "28 dkg hladké mouky"
+      ],
+      "steps": [
+        "Žloutky třeme s cukrem aspoň 20 minut, poté přidáme zázvor, citronovou kůru a mouku.",
+        "Vyválíme placku silnou 5 mm.",
+        "Vykrajujeme zázvorky a necháme na vymaštěném plechu přes noc odpočinout."
+      ]
+    },
+    {
+      "name": "Poleva a pečení",
+      "color": "yellow",
+      "ingredients": [
+        "10 dkg moučkového cukru",
+        "1 bílek"
+      ],
+      "steps": [
+        "Potřít polevou, nejprve péct v teplejší troubě, dopékáme v mírnější (otevřené troubě)."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210353.jpg"
+}

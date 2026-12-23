@@ -1,0 +1,31 @@
+{
+  "title": "Piškot (babička Urbanová)",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto a poleva",
+      "color": "yellow",
+      "ingredients": [
+        "5 vajec (z bílků sníh)",
+        "30 dkg cukru",
+        "10 lžic horké vody",
+        "30 dkg mouky + prášek do pečiva",
+        "ovoce",
+        "šťáva z ovoce + voda (doplnit na 1 l)",
+        "1 vanilkový pudink"
+      ],
+      "steps": [
+        "Žloutky utřít s cukrem, přidat horkou vodu, mouku s práškem do pečiva a sníh z bílků.",
+        "Upéct, poklást ovocem.",
+        "Šťávu z ovoce doplnit vodou na 1 l, uvařit v ní vanilkový pudink a teplé polít na ovoce."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210650.jpg"
+}

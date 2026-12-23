@@ -1,0 +1,55 @@
+{
+  "title": "Koblihy (kucharkaprodceru.cz)",
+  "general": {
+    "category": "Dezerty",
+    "portions": "20 koblih",
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "yellow",
+      "ingredients": [
+        "500 g hladké mouky (pozn. přepočet: 750 g)",
+        "35 g droždí (pozn. přepočet: 52,5 g)",
+        "3 žloutky (pozn. přepočet: 4,5)",
+        "250 ml vlažného mléka (pozn. přepočet: 375 ml)",
+        "50 g másla (pozn. přepočet: 75 g)",
+        "50 g cukru krupice (pozn. přepočet: 75 g)",
+        "3 lžíce rumu (pozn. přepočet: 4,5)",
+        "špetka soli",
+        "citronová kůra",
+        "1 vanilkový cukr",
+        "1 l oleje na smažení"
+      ],
+      "steps": [
+        "Droždí se rozetře se lžičkou cukru na tekutou kaši, přilít 1/2 vlažného mléka, 1 lžíci mouky, promíchat, zakrýt a cca 10 minut nechat kynout kvásek (až má pěnu).",
+        "Máslo rozetřít vařečkou, zbytek cukru, míchat. Do pěny přidat 2 žloutky, rum, sůl a citronovou kůru.",
+        "Mouku smíchat s kváskem a utřeným máslem, po částech přidávat mléko a propracovat do hladkého těsta.",
+        "Nechat kynout 3/4 hodiny až 1,5 hodiny.",
+        "Vyválet na placku cca 2 cm vysokou, vykrajovat kolečka, nechat ještě 20 minut kynout (pod utěrkou).",
+        "Naplnit, smažit ve vysoké vrstvě oleje (cca 180 °C) – koblihy musí plavat.",
+        "Dát smažit horní stranou dolů, přikrýt poklicí na cca 2 minuty, pak otočit, druhou stranu už smažit nepřikryté.",
+        "Dát okapat na papír, poprášit moučkovým cukrem."
+      ]
+    },
+    {
+      "name": "Náplň mák",
+      "color": "yellow",
+      "ingredients": [
+        "100 ml mléka",
+        "60 g krupicového cukru",
+        "200 g mletého máku",
+        "30 g másla",
+        "strouhanka (případně na zahuštění)"
+      ],
+      "steps": [
+        "Přivést k varu, povařit asi 2 minuty, pak vmíchat máslo a nechat vychladit.",
+        "Případně zahustit strouhankou."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_205026.jpg, IMG_20261223_205033.jpg (kucharkaprodceru.cz)"
+}

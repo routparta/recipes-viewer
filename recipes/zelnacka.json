@@ -1,0 +1,39 @@
+{
+  "title": "Zelňačka (Lída)",
+  "general": {
+    "category": "Polévky",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Polévka",
+      "color": "green",
+      "ingredients": [
+	    "olej",
+        "6 cibulí",
+        "hladká mouka",
+        "sladká paprika",
+        "zelí",
+        "voda (vývar/Masox)",
+        "koření (bobkový list, nové koření, pepř, sůl)",
+		"česnek",
+        "klobása",
+        "smetana"
+
+      ],
+      "steps": [
+        "Zesklovatět cibulku na oleji.",
+        "Přidat trochu hladké mouky a sladké papriky.",
+        "Přidat zelí a zalít vývarem/vodou s Masoxem.",
+        "Přidat koření.",
+        "Utřít a přidat česnek.",
+        "Rozmíchat mouku ve smetaně.",
+        "Přidat osmahnutou klobásu nakrájenou na kostičky/kolečka"
+      ]
+    }
+  ],
+  "source": "IMG_20261223_212713.jpg"
+}

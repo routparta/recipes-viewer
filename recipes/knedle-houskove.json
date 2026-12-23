@@ -1,0 +1,35 @@
+{
+  "title": "Knedle houskové",
+  "general": {
+    "category": "Přílohy",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto a vaření",
+      "color": "yellow",
+      "ingredients": [
+        "250 g polohrubé mouky",
+        "250 g hrubé mouky",
+        "špetka soli (do mouky)",
+        "2 žloutky a 1 celé vejce",
+        "cca 1/4 l mléka",
+        "2 dkg kvasnic",
+        "kostka cukru",
+        "cca 3 rohlíky nebo housky (nakrájené na kostky cca 1 cm³)"
+      ],
+      "steps": [
+        "Trochu mléka a kostku cukru zahřát a rozdrobit do toho kvasnice.",
+        "Až kvasnice lezou přes hrnek, dát do misky mouku, do toho vajíčka, pak kvasnice a zadělat těsto (podle potřeby dolévat mléko).",
+        "Do vypracovaného těsta dát nakrájenou housku (cca ze 3 rohlíků).",
+        "Nechat kynout asi 3/4 hodiny.",
+        "Potom z toho udělat 3 šišky (knedle) a dát na 10 minut kynout.",
+        "Do osolené vroucí vody dát knedle a přikrýt poklicí. Po 10 minutách otočit."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_204804.jpg"
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Langoše (Kluci v akci)",
+  "general": {
+    "category": "Hlavní jídla / pečivo",
+    "portions": "6-8 porcí",
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "yellow",
+      "ingredients": [
+        "300 ml mléka (teplé na kvásek)",
+        "400 g hladké mouky",
+        "30 g droždí",
+        "200 g brambor vařených ve slupce (nastrouhat)",
+        "olej na smažení",
+        "sůl"
+      ],
+      "steps": [
+        "Z teplého mléka a droždí připravit kvásek.",
+        "Smíchat mouku, kvásek, nastrouhané vařené brambory a sůl.",
+        "Smažit na oleji."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_204836.jpg"
+}

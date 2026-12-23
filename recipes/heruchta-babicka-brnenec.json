@@ -1,0 +1,34 @@
+{
+  "title": "Herbuchta (babička Brněnec)",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "brown"
+  },
+  "sections": [
+    {
+      "name": "Poleva a těsto",
+      "color": "brown",
+      "ingredients": [
+        "1 rozpuštěná Hera",
+        "1 sklenice cukru krystalu",
+        "4 lžíce kakaa",
+        "1 sklenice vlažné vody",
+        "2 sklenice polohrubé mouky",
+        "4 vejce",
+        "1 prášek do pečiva",
+        "1 vanilkový cukr",
+        "ořechy na posypání"
+      ],
+      "steps": [
+        "Smíchat rozpuštěnou Heru, cukr krystal, kakao a vlažnou vodu.",
+        "Trochu (asi půl sklenice) odebrat a nechat na polití buchty.",
+        "Do zbytku vmíchat polohrubou mouku, vejce, prášek do pečiva a vanilkový cukr.",
+        "Upéct, polít odebranou směsí a posypat ořechy."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_204709.jpg"
+}

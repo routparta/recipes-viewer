@@ -1,0 +1,56 @@
+{
+  "title": "Svíčková",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "brown"
+  },
+  "sections": [
+    {
+      "name": "Nálev a marinování",
+      "color": "brown",
+      "ingredients": [
+        "1 l vody",
+        "sůl",
+        "8 zrnek pepře",
+        "5 kuliček nového koření",
+        "2 velké bobkové listy",
+        "3 velké lžíce octa",
+        "špetka tymiánu",
+        "maso (na 1 kg masa)",
+        "špek na prošpikování",
+        "3 cibule (na kolečka)",
+        "kořenová zelenina na plátky (1 mrkev, petržel, celer) nebo 2 mrkve"
+      ],
+      "steps": [
+        "Vodu, sůl, pepř, nové koření, bobkový list, ocet a tymián povařit a vychladit.",
+        "Maso prošpikovat špekem, osolit vrchem trochu.",
+        "Nakrájet na kolečka cibuli a kořenovou zeleninu na plátky.",
+        "Do mísy se dá na dno zelenina, na to maso, obloží se zeleninou a zalije nálevem.",
+        "Přikrýt utěrkou a nechat v chladnu 2 dny."
+      ]
+    },
+    {
+      "name": "Pečení a omáčka",
+      "color": "brown",
+      "ingredients": [
+        "máslo",
+        "1 cibule",
+        "1 lžíce hladké mouky (na zahuštění)",
+        "voda",
+        "šlehačka (smetana ke šlehání)"
+      ],
+      "steps": [
+        "Na plechu se rozpustí máslo a nechá se zesklovatět 1 cibule.",
+        "Na to se dá zelenina z nálevu a okape se; až se všechno prohřeje, dá se tam maso, obrátí se, aby změnilo barvu, a zalije se tam nálev.",
+        "Dusí se to v troubě, až je maso měkké (1–1,5 hod. podle masa). Během dušení se maso obrátí.",
+        "Měkké maso se vyndá, šťáva se vycedí do kastrolu. Vybere se pepř, nové koření, bobkový list – vyhodit!",
+        "Zelenina se rozmixuje, dá se to do vycezené šťávy, uvede pomalu do varu a zahustí se hladkou moukou (1 lžíce rozmíchaná ve vodě).",
+        "Trochu povařit, odstavit – nakonec přidat šlehačku a už nevařit."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210552.jpg, IMG_20261223_210558.jpg"
+}

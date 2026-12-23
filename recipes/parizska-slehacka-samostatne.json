@@ -1,0 +1,26 @@
+{
+  "title": "Pařížská šlehačka (samostatně)",
+  "general": {
+    "category": "Krémy / náplně",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "brown"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "brown",
+      "ingredients": [
+        "1/4 l šlehačky",
+        "1 lžíce kakaa",
+        "5 dkg pískového cukru"
+      ],
+      "steps": [
+        "Zahřát k bodu varu, vychladit přes noc v ledničce.",
+        "Ušlehat."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210708.jpg"
+}

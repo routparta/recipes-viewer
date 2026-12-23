@@ -1,0 +1,52 @@
+{
+  "title": "Koláč borůvkový (Zdena)",
+  "general": {
+    "category": "Dezerty",
+    "portions": "3 koláče",
+    "difficulty": null,
+    "prep_time": "45 minut",
+    "color": "blue"
+  },
+  "sections": [
+    {
+      "name": "Linecký základ (na 3 koláče / 2 / 1)",
+      "color": "blue",
+      "ingredients": [
+        "90 dkg hladké mouky (600 g na 2, 300 g na 1)",
+        "60 dkg másla (400 g na 2, 200 g na 1)",
+        "30 dkg cukru moučka (200 g na 2, 100 g na 1)",
+        "5 žloutků (4 na 2, 2 na 1)"
+      ],
+      "steps": [
+        "Na pečicí papír rozválet linecký základ a i s papírem dát do koláčové formy."
+      ]
+    },
+    {
+      "name": "Tvarohová náplň (na 1 koláč; v tabulce i pro 3 / 2)",
+      "color": "blue",
+      "ingredients": [
+        "2 bílky - ušlehat (3 na 3 koláče, 2 na 2)",
+        "2 žloutky (3 na 3 koláče, 2 na 2)",
+        "1 tvaroh (3 na 3 koláče, 2 na 2)",
+        "1 vanilkový cukr (3 na 3 koláče, 2 na 2)",
+        "0,5 vanilkového pudingu (1,5 na 3 koláče, 1 na 2)",
+        "ovoce (např. borůvky)"
+      ],
+      "steps": []
+    },
+    {
+      "name": "Drobenka / posypka (na 2 koláče; v tabulce pro 3 / 2 / 1)",
+      "color": "blue",
+      "ingredients": [
+        "10 dkg másla (150 g na 3 koláče, 100 g na 2, 50 g na 1)",
+        "15 dkg hrubé mouky (225 g na 3 koláče, 150 g na 2, 75 g na 1)",
+        "7,5 dkg cukru moučka (112,5 g na 3 koláče, 75 g na 2, 37,5 g na 1)",
+        "1 vanilkový cukr"
+      ],
+      "steps": [
+        "Pečení: trouba horkovzduch 165 °C, 45 minut."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_204915.jpg"
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Medovníkové koule",
+  "general": {
+    "category": "Dezerty / cukroví",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "brown"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "brown",
+      "ingredients": [
+        "500 g hladké mouky",
+        "2 vejce",
+        "200 g cukru moučka",
+        "2 lžičky jedlé sody",
+        "60 g rozpuštěného másla",
+        "4 lžíce medu"
+      ],
+      "steps": [
+        "Vypracovat těsto (robotem).",
+        "Rozválet na pečicí papír na plech.",
+        "Upéct při 180 °C (asi 10 min), nechat vychladnout.",
+        "Nastrouhat po částech."
+      ]
+    },
+    {
+      "name": "Krém",
+      "color": "brown",
+      "ingredients": [
+        "1 slazené karamelové mléko (Salko)",
+        "250 g změklého másla"
+      ],
+      "steps": [
+        "Vyšlehat karamelové mléko a máslo.",
+        "Vmíchat nastrouhané těsto (trochu nechat na obalování).",
+        "Nechat 2 hodiny ztuhnout v ledničce.",
+        "Dělat kuličky (obalovat ve zbylém těstě)."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210738.jpg"
+}

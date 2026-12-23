@@ -1,0 +1,29 @@
+{
+  "title": "Medové řezy",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "brown"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "brown",
+      "ingredients": [
+        "7 dkg másla",
+        "1 celé vejce",
+        "1 velká lžíce medu",
+        "10 dkg cukru",
+        "1/2 lžíce sody",
+        "35 dkg hladké mouky"
+      ],
+      "steps": [
+        "Máslo, vejce, med a cukr šlehat v páře.",
+        "Po zhoustnutí přidat 1/2 lžíce sody a 35 dkg hladké mouky."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210811.jpg"
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Závin tažený",
+  "general": {
+    "category": "Dezerty",
+    "portions": "4 placky",
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "yellow",
+      "ingredients": [
+        "40 dkg hladké mouky",
+        "1 vejce",
+        "1/8 l vlažné vody",
+        "lžička octa",
+        "špetka soli",
+        "1-2 lžíce tuku do těsta",
+        "strouhanka, cukr, skořice (na posypání)",
+        "15 dkg másla"
+      ],
+      "steps": [
+        "V osolené teplé vodě rozpustit máslo, přidat vejce a ocet.",
+        "Zamíchat do mouky a nechat aspoň půl hodiny odležet.",
+        "Rozdělit na 4 placky."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210345.jpg"
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Nudle",
+  "general": {
+    "category": "Přílohy",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "yellow",
+      "ingredients": [
+        "celý a vejce",
+        "polohrubá mouka"
+      ],
+      "steps": [
+        "Pomalu přidávat mouku, vypracovat těsto, co se nelepí na vál."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_204453.jpg"
+}

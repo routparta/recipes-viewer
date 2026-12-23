@@ -1,0 +1,33 @@
+{
+  "title": "Zapečená cuketa (Draha Kořístková)",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "60 dkg cukety (nastrouhat nahrubo)",
+        "1 hrnek jemných ovesných vloček",
+        "1 cibule (nastrouhat)",
+        "20 dkg tvrdého sýru (nastrouhat)",
+        "1/4 hrnku oleje",
+        "1/2 kypřícího prášku",
+        "3–4 vejce",
+        "slanina nebo salám dle chuti",
+        "2 lžičky Vegety dle chuti (italské bylinky, grilovací koření)",
+        "majoránka, pepř, sůl"
+      ],
+      "steps": [
+        "Vše smícháme, necháme chvíli odležet a dáme na pečicí papír.",
+        "Pečeme v troubě."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_212009.jpg"
+}

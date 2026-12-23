@@ -1,0 +1,27 @@
+{
+  "title": "Ořechové pusinky",
+  "general": {
+    "category": "Dezerty / cukroví",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "yellow",
+      "ingredients": [
+        "1 bílek",
+        "4 dkg krystalu",
+        "4 dkg ořechů"
+      ],
+      "steps": [
+        "Šlehat ve vodní lázni.",
+        "Lžičkou klást na plech.",
+        "Trouba na 150 °C, po 15 minutách stáhnout na 120 °C."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210543.jpg"
+}

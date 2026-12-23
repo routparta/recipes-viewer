@@ -1,0 +1,46 @@
+{
+  "title": "Buchtičky s krémem (Maršálek)",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "yellow",
+      "ingredients": [
+        "500 g hladké mouky",
+        "250 g mléka",
+        "70 g oleje",
+        "1 vejce M",
+        "20 g droždí",
+        "50 g cukru krupice",
+        "5 g soli"
+      ],
+      "steps": [
+        "Všechno dohromady kromě oleje a soli 1 minutu zamíchat (hák), poté přidat olej a sůl a míchat asi 10 minut v robotu.",
+        "Dát do mísy a nechat kynout cca 1 hodinu.",
+        "Vyklopit a přetužit. Roztáhnout ručně, udělat kousky (koule) a házet do pekáče s olejem.",
+        "Potřít olejem na pekáči a nechat kynout.",
+        "Péct na 160 °C, 25–30 minut, horkovzduch."
+      ]
+    },
+    {
+      "name": "Krém",
+      "color": "yellow",
+      "ingredients": [
+        "1 l plnotučného mléka",
+        "75 g cukru krupice",
+        "4 žloutky M",
+        "1 vanilkový lusk",
+        "50 ml rumu",
+        "45 g kukuřičného škrobu"
+      ],
+      "steps": []
+    }
+  ],
+  "source": "IMG_20261223_204528.jpg"
+}

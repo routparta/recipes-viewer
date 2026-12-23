@@ -1,0 +1,63 @@
+{
+  "title": "Štafetky (Mirka van Gils)",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "brown"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "brown",
+      "ingredients": [
+        "140 g bílků",
+        "120 g cukru krupice",
+        "2 g soli",
+        "40 g hladké mouky",
+        "60 g mletých lískových oříšků",
+        "kůra z 1 citronu",
+        "moučkový cukr na posyp"
+      ],
+      "steps": [
+        "Bílky se solí prošleháme, přidáme cukr a citronovou kůru.",
+        "Mouku a mleté oříšky prosejeme. Lehce vmícháme do bílkového sněhu.",
+        "Těsto rozetřeme na pečicí papír na velký plech, moučkovým cukrem pocukrujeme a dáme péct do rozehřáté trouby na 220 °C asi 7 minut."
+      ]
+    },
+    {
+      "name": "Kávový krém",
+      "color": "brown",
+      "ingredients": [
+        "340 ml mléka",
+        "7 g mleté kávy",
+        "75 g cukru",
+        "špetka soli",
+        "4 žloutky",
+        "30 g vanilkového pudinku",
+        "100 g másla",
+        "rum",
+        "čokoláda na namáčení"
+      ],
+      "steps": [
+        "Asi 2/3 mléka vlijeme do kastrůlku a přivedeme k varu.",
+        "V misce rozmícháme žloutky se zbylou 1/3 mléka, s vanilkovým pudinkem a cukrem.",
+        "Do horkého mléka vlijeme žloutkovou směs. Za stálého míchání povaříme.",
+        "Krém potřeme máslem a přikryjeme potravinářskou fólií. Necháme vychladnout.",
+        "Vychladlý krém vyšleháme s máslem, rumem a mletou kávou."
+      ]
+    },
+    {
+      "name": "Dokončení",
+      "color": "brown",
+      "ingredients": [],
+      "steps": [
+        "Na vychladlý plát namažeme kávový krém, rozkrojíme podélně na půl a obě poloviny stočíme do malých roládiček.",
+        "Zatáhneme a dáme vychladit.",
+        "Vychlazené roládičky nakrájíme asi na 5-6 cm špalíčky, kterým namáčíme konce v rozpuštěné čokoládě."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210525.jpg, IMG_20261223_210536.jpg"
+}

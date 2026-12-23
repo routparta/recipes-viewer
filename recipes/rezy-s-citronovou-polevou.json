@@ -1,0 +1,39 @@
+{
+  "title": "Řezy s citronovou polevou",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "yellow",
+      "ingredients": [
+        "6 žloutků",
+        "24 dkg cukru",
+        "24 dkg másla",
+        "24 dkg polohrubé mouky (+ trochu prášku do pečiva)",
+        "1 lžíce kakaa",
+        "6 bílků (sníh)"
+      ],
+      "steps": [
+        "Z 6 bílků ušlehat sníh a spojit s ostatními surovinami."
+      ]
+    },
+    {
+      "name": "Poleva",
+      "color": "yellow",
+      "ingredients": [
+        "šťáva ze 2 citronů",
+        "35 dkg cukru"
+      ],
+      "steps": [
+        "Šťávu z citronů a cukr utřít."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210505.jpg"
+}
