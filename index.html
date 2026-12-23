@@ -9,7 +9,9 @@
   </head>
   <body>
     <header class="site-header">
-      <h1 class="brand"><a href="./">Kuchařka Aleny Urbanové</a></h1>
+      <h1 class="brand">
+        <a href="./">Kuchařka <span class="brand-accent">Aleny Urbanové</span></a>
+      </h1>
     </header>
 
     <main>
@@ -40,9 +42,13 @@
       </section>
     </main>
 
-    <button id="export-button" class="button button-export" type="button" disabled>
-      Exportovat vše
-    </button>
+    <footer class="site-footer">
+      <div class="site-footer-content">
+        <button id="export-button" class="button button-export" type="button" disabled>
+          Exportovat vše
+        </button>
+      </div>
+    </footer>
 
     <dialog id="recipe-dialog" class="recipe-dialog" aria-labelledby="dialog-title">
       <button id="close-dialog" class="close-button" type="button" aria-label="Zavřít recept">×</button>
