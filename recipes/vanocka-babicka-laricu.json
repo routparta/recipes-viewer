@@ -1,0 +1,31 @@
+{
+  "title": "Vánočka (babička Laričů)",
+  "general": {
+    "category": "Pečivo",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Suroviny",
+      "color": "yellow",
+      "ingredients": [
+        "1 kg polohrubé mouky",
+        "1/4 kg másla",
+        "20 dkg moučkového cukru",
+        "4-5 žloutků",
+        "7 dkg kvasnic",
+        "1 vanilka",
+        "citronová kůra z 1 citronu",
+        "stopka rumu",
+        "malá lžička soli (s kopečkem)",
+        "necelého 1/2 l mléka",
+        "balíček rozinek"
+      ],
+      "steps": []
+    }
+  ],
+  "source": "IMG_20261223_210403.jpg"
+}

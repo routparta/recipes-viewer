@@ -1,0 +1,28 @@
+{
+  "title": "Pařížský dort",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "brown"
+  },
+  "sections": [
+    {
+      "name": "Těsto a krém",
+      "color": "brown",
+      "ingredients": [
+        "6 vajec (z bílků sníh)",
+        "18 dkg polohrubé mouky",
+        "celé kakao (půlka do těsta, půlka do šlehačky)",
+        "3 šlehačky",
+        "čokoláda na polití"
+      ],
+      "steps": [
+        "Svařit 3 šlehačky s druhou půlkou kakaa, nechat vychladit do druhého dne v ledničce a pak ušlehat.",
+        "Dort rozpůlit, dát na něj šlehačku a polít vychladlou čokoládou."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210708.jpg"
+}

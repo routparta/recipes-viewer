@@ -1,0 +1,35 @@
+{
+  "title": "Pražnice",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Postup",
+      "color": "yellow",
+      "ingredients": [
+        "houby",
+        "kmín",
+        "voda",
+        "cibulka",
+        "mléko",
+        "sůl, pepř",
+        "krupice",
+        "2-3 vejce",
+        "lžička másla"
+      ],
+      "steps": [
+        "Nakrájet houby na kostky, vydusit s kmínem, případně přilít trochu vody, aby se to nepřipalovalo (cca 15 min).",
+        "Na druhé pánvi osmažit cibulku, vydušené houby na tu cibulku přidat, ještě 5 minut dusit.",
+        "Přidat trochu mléka, osolit, opepřit.",
+        "Když začne mléko bublat, zahustit trochou krupice, max. 5 minut lehce, až to zhoustne.",
+        "Zamíchat 2–3 vejce a nakonec lžičku másla."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210625.jpg"
+}

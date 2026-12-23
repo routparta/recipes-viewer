@@ -1,0 +1,31 @@
+{
+  "title": "Celerová pomazánka",
+  "general": {
+    "category": "Pomazánky",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Ingredience a postup",
+      "color": "green",
+      "ingredients": [
+        "1/2 celeru",
+        "1/2 mrkve",
+        "1 kyselé jablko",
+        "3 lžíce majonézy",
+        "3 lžíce bílého jogurtu",
+        "2 utřené stroužky česneku",
+        "1 lžička nastrouhaného čerstvého zázvoru",
+        "sůl, pepř",
+        "limetková šťáva podle chuti"
+      ],
+      "steps": [
+        "Celer, mrkev a jablko nastrouhat nahrubo a smíchat se zbytkem surovin."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_204606.jpg"
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Knedlíky ovocné (šišky) a z odpalovaného těsta",
+  "general": {
+    "category": "Přílohy / sladká jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Knedlíky ovocné (šišky)",
+      "color": "yellow",
+      "ingredients": [
+        "40 dkg polohrubé mouky",
+        "1/2 l mléka",
+        "trochu soli a cukru",
+        "1 celé vejce",
+        "1 žloutek"
+      ],
+      "steps": [
+        "Mouku, mléko, sůl a cukr spařit (horké mléko, do něj vše zamíchat).",
+        "Nakonec vmíchat vejce."
+      ]
+    },
+    {
+      "name": "Knedlíky z odpalovaného těsta",
+      "color": "yellow",
+      "ingredients": [
+        "1/2 l mléka",
+        "25 dkg hrubé mouky",
+        "5 dkg másla",
+        "2 žloutky",
+        "sůl"
+      ],
+      "steps": [
+        "Do osoleného vroucího mléka s tukem sypeme mouku a rychle mícháme.",
+        "Když těsto prochladne, vmícháme žloutek po žloutku.",
+        "Na vále smícháme s moukou."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_204750.jpg"
+}

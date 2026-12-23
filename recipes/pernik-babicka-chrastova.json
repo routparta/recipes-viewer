@@ -1,0 +1,33 @@
+{
+  "title": "Perník (babička Chrastová)",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "brown"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "brown",
+      "ingredients": [
+        "1/2 kg hladké mouky (trochu polohrubé)",
+        "prášek do perníku",
+        "1/2 l mléka",
+        "1/4 kg cukru",
+        "5 dkg másla",
+        "1 lžíce medu",
+        "1-2 vejce",
+        "ořechy nebo rozinky (případně)",
+        "čokoláda na polití"
+      ],
+      "steps": [
+        "1/2 l mléka zahřát, do toho 1/4 kg cukru, 5 dkg másla a 1 lžíci medu.",
+        "Až to trochu zchladne, dát do mouky s práškem do perníku a přidat 1–2 vejce, případně ořechy nebo rozinky.",
+        "Po upečení otočit, polít čokoládou."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210635.jpg"
+}

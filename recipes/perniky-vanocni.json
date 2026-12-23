@@ -1,0 +1,34 @@
+{
+  "title": "Perníky - vánoční",
+  "general": {
+    "category": "Dezerty / cukroví",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "brown"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "brown",
+      "ingredients": [
+        "25 dkg medu",
+        "14 dkg másla",
+        "20 dkg cukru",
+        "60 dkg hladké mouky",
+        "1 prášek do pečiva",
+        "1/5 lžičky sody",
+        "2 lžičky kakaa",
+        "2 vejce",
+        "koření do perníku"
+      ],
+      "steps": [
+        "Med, máslo a cukr zahřejeme ve vodní lázni (až se cukr rozpustí), necháme vychladnout.",
+        "Pak vše dohromady promícháme. Na vále propracujeme těsto.",
+        "Vyválíme placku asi 0,5 cm silnou.",
+        "Pečeme na pečicím papíře. Při dopékání přepnout na horní ohřev."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210718.jpg"
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Sekaná",
+  "general": {
+    "category": "Hlavní jídla / maso",
+    "portions": "2 sekané",
+    "difficulty": null,
+    "prep_time": "cca 3/4 hod.",
+    "color": "brown"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "brown",
+      "ingredients": [
+        "0,8–1 kg sekané (mletého masa)",
+        "sůl, pepř, kmín, majoránka",
+        "3 vajíčka",
+        "česnek (8 stroužků)",
+        "4 rohlíky (namočit do vody)",
+        "trochu strouhanky"
+      ],
+      "steps": [
+        "Vytvarovat 2 sekané, použít trochu strouhanky, dát do vymaštěného plechu a potřít vajíčkem.",
+        "Podlít a péct při 200 °C nejdříve s víkem.",
+        "Po 20 minutách sundat víko, podlévat vodou a dopékat celkem cca 3/4 hodiny."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_212029.jpg"
+}

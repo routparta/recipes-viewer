@@ -1,0 +1,28 @@
+{
+  "title": "Olejová bábovka",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto (4 vejce; v tabulce i pro 5 / 6 vajec)",
+      "color": "yellow",
+      "ingredients": [
+        "4 vejce (z bílků sníh) [5 / 6]",
+        "20 dkg cukru [25 / 30 dkg]",
+        "25 dkg polohrubé mouky [31 / 37 dkg]",
+        "10 dkg oleje [12,5 / 15 dkg]",
+        "10 dkg mléka [12,5 / 15 dkg]",
+        "1 prášek do pečiva [1 1/4 / 1 1/2]"
+      ],
+      "steps": [
+        "Z bílků ušlehat sníh a smíchat s ostatními surovinami."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210650.jpg"
+}

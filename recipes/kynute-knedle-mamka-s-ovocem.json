@@ -1,0 +1,34 @@
+{
+  "title": "Kynuté knedle (mamka) - s ovocem",
+  "general": {
+    "category": "Sladká jídla",
+    "portions": "cca 20 knedlů",
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto a vaření",
+      "color": "yellow",
+      "ingredients": [
+        "cca 1/2 kg mouky (z toho 35 dkg hrubé a 15 dkg polohrubé)",
+        "1 sáček droždí",
+        "sůl",
+        "1 lžíce cukru",
+        "vlažné mléko (cca 1/4 l, kdyžtak přidat)",
+        "1 vejce",
+        "1 žloutek (poznámka: dává tam 2!)",
+        "1 lžíce oleje nebo sádla (ale nemusí být)",
+        "ovoce na náplň"
+      ],
+      "steps": [
+        "Zadělat těsto a nechat kynout – 2x promíchat v míse, aspoň 1 hodinu.",
+        "Udělat válec, nařezat stejnoměrné kousky, udělat bochánky a nechat chvíli odpočinout.",
+        "Naplnit ovocem.",
+        "Vařit v páře 10 minut – potřít máslem děrovanou mísu, aby se to nelepilo."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_204830.jpg"
+}

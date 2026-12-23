@@ -1,0 +1,36 @@
+{
+  "title": "Vločkové hrudky",
+  "general": {
+    "category": "Dezerty / cukroví",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "brown"
+  },
+  "sections": [
+    {
+      "name": "Těsto a pečení",
+      "color": "brown",
+      "ingredients": [
+        "8 dkg tuku",
+        "8 dkg cukru",
+        "1 vejce",
+        "1/2 lžičky prášku do pečiva",
+        "8 dkg vloček",
+        "10 dkg hladké mouky",
+        "5 dkg rozinek",
+        "vanilka",
+        "citronová kůra",
+        "rum",
+        "špetka skořice",
+        "ořechy",
+        "kandované ovoce"
+      ],
+      "steps": [
+        "Na pečicí papír dělat menší hrudky.",
+        "Péct ve středně vyhřáté troubě."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210440.jpg"
+}

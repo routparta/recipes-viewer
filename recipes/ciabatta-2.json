@@ -1,0 +1,36 @@
+{
+  "title": "Ciabatta",
+  "general": {
+    "category": "Pečivo",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto a pečení",
+      "color": "yellow",
+      "ingredients": [
+        "3 lžíce olivového oleje",
+        "1/2 kostky čerstvého droždí",
+        "1 lžička cukru",
+        "500 g hladké mouky",
+        "1 lžička soli",
+        "350 ml vlažné vody",
+        "čerstvá bazalka (podle chuti)",
+        "černé olivy (podle chuti)",
+        "sušená rajčata (podle chuti)"
+      ],
+      "steps": [
+        "Do mísy nalijeme trochu vlažné vody, lžičku cukru a rozdrobíme droždí -> kvásek.",
+        "Do mísy dáme mouku, sůl, zbytek vlažné vody, olivový olej a kvásek -> těsto -> 20 min kynout.",
+        "Zapracovat olivy a sušená rajčata do těsta -> dalších 20 min kynout.",
+        "Vytvarovat bagety, plech s pečicím papírem, na povrch narýhovat ostrým nožem a nechat 15 min kynout.",
+        "Trouba: 200 °C, cca 20 min.",
+        "Krájet na plátky, polít ochuceným olivovým olejem (bazalka, olivy)."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_204631.jpg, IMG_20261223_204638.jpg"
+}

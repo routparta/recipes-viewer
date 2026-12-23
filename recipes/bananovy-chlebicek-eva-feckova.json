@@ -1,0 +1,40 @@
+{
+  "title": "Banánový chlebíček (Eva Fečková)",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "cca 50 minut",
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto a pečení",
+      "color": "yellow",
+      "ingredients": [
+        "8 lžic másla (208 g)",
+        "1 hrnek cukru krystal (215 g)",
+        "2 vejce",
+        "1/4 hrnku mléka",
+        "1 vanilkový cukr",
+        "4 menší přezrálé banány (320 g)",
+        "2 hrnky hladké mouky (260 g)",
+        "1 lžička sody",
+        "1/4 lžičky soli",
+        "1 vrchovatá hrst ořechů"
+      ],
+      "steps": [
+        "Máslo rozpustíme a necháme zchladnout.",
+        "Troubu předehřejeme na 180 °C, horkovzduch.",
+        "Formu vymažeme a vysypeme hrubou moukou.",
+        "Ořechy nasekáme na menší kusy, banány rozmačkáme.",
+        "Smícháme sypké ingredience, důkladně promícháme a pak přidáme ty zbývající. Mělo by vzniknout hladké těsto s kousky ořechů a menšími kousky banánu.",
+        "Pak vylijeme těsto do formy a pečeme cca 50 minut.",
+        "Hotový chlebíček zkoušíme špejlí. Povrch hotového chlebíčku by měl být zlatohnědý, pokud příliš tmavne, přikryjeme ho v poslední fázi pečení pečicím papírem.",
+        "Po vyndání z trouby necháme 10 minut chladnout ve formě.",
+        "Poté vyklopíme, necháme zchladnout úplně a teprve potom krájíme."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_204541.jpg, IMG_20261223_204553.jpg"
+}

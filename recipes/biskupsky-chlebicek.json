@@ -1,0 +1,36 @@
+{
+  "title": "Biskupský chlebíček",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "brown"
+  },
+  "sections": [
+    {
+      "name": "Těsto a pečení",
+      "color": "brown",
+      "ingredients": [
+        "25 dkg cukru",
+        "3 celá vejce",
+        "5 lžic rozpuštěného másla",
+        "citronová kůra",
+        "40 dkg hladké mouky",
+        "prášek do pečiva",
+        "lžíce medu",
+        "kandované ovoce",
+        "ořechy",
+        "kousky čokolády"
+      ],
+      "steps": [
+        "Cukr, celá vejce, rozpuštěné máslo a citronovou kůru utřít.",
+        "Přidat mouku, prášek do pečiva, lžíci medu, kandované ovoce, ořechy a kousky čokolády.",
+        "Vypracovat těsto, udělat 5 válečků (na 2 plechy).",
+        "Péct na vymazaném a vysypaném plechu dorůžova.",
+        "Horké krájet na šikmé proužky a dát do mikrotenového sáčku."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_204516.jpg"
+}

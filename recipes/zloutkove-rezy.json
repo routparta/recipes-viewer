@@ -1,0 +1,43 @@
+{
+  "title": "Žloutkové řezy",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "yellow",
+      "ingredients": [
+        "1 listové těsto",
+        "žloutek na potření"
+      ],
+      "steps": [
+        "Listové těsto rozdělit na 4 díly – rozválet na 4 obdélníky, potřít žloutkem.",
+        "Před pečením těsto propíchat.",
+        "Upéct na 180 °C."
+      ]
+    },
+    {
+      "name": "Krém",
+      "color": "yellow",
+      "ingredients": [
+        "3/4 l mléka",
+        "4 lžíce polohrubé mouky",
+        "1,5 pudingu",
+        "1 vanilkový cukr",
+        "1 máslo",
+        "15 dkg cukru",
+        "trochu rumu"
+      ],
+      "steps": [
+        "Mléko, polohrubou mouku, puding a vanilkový cukr uvařit.",
+        "Po vychladnutí vyšlehat s 1 máslem, 15 dkg cukru a trochou rumu."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210422.jpg"
+}

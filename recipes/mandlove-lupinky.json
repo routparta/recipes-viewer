@@ -1,0 +1,29 @@
+{
+  "title": "Mandlové lupínky",
+  "general": {
+    "category": "Dezerty / cukroví",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "35-45 min (+ sušení)",
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto a pečení",
+      "color": "yellow",
+      "ingredients": [
+        "4 bílky",
+        "10 dkg pískového cukru",
+        "10 dkg hladké mouky",
+        "10 dkg celých mandlí"
+      ],
+      "steps": [
+        "Ušlehat bílky s cukrem, lehce zamíchat mouku a mandle.",
+        "Pečeme ve formě na srnčí hřbet (160–170 °C asi 35–45 min; pozn.: po 12 min vyndat horní plech, spodní zkontrolovat, 10 min horkovzduch).",
+        "Upečené zabalíme do alobalu.",
+        "Druhý den krájíme na tenké plátky a sušíme v troubě (110 °C)."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210811.jpg, IMG_20261223_210815.jpg"
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Štrúdl na 2 plechy",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "yellow",
+      "ingredients": [
+        "40 dkg hladké mouky",
+        "1,5 dcl vody",
+        "1/2 Hery (Stely / másla) - rozehřát",
+        "2 lžíce octa",
+        "1 žloutek"
+      ],
+      "steps": [
+        "Hnětačem zpracovat s moukou.",
+        "Před koncem hnětení přidat 1 žloutek.",
+        "Pak na vále rukama – 8 dílů."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_204442.jpg"
+}

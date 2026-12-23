@@ -1,0 +1,43 @@
+{
+  "title": "Kokosové řezy",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "brown"
+  },
+  "sections": [
+    {
+      "name": "Korpus",
+      "color": "brown",
+      "ingredients": [
+        "8 bílků",
+        "30 dkg cukru",
+        "10 dkg hrubé mouky + trochu prášku do pečiva",
+        "20 dkg kokosu"
+      ],
+      "steps": [
+        "Ušlehat sníh, do něj zamíchat ostatní suroviny.",
+        "Rozetřít na pomastěný alobal a péct ve středně teplé troubě (200 °C)."
+      ]
+    },
+    {
+      "name": "Náplň a poleva",
+      "color": "brown",
+      "ingredients": [
+        "6 lžic mléka",
+        "6 lžic cukru",
+        "6 žloutků",
+        "6 lžic kakaa",
+        "20 dkg másla",
+        "čokoládová poleva"
+      ],
+      "steps": [
+        "Vše (kromě másla a polevy) ušlehat ve vodní lázni a vmíchat 20 dkg másla.",
+        "Na závěr přelít čokoládovou polevou."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_204819.jpg"
+}

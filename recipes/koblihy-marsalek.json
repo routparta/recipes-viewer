@@ -2,7 +2,7 @@
   "title": "Koblihy Maršálek",
   "general": {
     "category": "Dezerty",
-    "portions": null,
+    "portions": "cca 20 koblih",
     "difficulty": null,
     "prep_time": null,
     "color": "yellow"
@@ -12,19 +12,25 @@
       "name": "Těsto",
       "color": "yellow",
       "ingredients": [
-        "400 g hladké mouky (poznámka: 533)",
-        "150 g hrubé mouky (poznámka: 200)",
-        "3 vejce M (poznámka: 4)",
-        "50 g cukru krupice (poznámka: 66)",
-        "20 g rumu (poznámka: 26)",
-        "90 g másla (poznámka: 120)",
-        "225 g mléka (poznámka: 300)",
-        "30 g droždí (poznámka: 40)",
-        "5 g soli (poznámka: 6,6)",
-        "olej na smažení"
+        "400 g hladké mouky (pozn. přepočet 30 ks: 533 g)",
+        "150 g hrubé mouky (pozn. přepočet 30 ks: 200 g)",
+        "3 vejce M (pozn. přepočet 30 ks: 4)",
+        "50 g cukru krupice (pozn. přepočet 30 ks: 66 g)",
+        "20 g rumu (pozn. přepočet 30 ks: 26 g)",
+        "90 g másla (pozn. přepočet 30 ks: 120 g)",
+        "225 g mléka (pozn. přepočet 30 ks: 300 g)",
+        "30 g droždí (pozn. přepočet 30 ks: 40 g)",
+        "5 g soli (pozn. přepočet 30 ks: 6,6 g)",
+        "citronová kůra",
+        "olej na smažení (170 °C)"
       ],
       "steps": [
-        "Smažit na oleji při cca 170 °C (stupeň 3,5-4,5 / 5)."
+        "1, 2, 3 (mléko ohřáté na cca 30 °C / 38 sekund v mikrovlnce, droždí, lžíce cukru) -> omládek, zamíchat, 30 min nechat.",
+        "4–8 (mouky, vejce, cukr, rum, citronová kůra) přidat – zamíchat v robotu 4–5 min.",
+        "Přidat sůl a máslo -> míchat 15–20 minut, až se těsto nelepí.",
+        "Kynutí – až zdvojnásobí objem, poté přetužit.",
+        "Rozdělit na 50 g kousky, udělat kuličky, dát kynout na plech (cca 20 koblih) cca necelou hodinu.",
+        "Smažit v oleji při 170 °C (stupeň 3,5–4,5 / 5)."
       ]
     },
     {
@@ -32,7 +38,7 @@
       "color": "yellow",
       "ingredients": [
         "300 g mléka",
-        "120 g smetany 33%",
+        "120 g smetany 35%",
         "50 g másla",
         "70 g cukru krupice",
         "10 g vanilkového cukru",
@@ -40,9 +46,9 @@
         "1 vejce M"
       ],
       "steps": [
-        "Uvařit krém (vařit alespoň 2 minuty)."
+        "Vařit aspoň 2 minuty."
       ]
     }
   ],
-  "source": "IMG_20261223_115705.jpg"
+  "source": "IMG_20261223_210845.jpg"
 }

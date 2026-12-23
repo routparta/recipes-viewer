@@ -1,0 +1,33 @@
+{
+  "title": "Roláda z BB sušenek",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "brown"
+  },
+  "sections": [
+    {
+      "name": "Krém a dokončení",
+      "color": "brown",
+      "ingredients": [
+        "BB sušenky",
+        "1/2 másla",
+        "1 žloutek",
+        "malý hrníček cukru",
+        "rum",
+        "vanilkový pudink (uvařit ve vodě)",
+        "kakao"
+      ],
+      "steps": [
+        "Máslo, žloutek, cukr a rum utřít.",
+        "Vanilkový pudink uvařit ve vodě, po vychladnutí smíchat s máslovou směsí.",
+        "Do poloviny krému přidat kakao.",
+        "Střídavě spojovat sušenky tmavým a světlým krémem, zabalit do alobalu.",
+        "Dát na 24 hodin do ledničky, krájet šikmo."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210505.jpg"
+}

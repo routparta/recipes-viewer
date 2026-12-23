@@ -1,0 +1,31 @@
+{
+  "title": "Pizza (apetitonline)",
+  "general": {
+    "category": "Hlavní jídla / pečivo",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto a pečení",
+      "color": "yellow",
+      "ingredients": [
+        "20 g droždí (1/2 kostky)",
+        "1/2 lžičky cukru",
+        "500 g polohrubé mouky (nebo hladká a polohrubá napůl)",
+        "5 lžic olivového oleje",
+        "1 lžička soli",
+        "300 ml vlažné vody"
+      ],
+      "steps": [
+        "Kvásek: droždí do trochy vlažné vody + cukr.",
+        "V míse promíchat mouku, sůl, kvásek. Postupně přilévat 300 ml vlažné vody, propracovat, až vznikne soudržné těsto, prohníst na vále, udělat bochánek, kynout 1–2 hodiny.",
+        "Předehřát plech – na něj přesunout pizzu s papírem a hned péct.",
+        "Troubu předehřívat půl hodiny na 250 °C, péct 10 minut."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210605.jpg"
+}

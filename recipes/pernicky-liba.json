@@ -1,0 +1,39 @@
+{
+  "title": "Perníčky (Líba)",
+  "general": {
+    "category": "Dezerty / cukroví",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "brown"
+  },
+  "sections": [
+    {
+      "name": "1. den",
+      "color": "brown",
+      "ingredients": [
+        "1/4 kg rozpuštěného medu",
+        "10 dkg cukru",
+        "1 vejce",
+        "1/4 kg žitné mouky"
+      ],
+      "steps": [
+        "Smíchat a nechat odležet do druhého dne."
+      ]
+    },
+    {
+      "name": "2. den",
+      "color": "brown",
+      "ingredients": [
+        "1 lžička jedlé sody nebo amonia",
+        "1 lžička rozemletého koření (zázvor, hřebíček, skořice, anýz, badyán)",
+        "mouka (podle potřeby)"
+      ],
+      "steps": [
+        "Druhý den přidat sodu/amonium, koření a podle potřeby ještě mouku.",
+        "Vykrajujeme různé tvary a pečeme na vymaštěném plechu v mírné troubě."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210635.jpg"
+}

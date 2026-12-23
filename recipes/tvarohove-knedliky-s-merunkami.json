@@ -1,0 +1,36 @@
+{
+  "title": "Tvarohové knedlíky s meruňkami",
+  "general": {
+    "category": "Sladká jídla",
+    "portions": 4,
+    "difficulty": "Snadné",
+    "prep_time": "30 minut",
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto a vaření",
+      "color": "yellow",
+      "ingredients": [
+        "250 g měkkého tvarohu",
+        "1 ks vejce",
+        "200 g hrubé mouky + na pomoučnění plochy",
+        "1 lžička prášku do pečiva",
+        "20 ks malých meruněk",
+        "80 g másla",
+        "200 g tvrdého tvarohu",
+        "moučkový cukr",
+        "sůl"
+      ],
+      "steps": [
+        "Tvaroh smíchejte v míse s vejcem a špetkou soli.",
+        "Mouku promíchejte s práškem do pečiva, přidejte k tvarohu, umíchejte kompaktní těsto a nechte ho pár minut odležet. Mezitím dejte vařit velký hrnec s osolenou vodou.",
+        "Těsto vyklopte na pomoučněnou plochu a vytvořte z něj váleček o průměru asi 6 cm. S těstem pracujte zlehka, příliš ho nehněťte.",
+        "Z válečku odkrajujte asi 2 cm dlouhé kousky, každý rozmáčkněte na placičku, doprostřed položte vypeckovanou meruňku, dobře zabalte a ještě zlehka v mouce vyválejte dokulata.",
+        "Knedlíky naskládejte do vroucí vody, zlehka vařečkou odlepte ode dna a vařte 5 minut.",
+        "Hotové slijte a podávejte polité rozpuštěným máslem, posypané nastrouhaným tvarohem a moučkovým cukrem."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_204650.jpg (Recepty.cz / F.O.O.D. červenec/2019)"
+}

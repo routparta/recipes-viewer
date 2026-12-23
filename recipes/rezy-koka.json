@@ -1,0 +1,41 @@
+{
+  "title": "Řezy Koka",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "brown"
+  },
+  "sections": [
+    {
+      "name": "Krém",
+      "color": "brown",
+      "ingredients": [
+        "1/2 másla",
+        "20 dkg cukru",
+        "koka sušenky (rozmačkat)",
+        "1 šlehačka"
+      ],
+      "steps": [
+        "1/2 másla a 20 dkg cukru umíchat.",
+        "Koka sušenky rozmačkat a umíchat se šlehačkou.",
+        "Poté obojí smíchat dohromady."
+      ]
+    },
+    {
+      "name": "Piškot a dokončení",
+      "color": "brown",
+      "ingredients": [
+        "6 vajec",
+        "12 dkg cukru",
+        "12 dkg polohrubé mouky",
+        "čokoláda (na polití)"
+      ],
+      "steps": [
+        "Upečený piškot potřeme krémem a polijeme čokoládou."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210511.jpg"
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Kokosky",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto a sušení",
+      "color": "yellow",
+      "ingredients": [
+        "4 bílky (1 bílek = 2,5 dkg)",
+        "1/4 kg pískového cukru",
+        "20 dkg kokosu",
+        "4 dkg strouhanky"
+      ],
+      "steps": [
+        "Ušlehat bílky, postupně dávat cukr, potom dát do parní lázně a šlehat, až se celá hmota prohřeje.",
+        "Potom zamíchat kokos a strouhanku, dělat malé kokosky.",
+        "Sušit v troubě."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_204739.jpg"
+}

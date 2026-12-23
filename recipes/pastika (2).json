@@ -1,0 +1,46 @@
+{
+  "title": "Paštika",
+  "general": {
+    "category": "Pomazánky / maso",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "brown"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a příprava",
+      "color": "brown",
+      "ingredients": [
+        "1 díl jater (1 kg)",
+        "3 díly tučného masa (bůček, lalok apod., 3 kg)",
+        "3 velké palice česneku",
+        "3 velké cibule (zpěnit na sádle)",
+        "sůl",
+        "nové koření (cca 8–10 kuliček)",
+        "tlučený pepř",
+        "muškátový květ (2 lžičky)",
+        "mletá skořice (2 lžičky)",
+        "špetka cukru",
+        "trochu vývaru (cca 250 ml) – silného",
+        "5 syrových vajec"
+      ],
+      "steps": [
+        "Játra a maso namlít najemno (nebo játra namixovat); maso je možno předpéct, ale nevysušit (při 160 °C cca 2 hodiny, ale aby to neudělalo kůrku).",
+        "Zpěněnou cibuli také namixovat.",
+        "Vše smíchat a tyčovým mixérem ještě domixovat."
+      ]
+    },
+    {
+      "name": "Zavařování",
+      "color": "brown",
+      "ingredients": [],
+      "steps": [
+        "Naplnit sklenice – jen do půlky.",
+        "Zavařit na 90 °C – potom trochu stáhnout, aby to jemně bublalo – 2 hodiny, pak vychladnout.",
+        "2. den ještě jednou převařit."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210726.jpg, IMG_20261223_210732.jpg"
+}

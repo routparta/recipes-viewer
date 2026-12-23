@@ -1,0 +1,31 @@
+{
+  "title": "Halušky",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Těsto a vaření",
+      "color": "yellow",
+      "ingredients": [
+        "1 kg brambor",
+        "sůl",
+        "mléko (3 lžíce)",
+        "hladká + hrubá mouka napůl (cca 10 dkg, aby bylo hustší těsto)",
+        "uvařené zelí (k zamíchání)"
+      ],
+      "steps": [
+        "Brambory najemno nastrouhat a vycedit.",
+        "Přidat sůl, 3 lžíce mléka a mouku napůl (hladkou a hrubou), aby vzniklo hustší těsto.",
+        "Do hodně vařící vody lžičkou odebírat, spadne ke dnu, zamíchat.",
+        "Vařit cca 6 minut.",
+        "Zamíchat do uvařeného zelí."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_204502.jpg"
+}

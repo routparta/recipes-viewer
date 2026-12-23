@@ -1,0 +1,29 @@
+{
+  "title": "Jablka se zázvorem",
+  "general": {
+    "category": "Zavařování",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "red"
+  },
+  "sections": [
+    {
+      "name": "Postup",
+      "color": "red",
+      "ingredients": [
+        "1 kg oloupaných a nadrobno nakrájených jablek (hrušek)",
+        "šťáva ze 2-3 citronů",
+        "30 g zázvoru (nakrájet)",
+        "250 g cukru",
+        "1 pektogel"
+      ],
+      "steps": [
+        "Jablka, šťávu z citronů a nakrájený zázvor povařit 5 minut (přidat trochu vody).",
+        "Smíchat 250 g cukru + 1 pektogel, nasypat do hrnce s jablky a vařit 1 minutu.",
+        "Dát do teplých sklenic a otočit dnem vzhůru."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_204811.jpg"
+}

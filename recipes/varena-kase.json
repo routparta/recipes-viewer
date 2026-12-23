@@ -1,0 +1,30 @@
+{
+  "title": "Vařená kaše",
+  "general": {
+    "category": "Krémy / náplně",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "yellow"
+  },
+  "sections": [
+    {
+      "name": "Postup",
+      "color": "yellow",
+      "ingredients": [
+        "1/2 l mléka",
+        "2 vanilkové pudinky + 2 lžíce maizeny",
+        "2 vanilkové cukry",
+        "10 dkg másla (na uvaření)",
+        "10 dkg cukru (na uvaření)",
+        "25 dkg másla (po vychladnutí)",
+        "15 dkg cukru (po vychladnutí)"
+      ],
+      "steps": [
+        "Mléko, pudinky, maizenu, vanilkové cukry, 10 dkg másla a 10 dkg cukru uvařit.",
+        "Po vychladnutí vmíchat 25 dkg másla a 15 dkg cukru a ušlehat."
+      ]
+    }
+  ],
+  "source": "IMG_20261223_210431.jpg"
+}
