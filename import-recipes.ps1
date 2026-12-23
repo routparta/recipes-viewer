@@ -42,21 +42,14 @@ try {
     Write-Host ""
     Write-Host "This will import recipes into Firebase project $env:FIREBASE_PROJECT_ID."
     Write-Host "Existing Firestore documents with matching IDs will be overwritten."
-    $answer = Read-Host "Continue? [Y/N]"
-
-    if ($answer -match "^y(es)?$") {
-        Write-Host ""
-        & npm.cmd run import-recipes -- ./recipes --images ./recipe-images
-        if ($LASTEXITCODE -ne 0) {
-            throw "Recipe import failed with exit code $LASTEXITCODE."
-        }
-
-        Write-Host ""
-        Write-Host "Import completed successfully."
+    Write-Host ""
+    & npm.cmd run import-recipes -- ./recipes --images ./recipe-images
+    if ($LASTEXITCODE -ne 0) {
+        throw "Recipe import failed with exit code $LASTEXITCODE."
     }
-    else {
-        Write-Host "Import cancelled."
-    }
+
+    Write-Host ""
+    Write-Host "Import completed successfully."
 }
 catch {
     $exitCode = 1

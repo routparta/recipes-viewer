@@ -46,8 +46,8 @@ npm run import-recipes -- ./recipes --images ./recipe-images
 On Windows, double-click `import-recipes.bat` in the project folder to open
 PowerShell and run the importer. The PowerShell script installs dependencies,
 checks Google Cloud authentication (and opens a browser to authenticate if
-needed), then asks before importing. Its window remains open until you press a
-key.
+needed), then imports without a confirmation prompt. Existing matching Firestore
+documents are overwritten. Its window remains open until you press a key.
 
 Omit `--images ./recipe-images` if your JSONs and images share a directory. The
 importer overwrites documents with matching IDs and imports only matching images.
