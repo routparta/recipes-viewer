@@ -82,15 +82,6 @@ main {
 }
 .button-export:hover:not(:disabled) { color: white; background: var(--green); }
 
-.eyebrow {
-  margin: 0 0 10px;
-  color: var(--green);
-  font-size: .73rem;
-  font-weight: 700;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-}
-
 h1, h2, h3 { font-family: "Playfair Display", serif; }
 
 .controls {
@@ -163,23 +154,58 @@ h1, h2, h3 { font-family: "Playfair Display", serif; }
 @keyframes spin { to { transform: rotate(360deg); } }
 
 .recipe-page { width: min(760px, 100%); margin: 0 auto; }
-.back-button {
-  margin: 0 0 18px;
-  padding: 8px 0;
-  border: 0;
-  color: var(--green);
-  background: transparent;
-  font-weight: 600;
-}
-.back-button:hover { text-decoration: underline; }
 .recipe-detail {
+  position: relative;
   padding: clamp(24px, 5vw, 56px);
   border: 1px solid var(--line);
   border-radius: 12px;
   color: #30342b;
   background: var(--paper);
 }
-.recipe-detail h2 { margin: 0; padding-right: 20px; font-size: clamp(1.9rem, 5vw, 2.7rem); line-height: 1.2; }
+.recipe-back-link {
+  position: absolute;
+  top: clamp(24px, 5vw, 56px);
+  left: 0;
+  display: flex;
+  width: 24px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  color: var(--green);
+  background: transparent;
+  font-size: 1.4rem;
+  line-height: 1;
+}
+.recipe-back-link:hover { color: #405437; }
+.recipe-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(100px, 30vw, 220px);
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 22px;
+}
+.recipe-heading-no-image { grid-template-columns: 1fr; }
+.recipe-heading h2 { margin: 0; font-size: clamp(1.9rem, 5vw, 2.7rem); line-height: 1.2; }
+.recipe-heading-image {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  border-radius: 9px;
+  background: #e8e9de;
+}
+.recipe-heading-image:empty { display: none; }
+.recipe-heading-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.recipe-heading-image-error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  color: var(--muted);
+  font-size: .8rem;
+  text-align: center;
+}
 .recipe-meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 13px 0 28px; color: var(--muted); font-size: .9rem; }
 .recipe-meta span { color: #c3bcae; }
 .recipe-section { padding: 20px 0; border-top: 1px solid var(--line); }
@@ -187,8 +213,6 @@ h1, h2, h3 { font-family: "Playfair Display", serif; }
 .recipe-section h4 { margin: 17px 0 8px; color: var(--green); font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
 .recipe-section ul, .recipe-section ol { margin: 0; padding-left: 22px; }
 .recipe-section li { padding: 0 0 7px 3px; line-height: 1.6; }
-.recipe-source { margin-top: 20px; color: var(--muted); font-size: .85rem; overflow-wrap: anywhere; }
-
 @media (max-width: 760px) {
   main { padding-top: 38px; }
   .controls { grid-template-columns: 1fr; }

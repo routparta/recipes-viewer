@@ -13,14 +13,13 @@ const db = getFirestore(app);
 const recipeGrid = document.querySelector("#recipe-grid");
 const recipeListView = document.querySelector("#recipe-list-view");
 const recipePage = document.querySelector("#recipe-page");
-const backToRecipesButton = document.querySelector("#back-to-recipes");
+const recipeDetail = document.querySelector("#recipe-detail");
 const status = document.querySelector("#status");
 const titleSearchInput = document.querySelector("#title-search-input");
 const fulltextSearchInput = document.querySelector("#fulltext-search-input");
 const categorySelect = document.querySelector("#category-select");
 const resultCount = document.querySelector("#result-count");
 const exportButton = document.querySelector("#export-button");
-const recipeDetail = document.querySelector("#recipe-detail");
 const siteTitle = "Kuchařka Aleny Urbanové";
 const recipes = [];
 const imageCache = new Map();
@@ -98,6 +97,30 @@ async function loadTileImage(element) {
   }
 }
 
+async function loadDetailImage(element, recipeId, title) {
+  try {
+    const image = await getRecipeImage(recipeId);
+    if (!element.isConnected) return;
+    if (!image) {
+      element.closest(".recipe-heading").classList.add("recipe-heading-no-image");
+      element.remove();
+      return;
+    }
+    if (!isValidImage(image)) throw new Error(`Invalid image document for recipe ${recipeId}`);
+    const img = document.createElement("img");
+    img.src = `data:${image.contentType};base64,${image.data}`;
+    img.alt = `Obrázek receptu ${title}`;
+    element.replaceChildren(img);
+  } catch (error) {
+    console.error(`Could not load detail image for recipe ${recipeId}:`, error);
+    imageCache.delete(recipeId);
+    if (element.isConnected) {
+      element.textContent = "Obrázek se nepodařilo načíst.";
+      element.classList.add("recipe-heading-image-error");
+    }
+  }
+}
+
 function setStatus(message, isError = false, loading = false) {
   status.hidden = !message;
   status.classList.toggle("status-error", isError);
@@ -165,8 +188,11 @@ function renderRecipeDetail(id) {
   ].filter(Boolean);
 
   recipeDetail.innerHTML = `
-    <p class="eyebrow">${escapeHtml(general.category || "Recept")}</p>
-    <h2 id="recipe-page-title">${escapeHtml(recipe.title || id)}</h2>
+    <button id="recipe-back-button" class="recipe-back-link" type="button" aria-label="Zpět na recepty">←</button>
+    <div class="recipe-heading">
+      <h2 id="recipe-page-title">${escapeHtml(recipe.title || id)}</h2>
+      <span class="recipe-heading-image"></span>
+    </div>
     ${meta.length ? `<p class="recipe-meta">${meta.map(escapeHtml).join(" <span>·</span> ")}</p>` : ""}
     ${(recipe.sections ?? []).map((section, index) => `
       <section class="recipe-section">
@@ -178,7 +204,9 @@ function renderRecipeDetail(id) {
           <h4>Postup</h4>
           <ol>${section.steps.map((step) => `<li>${escapeHtml(step)}</li>`).join("")}</ol>` : ""}
       </section>`).join("")}
-    ${recipe.source ? `<p class="recipe-source">Zdroj: ${escapeHtml(recipe.source)}</p>` : ""}`;
+    `;
+  const imageContainer = recipeDetail.querySelector(".recipe-heading-image");
+  loadDetailImage(imageContainer, id, recipe.title || id);
   document.title = `${recipe.title || id} | ${siteTitle}`;
 }
 
@@ -212,7 +240,7 @@ function handleHistoryChange(event) {
   else window.scrollTo(0, event.state?.recipeListScrollY ?? 0);
 }
 
-function backToRecipes() {
+function returnToRecipeList() {
   if (history.state?.fromRecipeList) {
     history.back();
     return;
@@ -297,7 +325,11 @@ fulltextSearchInput.addEventListener("input", renderRecipes);
 categorySelect.addEventListener("change", renderRecipes);
 exportButton.addEventListener("click", exportRecipes);
 recipeGrid.addEventListener("click", handleRecipeCardClick);
-backToRecipesButton.addEventListener("click", backToRecipes);
+recipeDetail.addEventListener("click", (event) => {
+  if (event.target instanceof Element && event.target.closest("#recipe-back-button")) {
+    returnToRecipeList();
+  }
+});
 window.addEventListener("popstate", handleHistoryChange);
 
 const imageObserver = "IntersectionObserver" in window
