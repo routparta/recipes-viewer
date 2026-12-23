@@ -184,10 +184,11 @@ h1, h2, h3 { font-family: "Playfair Display", serif; }
   background: var(--paper);
 }
 .recipe-back-link {
-  position: absolute;
-  top: clamp(24px, 5vw, 56px);
-  left: clamp(0px, calc(5vw - 24px), 18px);
-  transform: translateY(6px);
+  position: fixed;
+  z-index: 2;
+  top: 50%;
+  left: clamp(8px, 2vw, 24px);
+  transform: translateY(-50%);
   display: flex;
   width: clamp(24px, 3vw, 32px);
   height: clamp(24px, 3vw, 32px);
@@ -197,7 +198,8 @@ h1, h2, h3 { font-family: "Playfair Display", serif; }
   border: 1px solid #deded3;
   border-radius: 50%;
   color: var(--green);
-  background: transparent;
+  background: var(--paper);
+  box-shadow: 0 2px 8px #292d201a;
   font-size: 1.15rem;
   line-height: 1;
 }
