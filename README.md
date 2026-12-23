@@ -43,6 +43,10 @@ export FIREBASE_PROJECT_ID="your-project-id"
 npm run import-recipes -- ./recipes --images ./recipe-images
 ```
 
+On Windows, double-click `import-recipes.bat` in the project folder. The script
+installs dependencies, checks Google Cloud authentication (and opens a browser
+to authenticate if needed), then asks before importing.
+
 Omit `--images ./recipe-images` if your JSONs and images share a directory. The
 importer overwrites documents with matching IDs and imports only matching images.
 Keep credentials outside this repository. No Cloud Storage bucket or Blaze plan
