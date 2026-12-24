@@ -255,7 +255,7 @@ function sortCookbookRecipes(selectedRecipes, sortMode) {
   });
 }
 
-function renderCookbookRecipe({ id, data }, image, index) {
+function renderCookbookRecipe({ id, data }, image, index, startOnOddPage) {
   const recipe = data;
   const general = recipe.general ?? {};
   const meta = [
@@ -270,7 +270,7 @@ function renderCookbookRecipe({ id, data }, image, index) {
     : "";
 
   return `
-    <article id="recipe-${index + 1}" class="recipe">
+    <section id="recipe-${index + 1}" class="recipe${startOnOddPage ? " recipe-start-right" : ""}">
       <header class="recipe-heading" style="--section-background: ${headerColor}">
         <div>
           <h1>${escapeHtml(recipe.title || id)}</h1>
@@ -291,7 +291,7 @@ function renderCookbookRecipe({ id, data }, image, index) {
             <ol>${section.steps.map((step) => `<li>${escapeHtml(step)}</li>`).join("")}</ol>` : ""}
         </section>`;
   }).join("")}
-    </article>`;
+    </section>`;
 }
 
 function renderCookbookContents(selectedRecipes, sortMode) {
@@ -299,7 +299,7 @@ function renderCookbookContents(selectedRecipes, sortMode) {
     return `
       <ul class="contents-list">
         ${selectedRecipes.map(({ id, data }, index) => `
-          <li><a href="#recipe-${index + 1}">${escapeHtml(data.title || id)}</a></li>`).join("")}
+          <li><a href="#recipe-${index + 1}"><span class="contents-title">${escapeHtml(data.title || id)}</span></a></li>`).join("")}
       </ul>`;
   }
 
@@ -319,12 +319,12 @@ function renderCookbookContents(selectedRecipes, sortMode) {
       <h2>${escapeHtml(name)}</h2>
       <ul class="contents-list">
         ${categoryRecipes.map(({ recipe, index }) => `
-          <li><a href="#recipe-${index + 1}">${escapeHtml(recipe.data.title || recipe.id)}</a></li>`).join("")}
+          <li><a href="#recipe-${index + 1}"><span class="contents-title">${escapeHtml(recipe.data.title || recipe.id)}</span></a></li>`).join("")}
       </ul>
     </section>`).join("");
 }
 
-function renderCookbookDocument(selectedRecipes, images, sortMode, startOnOddPage) {
+function renderCookbookDocument(selectedRecipes, images, sortMode, startOnOddPage, coverImageUrl) {
   return `<!doctype html>
     <html lang="cs">
       <head>
@@ -334,7 +334,36 @@ function renderCookbookDocument(selectedRecipes, images, sortMode, startOnOddPag
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
         <style>
-          @page { size: A4; margin: 12mm; }
+          @page {
+            size: A4;
+            margin: 14mm 14mm 18mm;
+          }
+          @page :right {
+            @bottom-left { content: none; }
+            @bottom-right {
+              content: counter(page);
+              color: #777168;
+              font-family: "DM Sans", Arial, sans-serif;
+              font-size: 9pt;
+            }
+          }
+          @page :left {
+            @bottom-left {
+              content: counter(page);
+              color: #777168;
+              font-family: "DM Sans", Arial, sans-serif;
+              font-size: 9pt;
+            }
+            @bottom-right { content: none; }
+          }
+          @page :blank {
+            @bottom-left { content: none; }
+            @bottom-right { content: none; }
+          }
+          @page :first {
+            @bottom-left { content: none; }
+            @bottom-right { content: none; }
+          }
           * { box-sizing: border-box; }
           body {
             margin: 0;
@@ -345,10 +374,46 @@ function renderCookbookDocument(selectedRecipes, images, sortMode, startOnOddPag
             -webkit-print-color-adjust: exact;
             print-color-adjust: exact;
           }
+          .cover {
+            display: grid;
+            width: 100%;
+            height: 265mm;
+            align-content: center;
+            justify-items: center;
+            gap: 12mm;
+            break-after: page;
+          }
+          .cover h1 {
+            margin: 0;
+            font-size: 38pt;
+            line-height: 1.1;
+            text-align: center;
+            text-transform: uppercase;
+          }
+          .cover-author {
+            margin: 0;
+            color: #b7794d;
+            font-family: "Playfair Display", Georgia, serif;
+            font-size: 31pt;
+            line-height: 1.1;
+            text-align: center;
+            text-transform: uppercase;
+          }
+          .cover-image-frame {
+            padding: 3mm;
+            border: 1px solid #d6c6ab;
+            border-radius: 2mm;
+            background: #fffefa;
+          }
+          .cover-image {
+            display: block;
+            width: 145mm;
+            height: 97mm;
+            border-radius: 1mm;
+            object-fit: cover;
+          }
           .recipe { break-before: page; }
-          .recipe:first-child { break-before: auto; }
-          .start-on-odd-page .recipe { page-break-before: right; break-before: right; }
-          .start-on-odd-page .recipe:first-child { page-break-before: auto; break-before: auto; }
+          .recipe-start-right { page-break-before: right; break-before: right; }
           .recipe-heading, .recipe-section {
             margin-bottom: 4mm;
             padding: 5mm;
@@ -379,17 +444,43 @@ function renderCookbookDocument(selectedRecipes, images, sortMode, startOnOddPag
           .contents-category { margin-bottom: 6mm; break-inside: avoid; }
           .contents-category h2 { margin-bottom: 2mm; }
           .contents-list { list-style: none; padding: 0; }
-          .contents-list a { color: inherit; text-decoration: none; }
-          .contents-list li { margin-bottom: 1.5mm; }
-          @media screen {
-            body { max-width: 210mm; margin: 12mm auto; padding: 0 12mm; }
-            .recipe { margin-bottom: 12mm; }
-            .contents-list a { color: #526647; text-decoration: underline; }
+          .contents-list a {
+            display: flex;
+            align-items: baseline;
+            gap: 2mm;
+            color: inherit;
+            text-decoration: none;
           }
+          .contents-list a::before {
+            flex: 1;
+            order: 2;
+            border-bottom: 1px dotted #aaa195;
+            content: "";
+          }
+          .contents-list a::after {
+            order: 3;
+            color: #625e57;
+            content: target-counter(attr(href), page);
+            font-variant-numeric: tabular-nums;
+          }
+          .contents-title { order: 1; }
+          .contents-list li { margin-bottom: 1.5mm; }
         </style>
       </head>
-      <body class="${startOnOddPage ? "start-on-odd-page" : ""}">
-        ${selectedRecipes.map((item, index) => renderCookbookRecipe(item, images[index], index)).join("")}
+      <body>
+        <section class="cover">
+          <h1>Kuchařka</h1>
+          <div class="cover-image-frame">
+            <img class="cover-image" src="${escapeHtml(coverImageUrl)}" alt="">
+          </div>
+          <h2 class="cover-author">Aleny Urbanové</h2>
+        </section>
+        ${selectedRecipes.map((item, index) => renderCookbookRecipe(
+    item,
+    images[index],
+    index,
+    startOnOddPage,
+  )).join("")}
         <section class="table-of-contents">
           <h1>Obsah</h1>
           ${renderCookbookContents(selectedRecipes, sortMode)}
@@ -419,6 +510,7 @@ async function createCookbookPdf() {
 
   try {
     const images = selectedRecipes.map(({ id }) => getRecipeImage(id));
+    const coverImageUrl = new URL("./img/title.jpg", document.baseURI).href;
 
     printWindow.document.open();
     printWindow.document.write(renderCookbookDocument(
@@ -426,10 +518,25 @@ async function createCookbookPdf() {
       images,
       sortMode,
       startOnOddPage,
+      coverImageUrl,
     ));
     printWindow.document.close();
     await Promise.all(Array.from(printWindow.document.images, (image) => image.decode()));
     await printWindow.document.fonts.ready;
+    printWindow.PagedConfig = { auto: false };
+    const paginationScript = printWindow.document.createElement("script");
+    paginationScript.src = "https://unpkg.com/pagedjs@0.5.0/dist/paged.polyfill.js";
+    await new Promise((resolve, reject) => {
+      paginationScript.addEventListener("load", resolve, { once: true });
+      paginationScript.addEventListener("error", () => {
+        reject(new Error("Could not load the print pagination library."));
+      }, { once: true });
+      printWindow.document.head.append(paginationScript);
+    });
+    if (typeof printWindow.PagedPolyfill?.preview !== "function") {
+      throw new Error("Print pagination library did not initialize.");
+    }
+    await printWindow.PagedPolyfill.preview();
     printWindow.focus();
     printWindow.print();
     setStatus("Kuchařka je připravená. V dialogu tisku zvolte „Uložit jako PDF“.");

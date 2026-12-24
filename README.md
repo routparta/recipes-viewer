@@ -5,8 +5,9 @@ from this Git repository; it does not connect to Firebase or Firestore. It
 supports title/ingredient/step search, category filtering, shareable recipe
 detail pages with browser-back navigation, matching image tiles, and ZIP
 export. Select recipes to create a printable cookbook PDF with colored sections,
-optional odd-page starts, alphabetical or category sorting, and a clickable
-contents list. In the print dialog, choose **Save as PDF**.
+an illustrated title page, numbered pages, optional odd-page starts,
+alphabetical or category sorting, and a clickable contents list with page
+numbers. In the print dialog, choose **Save as PDF**.
 
 ## Recipe and image files
 
