@@ -338,7 +338,7 @@ function renderCookbookDocument(selectedRecipes, images, sortMode, startOnOddPag
         <title>${escapeHtml(siteTitle)}</title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
         <style>
           @page {
             size: A4;
@@ -450,20 +450,30 @@ function renderCookbookDocument(selectedRecipes, images, sortMode, startOnOddPag
           .contents-category h2 { margin-bottom: 2mm; }
           .contents-list { list-style: none; padding: 0; }
           .contents-list li {
-            display: flow-root;
+            display: flex;
+            align-items: baseline;
+            gap: 2mm;
             margin-bottom: 1.5mm;
           }
           .contents-list a {
+            display: flex;
+            flex: 1;
+            align-items: baseline;
+            min-width: 0;
             color: inherit;
             text-decoration: underline;
             text-decoration-color: #b7794d;
             text-underline-offset: 1mm;
           }
+          .contents-list a::after {
+            flex: 1;
+            margin: 0 2mm;
+            border-bottom: 1px dotted currentColor;
+            content: "";
+          }
           .contents-page {
-            float: right;
-            margin-left: 3mm;
             color: #625e57;
-            font-variant-numeric: tabular-nums;
+            font-family: "DM Mono", monospace;
           }
           .contents-page::before { content: target-counter(attr(data-target), page); }
         </style>
@@ -490,6 +500,78 @@ function renderCookbookDocument(selectedRecipes, images, sortMode, startOnOddPag
     </html>`;
 }
 
+function loadCookbookScript(targetWindow, src, errorMessage) {
+  return new Promise((resolve, reject) => {
+    const script = targetWindow.document.createElement("script");
+    script.src = src;
+    script.addEventListener("load", resolve, { once: true });
+    script.addEventListener("error", () => reject(new Error(errorMessage)), { once: true });
+    targetWindow.document.head.append(script);
+  });
+}
+
+async function downloadCookbookPdf(targetWindow) {
+  const { document: cookbookDocument } = targetWindow;
+  const pages = Array.from(cookbookDocument.querySelectorAll(".pagedjs_page"));
+  if (pages.length === 0) throw new Error("Cookbook pagination did not produce any pages.");
+  if (typeof targetWindow.html2canvas !== "function") {
+    throw new Error("PDF rendering library did not initialize.");
+  }
+  const { jsPDF } = targetWindow.jspdf ?? {};
+  if (typeof jsPDF !== "function") throw new Error("PDF download library did not initialize.");
+
+  const pdf = new jsPDF({ orientation: "portrait", unit: "mm", format: "a4" });
+  const pageWidth = pdf.internal.pageSize.getWidth();
+  const pageHeight = pdf.internal.pageSize.getHeight();
+  const recipePageNumbers = new Map();
+  pages.forEach((page, pageIndex) => {
+    page.querySelectorAll('[id^="recipe-"]').forEach((target) => {
+      if (!recipePageNumbers.has(target.id)) recipePageNumbers.set(target.id, pageIndex + 1);
+    });
+  });
+
+  for (const [pageIndex, page] of pages.entries()) {
+    if (pageIndex > 0) pdf.addPage();
+    const canvas = await targetWindow.html2canvas(page, {
+      backgroundColor: "#ffffff",
+      scale: 2,
+      useCORS: true,
+    });
+    pdf.addImage(canvas.toDataURL("image/jpeg", 0.95), "JPEG", 0, 0, pageWidth, pageHeight);
+    canvas.width = 0;
+    canvas.height = 0;
+  }
+
+  for (const [pageIndex, page] of pages.entries()) {
+    const pageBounds = page.getBoundingClientRect();
+    for (const link of page.querySelectorAll('.table-of-contents a[href^="#recipe-"]')) {
+      const targetPageNumber = recipePageNumbers.get(link.getAttribute("href").slice(1));
+      if (!targetPageNumber) throw new Error("A cookbook contents link has no recipe page.");
+      pdf.setPage(pageIndex + 1);
+      for (const bounds of link.getClientRects()) {
+        pdf.link(
+          (bounds.left - pageBounds.left) * pageWidth / pageBounds.width,
+          (bounds.top - pageBounds.top) * pageHeight / pageBounds.height,
+          bounds.width * pageWidth / pageBounds.width,
+          bounds.height * pageHeight / pageBounds.height,
+          { pageNumber: targetPageNumber },
+        );
+      }
+    }
+  }
+
+  const downloadWindow = targetWindow.opener ?? targetWindow;
+  const downloadDocument = downloadWindow.document;
+  const downloadUrl = URL.createObjectURL(pdf.output("blob"));
+  const downloadLink = downloadDocument.createElement("a");
+  downloadLink.href = downloadUrl;
+  downloadLink.download = "kucharka-aleny-urbanove.pdf";
+  downloadDocument.body.append(downloadLink);
+  downloadLink.click();
+  downloadLink.remove();
+  downloadWindow.setTimeout(() => URL.revokeObjectURL(downloadUrl), 60_000);
+}
+
 async function createCookbookPdf() {
   const sortMode = cookbookSortSelect.value;
   const startOnOddPage = cookbookOddPages.checked;
@@ -499,15 +581,15 @@ async function createCookbookPdf() {
   );
   if (selectedRecipes.length === 0) return;
 
+  cookbookButton.disabled = true;
+  cookbookButton.textContent = "Vytvářím PDF…";
   const printWindow = window.open("", "_blank");
   if (!printWindow) {
     setStatus("Pro vytvoření PDF povolte v prohlížeči vyskakovací okna.", true);
+    cookbookButton.disabled = selectedRecipeIds.size === 0;
+    cookbookButton.textContent = `Vytvořit PDF (${selectedRecipeIds.size})`;
     return;
   }
-
-  cookbookButton.disabled = true;
-  cookbookButton.textContent = "Připravuji PDF…";
-  setStatus("Připravuji PDF…", false, true);
 
   try {
     const images = selectedRecipes.map(({ id }) => getRecipeImage(id));
@@ -525,26 +607,31 @@ async function createCookbookPdf() {
     await Promise.all(Array.from(printWindow.document.images, (image) => image.decode()));
     await printWindow.document.fonts.ready;
     printWindow.PagedConfig = { auto: false };
-    const paginationScript = printWindow.document.createElement("script");
-    paginationScript.src = "https://unpkg.com/pagedjs@0.5.0/dist/paged.polyfill.js";
-    await new Promise((resolve, reject) => {
-      paginationScript.addEventListener("load", resolve, { once: true });
-      paginationScript.addEventListener("error", () => {
-        reject(new Error("Could not load the print pagination library."));
-      }, { once: true });
-      printWindow.document.head.append(paginationScript);
-    });
+    await loadCookbookScript(
+      printWindow,
+      "https://unpkg.com/pagedjs@0.5.0/dist/paged.polyfill.js",
+      "Could not load the print pagination library.",
+    );
     if (typeof printWindow.PagedPolyfill?.preview !== "function") {
       throw new Error("Print pagination library did not initialize.");
     }
     await printWindow.PagedPolyfill.preview();
-    printWindow.focus();
-    printWindow.print();
-    setStatus("Kuchařka je připravená. V dialogu tisku zvolte „Uložit jako PDF“.");
+    await loadCookbookScript(
+      printWindow,
+      "https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js",
+      "Could not load the PDF rendering library.",
+    );
+    await loadCookbookScript(
+      printWindow,
+      "https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.2/jspdf.umd.min.js",
+      "Could not load the PDF download library.",
+    );
+    await downloadCookbookPdf(printWindow);
+    printWindow.close();
   } catch (error) {
     console.error("Could not create cookbook PDF:", error);
     printWindow.close();
-    setStatus("PDF se nepodařilo připravit. Zkontrolujte připojení a zkuste to znovu.", true);
+    setStatus("PDF se nepodařilo vytvořit. Zkontrolujte připojení a zkuste to znovu.", true);
   } finally {
     cookbookButton.disabled = selectedRecipeIds.size === 0;
     cookbookButton.textContent = `Vytvořit PDF (${selectedRecipeIds.size})`;

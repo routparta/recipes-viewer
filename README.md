@@ -4,10 +4,10 @@ A static Czech recipe browser. The web app loads recipe JSON files and images
 from this Git repository; it does not connect to Firebase or Firestore. It
 supports title/ingredient/step search, category filtering, shareable recipe
 detail pages with browser-back navigation, matching image tiles, and ZIP
-export. Select recipes to create a printable cookbook PDF with colored sections,
+export. Select recipes to download a cookbook PDF with colored sections,
 an illustrated title page, numbered pages, optional odd-page starts,
 alphabetical or category sorting, and a clickable contents list with page
-numbers. In the print dialog, choose **Save as PDF**.
+numbers.
 
 ## Recipe and image files
 
@@ -42,6 +42,5 @@ No Firebase configuration or Firestore rules are needed by the web app.
 
 Each recipe's filename without `.json` is its ID. **Exportovat vše** downloads
 `recepty.zip`, containing `recipes/<id>.json` and available matching images in
-`images/`. **Vytvořit PDF** opens the selected recipes in the browser's print
-dialog; choose **Save as PDF** there to download the cookbook. Its final
-contents page links directly to each recipe in the electronic PDF.
+`images/`. **Vytvořit PDF** downloads a PDF of the selected recipes directly.
+Its final contents page links directly to each recipe.
