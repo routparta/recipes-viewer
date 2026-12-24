@@ -1,15 +1,3 @@
-import { initializeApp } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js";
-import {
-  collection,
-  doc,
-  getDocs,
-  getDoc,
-  getFirestore,
-} from "https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js";
-import { firebaseConfig } from "./firebase-config.js";
-
-const app = initializeApp(firebaseConfig);
-const db = getFirestore(app);
 const recipeGrid = document.querySelector("#recipe-grid");
 const recipeListView = document.querySelector("#recipe-list-view");
 const recipePage = document.querySelector("#recipe-page");
@@ -29,8 +17,7 @@ const welcomeScreen = document.querySelector("#welcome-screen");
 const siteTitle = "Kuchařka Aleny Urbanové";
 const recipes = [];
 const selectedRecipeIds = new Set();
-const imageCache = new Map();
-const imageContentTypes = new Set(["image/avif", "image/gif", "image/jpeg", "image/png", "image/webp"]);
+const recipeImageFiles = new Map();
 const cookbookColors = {
   blue: "#edf2f8",
   brown: "#f5eee7",
@@ -38,16 +25,10 @@ const cookbookColors = {
   red: "#f7ece9",
   yellow: "#faf7e8",
 };
-let imageLoadError = false;
 let welcomeDismissed = false;
 
 function cookbookColor(color) {
   return Object.hasOwn(cookbookColors, color) ? cookbookColors[color] : "#fffefa";
-}
-
-function isConfigured() {
-  return firebaseConfig.apiKey !== "YOUR_FIREBASE_API_KEY"
-    && firebaseConfig.projectId !== "YOUR_FIREBASE_PROJECT_ID";
 }
 
 function escapeHtml(value = "") {
@@ -80,39 +61,38 @@ function recipeText(recipe) {
   ].join(" "));
 }
 
-function isValidImage(image) {
-  return image
-    && imageContentTypes.has(image.contentType)
-    && typeof image.data === "string"
-    && /^[A-Za-z0-9+/]+={0,2}$/.test(image.data);
+function isSafeFileName(fileName) {
+  return typeof fileName === "string"
+    && fileName.length > 0
+    && fileName !== "."
+    && fileName !== ".."
+    && !/[\\/]/.test(fileName);
 }
 
-async function getRecipeImage(recipeId) {
-  if (!imageCache.has(recipeId)) {
-    imageCache.set(recipeId, getDoc(doc(db, "recipeImages", recipeId))
-      .then((snapshot) => snapshot.exists() ? snapshot.data() : null));
-  }
-  return imageCache.get(recipeId);
+function getRecipeImage(recipeId) {
+  const fileName = recipeImageFiles.get(recipeId);
+  if (!fileName) return null;
+  return {
+    fileName,
+    url: new URL(`./recipe-images/${encodeURIComponent(fileName)}`, document.baseURI).href,
+  };
 }
 
 async function loadTileImage(element) {
   const { recipeId } = element.dataset;
+  const image = getRecipeImage(recipeId);
+  if (!image) return;
+
   try {
-    const image = await getRecipeImage(recipeId);
-    if (!element.isConnected || !image) return;
-    if (!isValidImage(image)) throw new Error(`Invalid image document for recipe ${recipeId}`);
     const img = document.createElement("img");
-    img.src = `data:${image.contentType};base64,${image.data}`;
+    img.src = image.url;
     img.alt = "";
     img.loading = "lazy";
+    await img.decode();
+    if (!element.isConnected) return;
     element.replaceChildren(img);
   } catch (error) {
     console.error(`Could not load image for recipe ${recipeId}:`, error);
-    imageLoadError = true;
-    if (element.isConnected) {
-      setStatus("Recepty se načetly, ale některé obrázky se nepodařilo načíst. Zkontrolujte pravidla Firestore.", true);
-    }
-    imageCache.delete(recipeId);
   }
 }
 
@@ -125,14 +105,14 @@ async function loadDetailImage(element, recipeId, title) {
       element.remove();
       return;
     }
-    if (!isValidImage(image)) throw new Error(`Invalid image document for recipe ${recipeId}`);
     const img = document.createElement("img");
-    img.src = `data:${image.contentType};base64,${image.data}`;
+    img.src = image.url;
     img.alt = `Obrázek receptu ${title}`;
+    await img.decode();
+    if (!element.isConnected) return;
     element.replaceChildren(img);
   } catch (error) {
     console.error(`Could not load detail image for recipe ${recipeId}:`, error);
-    imageCache.delete(recipeId);
     if (element.isConnected) {
       element.textContent = "Obrázek se nepodařilo načíst.";
       element.classList.add("recipe-heading-image-error");
@@ -194,7 +174,6 @@ function renderRecipes() {
   });
 
   if (filtered.length === 0 && recipes.length > 0) setStatus("Žádné recepty neodpovídají hledání.");
-  else if (imageLoadError) setStatus("Recepty se načetly, ale některé obrázky se nepodařilo načíst. Zkontrolujte pravidla Firestore.", true);
   else setStatus("");
 }
 
@@ -287,7 +266,7 @@ function renderCookbookRecipe({ id, data }, image, index) {
   ].filter(Boolean);
   const headerColor = cookbookColor(general.color);
   const imageMarkup = image
-    ? `<img class="recipe-image" src="data:${image.contentType};base64,${image.data}" alt="">`
+    ? `<img class="recipe-image" src="${escapeHtml(image.url)}" alt="">`
     : "";
 
   return `
@@ -368,8 +347,8 @@ function renderCookbookDocument(selectedRecipes, images, sortMode, startOnOddPag
           }
           .recipe { break-before: page; }
           .recipe:first-child { break-before: auto; }
-          .start-on-odd-page .recipe { break-before: right; }
-          .start-on-odd-page .recipe:first-child { break-before: auto; }
+          .start-on-odd-page .recipe { page-break-before: right; break-before: right; }
+          .start-on-odd-page .recipe:first-child { page-break-before: auto; break-before: auto; }
           .recipe-heading, .recipe-section {
             margin-bottom: 4mm;
             padding: 5mm;
@@ -439,11 +418,7 @@ async function createCookbookPdf() {
   setStatus("Připravuji PDF…", false, true);
 
   try {
-    const images = await Promise.all(selectedRecipes.map(async ({ id }) => {
-      const image = await getRecipeImage(id);
-      if (image && !isValidImage(image)) throw new Error(`Invalid image data for recipe ${id}`);
-      return image;
-    }));
+    const images = selectedRecipes.map(({ id }) => getRecipeImage(id));
 
     printWindow.document.open();
     printWindow.document.write(renderCookbookDocument(
@@ -522,18 +497,57 @@ function returnToRecipeList() {
 }
 
 async function loadRecipes() {
-  if (!isConfigured()) {
-    setStatus("Nejdřív doplňte Firebase konfiguraci v souboru firebase-config.js.", true);
-    return;
-  }
-
   setStatus("Načítám recepty…", false, true);
   try {
-    const snapshot = await getDocs(collection(db, "recipes"));
-    recipes.splice(0, recipes.length, ...snapshot.docs.map((document) => ({
-      id: document.id,
-      data: document.data(),
-    })).sort((a, b) => (a.data.title ?? a.id).localeCompare(b.data.title ?? b.id, "cs")));
+    const indexResponse = await fetch(new URL("./recipe-index.json", document.baseURI));
+    if (!indexResponse.ok) throw new Error(`Could not load recipe index (${indexResponse.status})`);
+    const index = await indexResponse.json();
+    if (
+      !index
+      || !Array.isArray(index.recipes)
+      || !index.images
+      || typeof index.images !== "object"
+      || Array.isArray(index.images)
+    ) {
+      throw new Error("Recipe index has an invalid format.");
+    }
+
+    const recipeIds = index.recipes;
+    if (
+      recipeIds.some((id) => !isSafeFileName(id))
+      || new Set(recipeIds).size !== recipeIds.length
+    ) {
+      throw new Error("Recipe index contains an invalid or duplicate recipe ID.");
+    }
+
+    const imageEntries = Object.entries(index.images);
+    if (imageEntries.some(([id, fileName]) => (
+      !isSafeFileName(id)
+      || !recipeIds.includes(id)
+      || !isSafeFileName(fileName)
+    ))) {
+      throw new Error("Recipe index contains an invalid image file name.");
+    }
+    recipeImageFiles.clear();
+    imageEntries.forEach(([id, fileName]) => recipeImageFiles.set(id, fileName));
+
+    const loadedRecipes = await Promise.all(recipeIds.map(async (id) => {
+      const recipeResponse = await fetch(new URL(
+        `./recipes/${encodeURIComponent(id)}.json`,
+        document.baseURI,
+      ));
+      if (!recipeResponse.ok) {
+        throw new Error(`Could not load recipe ${id} (${recipeResponse.status})`);
+      }
+      const data = await recipeResponse.json();
+      if (!data || typeof data.title !== "string" || !Array.isArray(data.sections)) {
+        throw new Error(`Recipe ${id} has an invalid format.`);
+      }
+      return { id, data };
+    }));
+
+    recipes.splice(0, recipes.length, ...loadedRecipes
+      .sort((a, b) => (a.data.title ?? a.id).localeCompare(b.data.title ?? b.id, "cs")));
     selectedRecipeIds.clear();
     recipes.forEach(({ id }) => selectedRecipeIds.add(id));
 
@@ -548,7 +562,7 @@ async function loadRecipes() {
     renderCurrentPage();
   } catch (error) {
     console.error("Could not load recipes:", error);
-    setStatus("Recepty se nepodařilo načíst. Zkontrolujte připojení a pravidla Firebase.", true);
+    setStatus("Recepty se nepodařilo načíst. Zkontrolujte recipe-index.json a soubory v recipes/.", true);
   }
 }
 
@@ -567,15 +581,9 @@ async function exportRecipes() {
     await Promise.all(recipes.map(async ({ id }) => {
       const image = await getRecipeImage(id);
       if (!image) return;
-      if (!isValidImage(image)) throw new Error(`Invalid image data for recipe ${id}`);
-      const binary = atob(image.data);
-      const bytes = Uint8Array.from(binary, (character) => character.charCodeAt(0));
-      const extension = image.contentType.split("/")[1].replace("jpeg", "jpg");
-      const fileName = typeof image.fileName === "string"
-        && image.fileName === image.fileName.split(/[\\/]/).pop()
-        ? image.fileName
-        : `${id}.${extension}`;
-      imagesFolder.file(fileName, new Blob([bytes], { type: image.contentType }));
+      const response = await fetch(image.url);
+      if (!response.ok) throw new Error(`Could not load image for recipe ${id} (${response.status})`);
+      imagesFolder.file(image.fileName, await response.blob());
     }));
 
     const archive = await zip.generateAsync({ type: "blob" });
@@ -586,7 +594,7 @@ async function exportRecipes() {
     URL.revokeObjectURL(link.href);
   } catch (error) {
     console.error("Could not export recipes:", error);
-    setStatus("Export se nepodařilo vytvořit. Zkontrolujte dostupnost obrázků a zkuste to znovu.", true);
+    setStatus("Export se nepodařilo vytvořit. Zkontrolujte lokální soubory a zkuste to znovu.", true);
   } finally {
     exportButton.disabled = recipes.length === 0;
     exportButton.textContent = "Exportovat vše";

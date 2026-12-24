@@ -6,6 +6,7 @@
     "node": ">=22"
   },
   "scripts": {
+    "build-recipe-index": "node scripts/build-recipe-index.js",
     "import-recipes": "node scripts/import-recipes.js"
   },
   "dependencies": {
