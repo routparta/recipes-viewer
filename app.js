@@ -270,10 +270,10 @@ function renderCookbookRecipe({ id, data }, image, index, startOnOddPage) {
     : "";
 
   return `
-    <section id="recipe-${index + 1}" class="recipe${startOnOddPage ? " recipe-start-right" : ""}">
+    <section class="recipe${startOnOddPage ? " recipe-start-right" : ""}">
       <header class="recipe-heading" style="--section-background: ${headerColor}">
         <div>
-          <h1>${escapeHtml(recipe.title || id)}</h1>
+          <h1 id="recipe-${index + 1}">${escapeHtml(recipe.title || id)}</h1>
           ${meta.length ? `<p class="recipe-meta">${meta.join(" <span aria-hidden=\"true\">|</span> ")}</p>` : ""}
         </div>
         ${imageMarkup}
@@ -299,7 +299,10 @@ function renderCookbookContents(selectedRecipes, sortMode) {
     return `
       <ul class="contents-list">
         ${selectedRecipes.map(({ id, data }, index) => `
-          <li><a href="#recipe-${index + 1}"><span class="contents-title">${escapeHtml(data.title || id)}</span></a></li>`).join("")}
+          <li>
+            <a href="#recipe-${index + 1}">${escapeHtml(data.title || id)}</a>
+            <span class="contents-page" data-target="#recipe-${index + 1}"></span>
+          </li>`).join("")}
       </ul>`;
   }
 
@@ -319,7 +322,10 @@ function renderCookbookContents(selectedRecipes, sortMode) {
       <h2>${escapeHtml(name)}</h2>
       <ul class="contents-list">
         ${categoryRecipes.map(({ recipe, index }) => `
-          <li><a href="#recipe-${index + 1}"><span class="contents-title">${escapeHtml(recipe.data.title || recipe.id)}</span></a></li>`).join("")}
+          <li>
+            <a href="#recipe-${index + 1}">${escapeHtml(recipe.data.title || recipe.id)}</a>
+            <span class="contents-page" data-target="#recipe-${index + 1}"></span>
+          </li>`).join("")}
       </ul>
     </section>`).join("");
 }
@@ -443,27 +449,23 @@ function renderCookbookDocument(selectedRecipes, images, sortMode, startOnOddPag
           .contents-category { margin-bottom: 6mm; break-inside: avoid; }
           .contents-category h2 { margin-bottom: 2mm; }
           .contents-list { list-style: none; padding: 0; }
+          .contents-list li {
+            display: flow-root;
+            margin-bottom: 1.5mm;
+          }
           .contents-list a {
-            display: flex;
-            align-items: baseline;
-            gap: 2mm;
             color: inherit;
-            text-decoration: none;
+            text-decoration: underline;
+            text-decoration-color: #b7794d;
+            text-underline-offset: 1mm;
           }
-          .contents-list a::before {
-            flex: 1;
-            order: 2;
-            border-bottom: 1px dotted #aaa195;
-            content: "";
-          }
-          .contents-list a::after {
-            order: 3;
+          .contents-page {
+            float: right;
+            margin-left: 3mm;
             color: #625e57;
-            content: target-counter(attr(href), page);
             font-variant-numeric: tabular-nums;
           }
-          .contents-title { order: 1; }
-          .contents-list li { margin-bottom: 1.5mm; }
+          .contents-page::before { content: target-counter(attr(data-target), page); }
         </style>
       </head>
       <body>
