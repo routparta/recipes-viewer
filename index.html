@@ -54,6 +54,29 @@
 
     <footer class="site-footer">
       <div class="site-footer-content">
+        <div class="cookbook-options">
+          <label>
+            <span>Pořadí receptů</span>
+            <select id="cookbook-sort">
+              <option value="alphabetical">Abecedně</option>
+              <option value="category">Podle kategorií a abecedně</option>
+            </select>
+          </label>
+          <label class="odd-page-option">
+            <input id="cookbook-odd-pages" type="checkbox">
+            Začínat na liché straně
+          </label>
+        </div>
+        <div class="cookbook-selection">
+          <label>
+            <input id="select-visible-recipes" type="checkbox" disabled>
+            Vybrat všechny zobrazené
+          </label>
+          <span id="selected-recipe-count" aria-live="polite"></span>
+        </div>
+        <button id="cookbook-button" class="button button-pdf" type="button" disabled>
+          Vytvořit PDF (0)
+        </button>
         <button id="export-button" class="button button-export" type="button" disabled>
           Exportovat vše
         </button>

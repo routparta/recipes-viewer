@@ -3,7 +3,13 @@
 A simple Czech recipe browser backed only by Firebase Cloud Firestore.
 The app supports title/ingredient/step search, category filtering, shareable
 recipe detail pages with browser-back navigation, matching image tiles, and ZIP
-export. Recipe links use the `#recipe/<document-id>` URL fragment.
+export. Select recipes from the list to create a printable cookbook PDF; the
+PDF uses each recipe section's configured color and includes its image when
+available. Choose alphabetical or category-then-alphabetical order and whether
+recipes should start on odd-numbered pages. Each recipe starts on a new page;
+the cookbook ends with a matching, clickable contents list. In the print dialog,
+choose **Save as PDF**. Recipe links use the `#recipe/<document-id>` URL
+fragment.
 
 ## Firebase setup
 
@@ -73,4 +79,6 @@ project being used.
 Each Firestore document uses the same structure as its JSON file. The document
 ID is used as the exported filename. **Exportovat vše** downloads
 `recepty.zip`, containing `recipes/<id>.json` and the matching image files in
-`images/`.
+`images/`. **Vytvořit PDF** opens the selected recipes in the browser's print
+dialog; choose **Save as PDF** there to download the cookbook. Its final
+contents page links directly to each recipe in the electronic PDF.
