@@ -26,9 +26,6 @@ To run the app locally, rebuild the index with Node.js 22 or later:
 npm run build-recipe-index
 ```
 
-The legacy `import-recipes` script can still upload repository files to
-Firestore, but it is optional and is not used by the web app.
-
 ## Run and deploy
 
 Serve this directory over HTTP (ES modules do not work from a `file://` URL):

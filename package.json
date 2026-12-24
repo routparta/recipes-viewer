@@ -6,11 +6,6 @@
     "node": ">=22"
   },
   "scripts": {
-    "build-recipe-index": "node scripts/build-recipe-index.js",
-    "import-recipes": "node scripts/import-recipes.js"
-  },
-  "dependencies": {
-    "firebase-admin": "^14.7.0",
-    "sharp": "^0.35.6"
+    "build-recipe-index": "node scripts/build-recipe-index.js"
   }
 }
