@@ -385,7 +385,7 @@ function renderCookbookDocument(selectedRecipes, images, sortMode, startOnOddPag
           }
           .cover h1 {
             margin: 0;
-            font-size: 38pt;
+            font-size: 40pt;
             line-height: 1.1;
             text-align: center;
             text-transform: uppercase;
@@ -394,10 +394,9 @@ function renderCookbookDocument(selectedRecipes, images, sortMode, startOnOddPag
             margin: 0;
             color: #b7794d;
             font-family: "Playfair Display", Georgia, serif;
-            font-size: 31pt;
+            font-size: 33pt;
             line-height: 1.1;
             text-align: center;
-            text-transform: uppercase;
           }
           .cover-image-frame {
             padding: 3mm;
