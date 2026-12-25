@@ -69,6 +69,70 @@ button { cursor: pointer; }
 .brand a { color: inherit; text-decoration: none; }
 .brand-accent { color: #b7794d; }
 
+.help-toggle {
+  position: fixed;
+  z-index: 20;
+  top: 20px;
+  right: max(5vw, calc((100vw - 1200px) / 2));
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid #deded3;
+  border-radius: 50%;
+  color: var(--muted);
+  background: rgba(255, 254, 250, .88);
+  font-size: .9rem;
+  font-weight: 600;
+}
+.help-toggle:hover, .help-toggle:focus-visible {
+  border-color: var(--green);
+  color: var(--green);
+}
+.help-panel {
+  position: fixed;
+  z-index: 30;
+  inset: 78px max(5vw, calc((100vw - 1200px) / 2)) auto auto;
+  width: min(420px, 90vw);
+  max-height: min(72vh, 640px);
+  overflow: auto;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: #30342b;
+  background: var(--paper);
+  box-shadow: 0 12px 36px #292d2030;
+}
+.help-panel-header {
+  position: sticky;
+  top: -22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: -22px -22px 18px;
+  padding: 18px 22px 10px;
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+.help-panel-header h2 { margin: 0; font-size: 1.35rem; }
+.help-close {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: var(--muted);
+  background: transparent;
+  font-size: 1.4rem;
+  line-height: 1;
+}
+.help-close:hover, .help-close:focus-visible { color: var(--green); background: #52664712; }
+.help-panel section + section { margin-top: 16px; }
+.help-panel h3 { margin: 0 0 5px; font-size: 1rem; }
+.help-panel p { margin: 0; color: var(--muted); font-size: .9rem; line-height: 1.55; }
+
 .button {
   min-height: 42px;
   padding: 0 17px;
@@ -307,6 +371,16 @@ h1, h2, h3 { font-family: "Playfair Display", serif; }
 .recipe-section h4 { margin: 17px 0 8px; color: var(--green); font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
 .recipe-section ul, .recipe-section ol { margin: 0; padding-left: 22px; }
 .recipe-section li { padding: 0 0 7px 3px; line-height: 1.6; }
+.recipe-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+.recipe-action-status { flex-basis: 100%; margin: 0; color: var(--muted); font-size: .85rem; }
+.recipe-action-status:empty { display: none; }
 @media (max-width: 760px) {
   main { padding-top: 38px; }
   .controls { grid-template-columns: 1fr; }

@@ -16,6 +16,9 @@
       <h1 class="brand">
         <a href="./">KUCHAŘKA <span class="brand-accent">Aleny Urbanové</span></a>
       </h1>
+      <button id="help-toggle" class="help-toggle" type="button" aria-label="Otevřít nápovědu" aria-controls="help-panel" aria-expanded="false" title="Nápověda">
+        <span aria-hidden="true">?</span>
+      </button>
     </header>
 
     <main>
@@ -52,7 +55,7 @@
       </section>
     </main>
 
-    <footer class="site-footer">
+    <footer id="site-footer" class="site-footer">
       <div class="site-footer-content">
         <div class="cookbook-options">
           <label>
@@ -82,6 +85,29 @@
         </button>
       </div>
     </footer>
+
+    <dialog id="help-panel" class="help-panel" aria-labelledby="help-title">
+      <div class="help-panel-header">
+        <h2 id="help-title">Nápověda</h2>
+        <button id="help-close" class="help-close" type="button" aria-label="Zavřít nápovědu">×</button>
+      </div>
+      <section>
+        <h3>Hledání receptů</h3>
+        <p>Recepty můžete filtrovat podle názvu, hledat suroviny a postup nebo vybrat kategorii. Zaškrtnutím políčka u receptu ho přidáte do výběru pro kuchařku.</p>
+      </section>
+      <section>
+        <h3>Kuchařka v PDF</h3>
+        <p>Na hlavní stránce vyberte recepty, zvolte jejich pořadí a případně zapněte začínání na liché straně. Tlačítko <strong>Vytvořit PDF</strong> vytvoří kuchařku z vybraných receptů.</p>
+      </section>
+      <section>
+        <h3>Jednotlivý recept</h3>
+        <p>Na stránce receptu vytvoří <strong>Vytvořit PDF</strong> soubor pouze s tímto receptem, bez obálky a obsahu. Stránky se očíslují jen tehdy, když jich je více. <strong>Exportovat recept</strong> stáhne ZIP pouze s receptem a dostupným obrázkem.</p>
+      </section>
+      <section>
+        <h3>Export všech receptů</h3>
+        <p>Na hlavní stránce tlačítko <strong>Exportovat vše</strong> stáhne ZIP se všemi recepty a dostupnými obrázky.</p>
+      </section>
+    </dialog>
 
     <script type="module" src="./app.js"></script>
   </body>
