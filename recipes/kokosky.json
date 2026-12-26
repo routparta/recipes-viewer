@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "yellow"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Těsto a sušení",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "4 bílky (1 bílek = 2,5 dkg)",
         "1/4 kg pískového cukru",

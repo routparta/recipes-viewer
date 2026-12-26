@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "yellow"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Postup",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "houby",
         "kmín",

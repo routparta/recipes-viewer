@@ -1,0 +1,34 @@
+{
+  "title": "Rillettes (Denín Dity P. – Zabíjačka)",
+  "general": {
+    "category": "Ostatní",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "cca 7 hod 30 min",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "1 kg syrového sádla",
+        "500 g vepřové krkovice",
+        "500 g bůčku s kostí a kůží",
+        "500 g vepřové plece",
+        "500 g vepřové kotlety s kostí",
+        "750 ml vody",
+        "2 lžičky soli",
+        "1 lžička čerstvě namletého pepře"
+      ],
+      "steps": [
+        "Ve velkém hrnci vhodném do trouby vyškvaříme sádlo dozlatova, přidáme maso, zamícháme, přilijeme 3/4 l vody a 1 hodinu vaříme na plotně.",
+        "Přikryjeme alobalem a v troubě při 160 °C pečeme 3 hodiny.",
+        "Přihodíme syrovou kost z kotlety, osolíme a pečeme další 3 hodiny (případně podlijeme vodou).",
+        "Přidáme pepř a pečeme ještě půl hodiny.",
+        "Vyndáme kost, odebereme tuk, maso rozmačkáme najemno, naplníme do misek/sklenic a každou zalijeme trochou tuku. V lednici vydrží 14 dní."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_174235.jpg"
+}

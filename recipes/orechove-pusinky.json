@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "yellow"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Suroviny a postup",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "1 bílek",
         "4 dkg krystalu",

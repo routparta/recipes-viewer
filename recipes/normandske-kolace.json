@@ -1,0 +1,32 @@
+{
+  "title": "Normandské koláče",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "křehké těsto na koláč (např. z předchozího receptu)",
+        "máslo (na vymazání formy)",
+        "jablka nebo hrušky",
+        "cukr",
+        "skořice",
+        "1/4 l šlehačky",
+        "2 žloutky",
+        "2 vanilkové cukry"
+      ],
+      "steps": [
+        "Těsto vyválej, dej do máslem vymaštěné formy, zvedni okraje a předpeč v troubě 10 minut.",
+        "Poklaď plátky jablek nebo hrušek naložených v cukru a skořici.",
+        "Smíchej šlehačku se žloutky a vanilkovými cukry, vylij na koláč a nech dopéct."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173352.jpg"
+}

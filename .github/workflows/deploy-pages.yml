@@ -30,7 +30,7 @@ jobs:
         run: |
           mkdir dist
           cp index.html app.js styles.css recipe-index.json dist/
-          cp -R img recipe-images recipes dist/
+          cp -R img recipes dist/
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact

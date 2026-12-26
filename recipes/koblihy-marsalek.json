@@ -5,12 +5,12 @@
     "portions": "cca 20 koblih",
     "difficulty": null,
     "prep_time": null,
-    "color": "yellow"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Těsto",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "400 g hladké mouky (pozn. přepočet 30 ks: 533 g)",
         "150 g hrubé mouky (pozn. přepočet 30 ks: 200 g)",
@@ -35,7 +35,7 @@
     },
     {
       "name": "Vanilkový krém",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "300 g mléka",
         "120 g smetany 35%",

@@ -1,0 +1,35 @@
+{
+  "title": "Lívance s džemem a jogurtem",
+  "general": {
+    "category": "Sladká jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Těsto a dokončení",
+      "color": "green",
+      "ingredients": [
+        "400 g hladké mouky",
+        "asi 1/2 l mléka",
+        "1 vejce",
+        "15 g droždí",
+        "2 lžíce cukru",
+        "sůl",
+        "tuk Iva nebo Isa (na smažení)",
+        "džem",
+        "2 kelímky bílého jogurtu",
+        "moučkový a vanilkový cukr na posypání"
+      ],
+      "steps": [
+        "Do vlažného mléka rozdrobíme droždí, přidáme cukr, vejce, sůl a za stálého šlehání přidáváme po troškách prosátou mouku.",
+        "Nádobu s řídkým těstem na lívance přikryjeme čistým ubrouskem a necháme v teplé místnosti vykynout.",
+        "Vykynuté těsto naléváme na rozehřátý tuk a usmažíme po obou stranách lívance.",
+        "Potřeme je džemem, stočíme nebo přeložíme na půlky, poklademe jogurtem a posypeme moučkovým a vanilkovým cukrem. Hned podáváme."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_172517.jpg"
+}

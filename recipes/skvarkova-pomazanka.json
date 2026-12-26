@@ -1,0 +1,34 @@
+{
+  "title": "Škvarková pomazánka",
+  "general": {
+    "category": "Ostatní",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "3 lžíce plnotučné hořčice",
+        "1 svazek jarní cibulky",
+        "3 vařená vejce",
+        "300 g škvarků",
+        "sůl",
+        "pepř mletý",
+        "česnek",
+        "nakládané okurky",
+        "nakládané feferonky",
+        "trochu sádla (dle potřeby)"
+      ],
+      "steps": [
+        "Škvarky pomeleme a dáme do misky.",
+        "Přidáme pokrájená nebo hrubě nastrouhaná vejce, jemně pokrájenou světlou část cibulek, hořčici, sůl, pepř a promícháme.",
+        "Dle chuti přidáme nakrájenou kyselou okurku, nastrouhaný česnek či nasekanou feferonku. Pokud se špatně roztírá, přidáme trochu sádla."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_174308.jpg, IMG_20261226_174326.jpg"
+}

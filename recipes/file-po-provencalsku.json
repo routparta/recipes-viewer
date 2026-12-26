@@ -1,0 +1,32 @@
+{
+  "title": "Filé po provencálsku",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "plátky ryby (filé)",
+        "sůl",
+        "olivový olej",
+        "paprika",
+        "okurka",
+        "rajčata",
+        "česnek",
+        "provensálské koření"
+      ],
+      "steps": [
+        "Plátky ryby posol a opeč zprudka na olivovém oleji. Dej stranou.",
+        "Do výpeku vlož na nudličky nakrájenou papriku, na kolečka okurku, čtvrtky rajčat a na hrubo nasekaný česnek.",
+        "Zasyp provensálským kořením, jenom prohřej, naaranžuj na rybu a podávej."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173352.jpg"
+}

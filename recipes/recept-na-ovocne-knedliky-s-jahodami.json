@@ -1,0 +1,40 @@
+{
+  "title": "Recept na ovocné knedlíky s jahodami",
+  "general": {
+    "category": "Sladká jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "4–6 minut (vaření)",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Těsto a vaření",
+      "color": "green",
+      "ingredients": [
+        "250 g měkkého tučného tvarohu",
+        "1 vejce M",
+        "70 g másla",
+        "sůl",
+        "vanilinový cukr dle chuti",
+        "cukr krystal dle chuti",
+        "2 citrony (kůra)",
+        "70 g hladké mouky",
+        "70 g dětské krupice",
+        "Tuzemák",
+        "čerstvé jahody",
+        "strouhanka",
+        "skořice",
+        "mletá zakysaná smetana (18 % tuku)",
+        "čerstvá máta"
+      ],
+      "steps": [
+        "Tvaroh smíchejte s vejcem a rozpuštěným máslem, osolte, přidejte vanilinový a krystalový cukr dle chuti, citronovou kůru, mouku a krupici. Dobře zamíchejte a nechte alespoň hodinu odležet v lednici.",
+        "Vodu, ve které se budou knedlíky vařit, ochuťte vanilinovým cukrem, nakrájenou citronovou kůrou a tuzemákem.",
+        "Těsto rozdělte na menší části, do kterých zabalte jahody. Vařte podle velikosti 4–6 minut, jahody by neměly být rozvařené, pouze prohřáté.",
+        "Po uvaření obalte v orestované strouhance s trochou cukru a skořicí. Podávejte se lžící zakysané smetany ozdobené čerstvými jahodami a mátou."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_174121.jpg"
+}

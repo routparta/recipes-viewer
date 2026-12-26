@@ -5,12 +5,12 @@
     "portions": "3 koláče",
     "difficulty": null,
     "prep_time": "45 minut",
-    "color": "blue"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Linecký základ (na 3 koláče / 2 / 1)",
-      "color": "blue",
+      "color": "green",
       "ingredients": [
         "90 dkg hladké mouky (600 g na 2, 300 g na 1)",
         "60 dkg másla (400 g na 2, 200 g na 1)",
@@ -23,7 +23,7 @@
     },
     {
       "name": "Tvarohová náplň (na 1 koláč; v tabulce i pro 3 / 2)",
-      "color": "blue",
+      "color": "green",
       "ingredients": [
         "2 bílky - ušlehat (3 na 3 koláče, 2 na 2)",
         "2 žloutky (3 na 3 koláče, 2 na 2)",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Drobenka / posypka (na 2 koláče; v tabulce pro 3 / 2 / 1)",
-      "color": "blue",
+      "color": "green",
       "ingredients": [
         "10 dkg másla (150 g na 3 koláče, 100 g na 2, 50 g na 1)",
         "15 dkg hrubé mouky (225 g na 3 koláče, 150 g na 2, 75 g na 1)",

@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "yellow"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Těsto a poleva",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "5 vajec (z bílků sníh)",
         "30 dkg cukru",

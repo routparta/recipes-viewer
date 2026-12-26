@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "brown"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Těsto",
-      "color": "brown",
+      "color": "green",
       "ingredients": [
         "500 g hladké mouky",
         "2 vejce",
@@ -28,7 +28,7 @@
     },
     {
       "name": "Krém",
-      "color": "brown",
+      "color": "green",
       "ingredients": [
         "1 slazené karamelové mléko (Salko)",
         "250 g změklého másla"

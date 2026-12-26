@@ -1,0 +1,32 @@
+{
+  "title": "Alsaské kotlety",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "vepřové kotlety",
+        "sůl",
+        "pepř",
+        "česnek",
+        "slanina",
+        "kysané zelí",
+        "máslo",
+        "slabé pivo"
+      ],
+      "steps": [
+        "Osolenou a opepřenou kotletu prořízni do kapsy, vnitřek osol a vytři česnekem.",
+        "Na pánvi osmaž slaninku, přidej kysané zelí a jenom prohřej. Zelí nacpi do kotlet a spíchni párátkem.",
+        "Vlož do pekáče, pokryj vločkami másla, podlej slabým pivem a peč nepřikryté z obou stran."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173424.jpg"
+}

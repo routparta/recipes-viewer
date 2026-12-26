@@ -1,0 +1,31 @@
+{
+  "title": "Crépiaux z Normandie",
+  "general": {
+    "category": "Sladká jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "lívancové těsto s droždím",
+        "jablka",
+        "cukr",
+        "skořice",
+        "calvados nebo rum",
+        "tuk (na vymazání pánví)",
+        "šlehačka (k podávání)"
+      ],
+      "steps": [
+        "Nakrájená jablka dej macerovat do cukru, skořice a calvadosu/rumu.",
+        "Polovinu lívancového těsta vlij na vymaštěnou a rozpálenou pánev, poklaď plátky jablek, nech chvíli zatuhnout a zalij druhou polovinou těsta.",
+        "Pánev překlop na druhou stejně velkou vymaštěnou rozpálenou pánev a nech udělat i z druhé strany. Podávej horké i studené se šlehačkou."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173424.jpg"
+}

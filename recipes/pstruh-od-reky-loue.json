@@ -1,0 +1,31 @@
+{
+  "title": "Pstruh od řeky Loue",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "vykuchaný pstruh",
+        "sůl",
+        "bobkový list",
+        "snítka petrželky",
+        "bílé víno",
+        "máslo",
+        "1 lžíce sladké smetany"
+      ],
+      "steps": [
+        "Vykuchaného pstruha uvnitř i vně osol, do břicha vlož bobkový list a snítku petrželky.",
+        "Vyrovnej do pekáče, podlij bílým vínem, pokryj vločkami másla a peč v troubě.",
+        "Těsně před dohotovením zamíchej do výpeku lžíci sladké smetany."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173416.jpg"
+}

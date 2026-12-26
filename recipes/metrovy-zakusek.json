@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "brown"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Těsto",
-      "color": "brown",
+      "color": "green",
       "ingredients": [
         "5 žloutků",
         "30 dkg moučkového cukru",
@@ -33,7 +33,7 @@
     },
     {
       "name": "Krém (kaše)",
-      "color": "brown",
+      "color": "green",
       "ingredients": [
         "400 g másla (v rozpisu kaše uvedeno 1 máslo)",
         "cukr moučka podle chuti",

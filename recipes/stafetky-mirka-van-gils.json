@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "brown"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Těsto",
-      "color": "brown",
+      "color": "green",
       "ingredients": [
         "140 g bílků",
         "120 g cukru krupice",
@@ -28,7 +28,7 @@
     },
     {
       "name": "Kávový krém",
-      "color": "brown",
+      "color": "green",
       "ingredients": [
         "340 ml mléka",
         "7 g mleté kávy",
@@ -50,7 +50,7 @@
     },
     {
       "name": "Dokončení",
-      "color": "brown",
+      "color": "green",
       "ingredients": [],
       "steps": [
         "Na vychladlý plát namažeme kávový krém, rozkrojíme podélně na půl a obě poloviny stočíme do malých roládiček.",

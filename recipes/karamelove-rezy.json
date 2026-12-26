@@ -1,0 +1,46 @@
+{
+  "title": "Karamelové řezy",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "cca 30 min (pečení)",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Placka",
+      "color": "green",
+      "ingredients": [
+        "20 dkg másla",
+        "15 dkg cukru moučka",
+        "2 lžíce kakaa",
+        "5 žloutků",
+        "5 bílků (sníh)",
+        "4 neplné lžíce hladké mouky",
+        "trochu prášku do pečiva",
+        "12 dkg mletých ořechů"
+      ],
+      "steps": [
+        "Máslo, cukr moučka, kakao a žloutky vyšlehat.",
+        "Vmíchat sníh z 5 bílků, mouku s trochou prášku do pečiva a mleté ořechy.",
+        "Placka se peče zvolna asi půl hodiny."
+      ]
+    },
+    {
+      "name": "Krém a dokončení",
+      "color": "green",
+      "ingredients": [
+        "1 Salko",
+        "25 dkg másla",
+        "čokoláda (na pokapání)"
+      ],
+      "steps": [
+        "1 Salko vařit 2 hodiny v uzavřené konzervě ponořené ve vodě.",
+        "Po vychladnutí (2. den) se šlehá s 25 dkg másla.",
+        "Pokapat čokoládou."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_172919.jpg"
+}

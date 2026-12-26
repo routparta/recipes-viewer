@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "yellow"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Těsto",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "1 kg polohrubé mouky",
         "1/4 kg tuku",
@@ -34,7 +34,7 @@
     },
     {
       "name": "Varianta: koláče / buchty",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "stejný základ, ale méně cukru (-15 dkg)",
         "celá polohrubá mouka + 25 dkg hladké mouky",

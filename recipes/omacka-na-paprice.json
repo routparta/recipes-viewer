@@ -1,0 +1,34 @@
+{
+  "title": "Omáčka na paprice",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "maso z králíka",
+        "sůl",
+        "pepř",
+        "nové koření",
+        "cibule",
+        "sladká paprika",
+        "hotový vývar",
+        "mouka (na zahuštění)",
+        "voda",
+        "smetana"
+      ],
+      "steps": [
+        "Dám vařit maso z králíka do tlakového hrnce se solí, pepřem a novým kořením.",
+        "Cibulku oloupat, dát sladkou papriku, zalít hotovým vývarem, zahustit moukou rozředěnou ve vodě, povařit a polít smetanou.",
+        "Maso obrat a naházet do toho."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_172911.jpg"
+}

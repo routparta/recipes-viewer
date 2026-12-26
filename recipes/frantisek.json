@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "yellow"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Těsto",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "400 g polohrubé mouky",
         "1/2 kostky droždí",
@@ -31,7 +31,7 @@
     },
     {
       "name": "Náplň",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "100 g másla",
         "70 g cukru",

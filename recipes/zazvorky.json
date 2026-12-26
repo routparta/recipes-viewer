@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "yellow"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Těsto",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "28 dkg cukru",
         "1 vejce",
@@ -27,7 +27,7 @@
     },
     {
       "name": "Poleva a pečení",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "10 dkg moučkového cukru",
         "1 bílek"

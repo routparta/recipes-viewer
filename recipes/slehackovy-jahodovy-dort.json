@@ -1,0 +1,51 @@
+{
+  "title": "Šlehačkový jahodový dort",
+  "general": {
+    "category": "Dezerty",
+    "portions": "asi 16 kousků",
+    "difficulty": null,
+    "prep_time": "asi 1,75 hodiny (bez chlazení)",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Korpus",
+      "color": "green",
+      "ingredients": [
+        "3 vejce",
+        "špetka soli",
+        "150 g cukru (50 g do sněhu + 100 g k žloutkům)",
+        "2 balíčky vanilkového cukru",
+        "125 g polohrubé mouky",
+        "25 g Solamylu",
+        "1 lžička prášku do pečiva",
+        "75 g mletých mandlí",
+        "3 polévkové lžíce vody"
+      ],
+      "steps": [
+        "Bílky, sůl a 3 lžíce vody ušleháme na tuhý sníh, postupně přidáváme 50 g cukru a 1 vanilkový cukr.",
+        "Vmícháme žloutky (se 100 g cukru a 1 vanilkovým cukrem), mouku, Solamyl, prášek do pečiva a mandle.",
+        "Dno dortové formy (cca 24 cm) vyložíme papírem, naplníme těstem a pečeme asi 40 min na 175 °C."
+      ]
+    },
+    {
+      "name": "Náplň a zdobení",
+      "color": "green",
+      "ingredients": [
+        "10 plátků bílé želatiny (1 plátek cca 1,5 g)",
+        "750 g jahod",
+        "2 polévkové lžíce citrónové šťávy",
+        "2 kelímky šlehačky",
+        "50 g čokoládových hoblinek nebo čokoládové rýže",
+        "meduňka na ozdobení"
+      ],
+      "steps": [
+        "Namočíme želatinu. Jahody rozmačkáme, přidáme citrónovou šťávu, cukr a vanilkový cukr. Rozpuštěnou želatinu vmícháme do jahodové kaše a dáme do chladu.",
+        "Ušleháme 1 kelímek šlehačky a vmícháme 2/3 jahodové směsi.",
+        "Korpus podélně rozřízneme, potřeme jahodovou šlehačkou, přiklopíme, potřeme zbytkem šlehačky s jahodami a necháme v lednici asi 4 hodiny chladit.",
+        "Zbylou šlehačku ušleháme, potřeme okraj dortu, uděláme kopečky a ozdobíme čokoládou, jahodami a meduňkou."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173800.jpg"
+}

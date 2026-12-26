@@ -1,0 +1,28 @@
+{
+  "title": "Knedlíky z odpalovaného těsta",
+  "general": {
+    "category": "Přílohy",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "1/2 l mléka",
+        "25 dkg hrubé mouky",
+        "5 dkg másla",
+        "2 žloutky",
+        "sůl"
+      ],
+      "steps": [
+        "Do vřelého osoleného mléka s tukem sypeme mouku a stále mícháme.",
+        "Když těsto prochladne, vmícháme žloutky po jednom. Na válu smícháme s moukou."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_172758.jpg"
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Knedlíky z tvarohového těsta",
+  "general": {
+    "category": "Přílohy",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny",
+      "color": "green",
+      "ingredients": [
+        "3 dkg másla",
+        "20 dkg tvarohu",
+        "50 dkg hrubé mouky",
+        "1/4 l mléka",
+        "2 vejce",
+        "sůl"
+      ],
+      "steps": []
+    }
+  ],
+  "source": "IMG_20261226_172758.jpg"
+}

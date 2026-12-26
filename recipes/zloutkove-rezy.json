@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "yellow"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Těsto",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "1 listové těsto",
         "žloutek na potření"
@@ -23,7 +23,7 @@
     },
     {
       "name": "Krém",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "3/4 l mléka",
         "4 lžíce polohrubé mouky",

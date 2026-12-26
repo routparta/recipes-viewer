@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "brown"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Piškot",
-      "color": "brown",
+      "color": "green",
       "ingredients": [
         "6 vajec (z bílků sníh)",
         "12 dkg cukru",
@@ -22,7 +22,7 @@
     },
     {
       "name": "Náplň",
-      "color": "brown",
+      "color": "green",
       "ingredients": [
         "1 máslo",
         "20 dkg cukru",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Poleva",
-      "color": "brown",
+      "color": "green",
       "ingredients": [
         "2 ledové kaštany",
         "5 dkg tuku"

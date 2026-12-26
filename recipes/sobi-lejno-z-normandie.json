@@ -1,0 +1,31 @@
+{
+  "title": "Sobí lejno z Normandie",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "cca 1 hod 30 min",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "cca 1 kg masa",
+        "sůl",
+        "pepř",
+        "dijonská hořčice",
+        "sladká smetana",
+        "1 jablko",
+        "3 palice česneku"
+      ],
+      "steps": [
+        "Maso posol, popeři a potři dijonskou hořčicí. Vlož do pekáče.",
+        "Do třetiny zalij sladkou smetanou, přidej nakrájené jablko a stroužky česneku i se slupkou.",
+        "Přikryj a peč v rozpálené troubě, po 10 minutách zmírni a peč cca 1,5 hodiny. Maso naporcuj a šťávu propasíruj přes síto."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173424.jpg"
+}

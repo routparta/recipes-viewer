@@ -1,0 +1,39 @@
+{
+  "title": "Perník",
+  "general": {
+    "category": "Dezerty",
+    "portions": "2 plechy po 5 válečcích",
+    "difficulty": null,
+    "prep_time": "20–30 minut (pečení)",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Těsto a pečení",
+      "color": "green",
+      "ingredients": [
+        "50 dkg cukru",
+        "4 celá vejce",
+        "30 dkg tekutého medu",
+        "1 kg hladké mouky",
+        "40 zrnek nového koření (utlouct)",
+        "16 hřebíčků (utlouct)",
+        "1 kávová lžička skořice",
+        "1/2 lžičky jedlé sody",
+        "1 balení rozinek",
+        "pomerančová kůra",
+        "1 balení fíků",
+        "cca 20 dkg ořechů",
+        "kandované ovoce (dle chuti)",
+        "vajíčko (na potření)"
+      ],
+      "steps": [
+        "Cukr, vejce a tekutý med vyšlehat.",
+        "Nové koření a hřebíček utlouct a spolu s moukou, skořicí a sodou přidat do těsta.",
+        "Nadrobno pokrájet a vmíchat rozinky, pomerančovou kůru, fíky, ořechy a kandované ovoce.",
+        "Rozdělit na 2 plechy po 5 válečcích, potřít vajíčkem a péct cca 20–30 minut dozlatova."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173145.jpg"
+}

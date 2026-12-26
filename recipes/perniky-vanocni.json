@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "brown"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Suroviny a postup",
-      "color": "brown",
+      "color": "green",
       "ingredients": [
         "25 dkg medu",
         "14 dkg másla",

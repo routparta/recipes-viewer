@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "red"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Zelenina",
-      "color": "red",
+      "color": "green",
       "ingredients": [
         "2,5 kg červené řepy",
         "2,5 kg zelí",
@@ -23,7 +23,7 @@
     },
     {
       "name": "Nálev a zavaření",
-      "color": "red",
+      "color": "green",
       "ingredients": [
         "0,5 l octa",
         "1,5 l vody",

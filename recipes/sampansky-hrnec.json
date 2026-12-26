@@ -1,0 +1,34 @@
+{
+  "title": "Šampaňský hrnec",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "cca 2 hod",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "vepřové kolínko",
+        "slepice",
+        "ostrá klobáska",
+        "sůl",
+        "pepř",
+        "bobkový list",
+        "zelená petrželka",
+        "stroužek česneku",
+        "zelenina v kusech",
+        "sklenička šampaňského"
+      ],
+      "steps": [
+        "Do hrnce vlož vepřové kolínko, slepici a ostrou klobásku, osol, opepři, přidej bobkový list, petrželku, česnek, zeleninu v kusech a skleničku šampaňského.",
+        "Vař 40 minut, vyndej zeleninu a vař ještě hodinu a něco.",
+        "Podávej od každého masa kousek, ozdob zeleninou ohřátou ve vývaru."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173416.jpg"
+}

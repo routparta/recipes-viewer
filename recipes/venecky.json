@@ -1,0 +1,42 @@
+{
+  "title": "Věnečky",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Odpalované těsto a pečení",
+      "color": "green",
+      "ingredients": [
+        "1/4 l vody",
+        "10 dkg tuku",
+        "20 dkg hladké mouky",
+        "5–6 vajec",
+        "trochu soli"
+      ],
+      "steps": [
+        "Přivést do varu vodu, tuk a sůl. Vsypat mouku a míchat, až se těsto nelepí.",
+        "Nechat vychladnout a poté postupně přimíchat vejce po jednom.",
+        "Dělat věnečky na pomaštěný plech, péct v rozpálené troubě. Po 10 min zmírnit, 5 min 3–4 (nalít 2 lžíce vody – na páru)."
+      ]
+    },
+    {
+      "name": "Krém (základ z 1 l mléka; v závorce pro 1/2 l)",
+      "color": "green",
+      "ingredients": [
+        "1 l mléka [1/2 l]",
+        "30 dkg hrubé mouky [15 dkg]",
+        "75 dkg másla [37 dkg]",
+        "1 kg cukru [1/2 kg]",
+        "vanilka",
+        "rum"
+      ],
+      "steps": []
+    }
+  ],
+  "source": "IMG_20261226_173025.jpg, IMG_20261226_173032.jpg"
+}

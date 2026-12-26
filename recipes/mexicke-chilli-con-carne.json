@@ -1,0 +1,43 @@
+{
+  "title": "Mexické chilli con carne",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "1 lžíce oleje",
+        "1 velká cibule",
+        "1 čerstvá červená paprika",
+        "2 stroužky česneku",
+        "1 lžička chilli (nebo méně)",
+        "1 lžíce mleté sladké papriky",
+        "1 lžíce římského kmínu",
+        "500 g mletého hovězího masa",
+        "300 ml hovězího vývaru",
+        "400 g konzervovaných rajčat",
+        "1/2 lžíce sušené majoránky",
+        "2 lžičky rajčatového protlaku",
+        "400 g sterilovaných červených fazolí",
+        "sůl",
+        "čerstvě mletý pepř",
+        "trochu cukru"
+      ],
+      "steps": [
+        "Cibuli nakrájejte na kostičky, papriku na centimetrové kostky, česnek oloupejte a nakrájejte.",
+        "Na oleji asi 5 minut smažte cibuli, přisypte česnek, papriku, chilli, sladkou papriku a kmín, smažte dalších 5 minut.",
+        "Ztlumte plamen, přidejte mleté maso a asi 5 minut míchejte, až se rozdělí a opeče.",
+        "Přilijte vývar, konzervovaná rajčata, přisypte majoránku, cukr, sůl, pepř a rajčatový protlak. Promíchejte.",
+        "Přiveďte k varu, stáhněte plamen a přiklopené probublávejte 20 minut.",
+        "Přidejte slité fazole, povařte dalších 10 minut a nakonec nechte aspoň 10 minut odstát."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173704.jpg"
+}

@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "brown"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Korpus",
-      "color": "brown",
+      "color": "green",
       "ingredients": [
         "8 bílků",
         "30 dkg cukru",
@@ -24,7 +24,7 @@
     },
     {
       "name": "Náplň a poleva",
-      "color": "brown",
+      "color": "green",
       "ingredients": [
         "6 lžic mléka",
         "6 lžic cukru",

@@ -1,0 +1,33 @@
+{
+  "title": "Stánkové langoše",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Těsto a smažení",
+      "color": "green",
+      "ingredients": [
+        "1/2 lžičky cukru",
+        "500 g hladké mouky",
+        "1/2 lžičky soli",
+        "1 balíček droždí (42 g)",
+        "300 ml mléka",
+        "olej (na smažení)"
+      ],
+      "steps": [
+        "Vlažné mléko smícháme s cukrem a rozdrobíme do něj droždí. Kvásek necháme asi 5 minut vzejít v teple.",
+        "Mouku osolíme a prosejeme do mísy. Přidáme kvásek a ručním hnětačem vypracujeme těsto (3–5 minut; lze i ručně).",
+        "Hotové těsto necháme aspoň 30 minut kynout v teple.",
+        "Pak těsto vyválíme na pomoučeném vále na 2 cm široký plát a sklenicí z něj vykrojíme větší kolečka. Ty necháme ještě 10 minut vykynout.",
+        "V pánvi rozpálíme vyšší vrstvu oleje (nebo ve fritéze). Nakynutá kolečka vytáhneme do stran a ihned smažíme v oleji dozlatova.",
+        "Hotové langoše odkládáme na savý papír a doplňujeme vybranými surovinami (sýr, šunka, česnek, kečup, tatarka či marmeláda)."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173906.jpg"
+}

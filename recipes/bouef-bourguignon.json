@@ -1,0 +1,37 @@
+{
+  "title": "Bouef bourguignon (hovězí po burgundsku)",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "asi 1 hod 15 min (dušení)",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "kostky hovězího masa",
+        "sůl",
+        "pepř",
+        "mouka",
+        "mleté nové koření",
+        "olej",
+        "šalotka",
+        "bílá část pórku",
+        "jemně strouhaný celer",
+        "1 rajský protlak",
+        "červené víno",
+        "mrkev"
+      ],
+      "steps": [
+        "Kostky hovězího masa osol, opepři a obal v mouce smíchané s mletým novým kořením. Opeč na oleji a dej stranou.",
+        "Ve výpeku osmahni do hněda šalotku, přidej bílou část pórku a jemně strouhaný celer, společně ještě osmahni.",
+        "Přidej protlak, vrať maso, podlej dobrým červeným vínem a dus asi hodinu a čtvrt.",
+        "Ke konci přidej na kolečka nakrájenou mrkev, nech ji změknout a podávej."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173352.jpg"
+}

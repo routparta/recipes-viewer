@@ -1,0 +1,30 @@
+{
+  "title": "Ďábelské kuře",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "kuře",
+        "sůl",
+        "pepř",
+        "chilli",
+        "rozpuštěné máslo",
+        "strouhanka"
+      ],
+      "steps": [
+        "Kuře rozpůl, částečně vykosti, posol, opepři a posyp chilli, potom naklepej doplacata.",
+        "Potři rozpuštěným máslem a obal ve strouhance.",
+        "Dej péct na mřížku do trouby nad pekáč na zachycení šťávy."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173416.jpg"
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Coq au vin (opilý kohoutek)",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "asi 1 hodina (dušení)",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "kohout nebo kuře",
+        "sůl",
+        "pepř",
+        "mouka",
+        "olej",
+        "šalotky vcelku",
+        "červené víno",
+        "bobkový list",
+        "nové koření",
+        "tymián",
+        "snítka petrželky",
+        "stroužek česneku",
+        "celé žampiony"
+      ],
+      "steps": [
+        "Kohouta nebo kuře naporcuj, osol, opepři, obal v mouce a osmaž na oleji.",
+        "Do výpeku dej usmažit šalotky vcelku, vrať maso, podlej červeným vínem, ochuť bobkovým listem, novým kořením, tymiánem, snítkou petrželky a stroužkem česneku.",
+        "Dus pod poklicí asi hodinu, ke konci přidej celé žampiony a podávej."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173352.jpg"
+}

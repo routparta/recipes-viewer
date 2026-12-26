@@ -1,0 +1,48 @@
+{
+  "title": "Palačinky",
+  "general": {
+    "category": "Sladká jídla",
+    "portions": "asi 12 kusů",
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "green",
+      "ingredients": [
+        "6 dl mléka",
+        "3 vejce",
+        "300 g polohrubé mouky",
+        "sůl",
+        "tuk na pečení",
+        "moučkový a vanilkový cukr na posypání"
+      ],
+      "steps": [
+        "Vejce, mléko a sůl rozšleháme a po částech přidáváme prosátou mouku.",
+        "Hladké těsto necháme chvíli stát, potom na tuku upečeme po obou stranách tenké palačinky.",
+        "Potíráme je různými náplněmi, stočíme do ruliček nebo přeložíme jako šátečky a pocukrujeme."
+      ]
+    },
+    {
+      "name": "Varianty náplní",
+      "color": "green",
+      "ingredients": [
+        "džem nebo klevela",
+        "med a citrónová šťáva",
+        "jablka, máslo, cukr, citrónová šťáva, skořice (na dušená jablka)",
+        "džem, rum, zavařený kompot, rozinky, ořechová jádra",
+        "zmrzlina, šlehačka, kompotované nebo čerstvé ovoce, kakao / Granko"
+      ],
+      "steps": [
+        "S džemem nebo s klevelou.",
+        "Pokapané medem a citrónovou šťávou a pocukrované.",
+        "S dušenými jablky: oloupaná jablka bez jádřinců pokrájíme na tenké plátky a podusíme s trochou másla, s cukrem, citrónovou šťávou a se skořicí na středně hustou kaši.",
+        "S ovocnou směsí s ořechovými jádry: džem promícháme s rumem, pokrájeným kompotem, opláchnutými rozinkami a pokrájenými ořechovými jádry.",
+        "Se zmrzlinou a šlehačkou (1 palačinka na porci): horké palačinky potřeme tence džemem, naplníme zmrzlinou, stočíme do ruliček a ozdobíme šlehačkou a kompotovaným nebo čerstvým ovocem a kakaem / Grankem."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_172536.jpg"
+}

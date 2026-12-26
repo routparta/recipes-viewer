@@ -1,0 +1,29 @@
+{
+  "title": "Bezová šťáva",
+  "general": {
+    "category": "Nápoje",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "2 l svařené vody (ochlazené)",
+        "25 bezových květů (opraných)",
+        "2 kg cukru",
+        "50 g kyseliny citronové",
+        "2 g kyseliny sorbové"
+      ],
+      "steps": [
+        "Do 2 l svařené ochlazené vody namočit 25 opraných bezových květů.",
+        "Za 24 hodin scedit a nasypat 2 kg cukru a 50 g kyseliny citronové.",
+        "Po rozpuštění znovu scedit a přidat 2 g kyseliny sorbové."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173152.jpg"
+}

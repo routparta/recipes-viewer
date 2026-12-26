@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "yellow"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Těsto",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "6 žloutků",
         "24 dkg cukru",
@@ -25,7 +25,7 @@
     },
     {
       "name": "Poleva",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "šťáva ze 2 citronů",
         "35 dkg cukru"

@@ -1,0 +1,30 @@
+{
+  "title": "Zelené tyčinky k vínku",
+  "general": {
+    "category": "Ostatní",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "olivový olej",
+        "dijonská hořčice",
+        "utřený stroužek česneku",
+        "sůl",
+        "bílý pepř",
+        "citronová šťáva",
+        "řapíkatý celer"
+      ],
+      "steps": [
+        "Smíchej olivový olej s dijonskou hořčicí, česnekem, solí, bílým pepřem a citronovou šťávou.",
+        "Ušlehej, dej do vyšší nádobky a namáčej nařezané tyčinky řapíkatého celeru."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173416.jpg"
+}

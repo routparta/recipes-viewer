@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "red"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Postup",
-      "color": "red",
+      "color": "green",
       "ingredients": [
         "1 kg oloupaných a nadrobno nakrájených jablek (hrušek)",
         "šťáva ze 2-3 citronů",

@@ -15,8 +15,9 @@ help panel describing search, PDF, and export features.
 ## Recipe and image files
 
 - Store recipes as `recipes/<id>.json`.
-- Store matching recipe images in `recipe-images/` using the recipe ID as the
-  image filename (for example, `recipe-images/lisko-orechove-beze-s-mascarpone.jpg`).
+- Store matching recipe images in `img/recipes/` using the recipe ID as the
+  image filename (for example, `img/recipes/lisko-orechove-beze-s-mascarpone.jpg`).
+- Category fallback illustrations for recipe tiles are stored in `img/default/`.
 - The welcome image is `img/title.jpg`.
 
 The browser cannot list files in a static directory, so `recipe-index.json`

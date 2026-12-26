@@ -1,0 +1,34 @@
+{
+  "title": "Králík na hořčici",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "kousky králíka",
+        "sůl",
+        "dijonská hořčice",
+        "plátky anglické slaniny",
+        "máslo (na vymazání)",
+        "tymián",
+        "1 sklenička bílého vína",
+        "vařené brambory",
+        "česnek",
+        "zelená petrželka"
+      ],
+      "steps": [
+        "Kousky králíka posol, potři dijonskou hořčicí a zabal do plátků anglické slaniny.",
+        "Vlož na máslem vymaštěný pekáč, posyp hustě tymiánem, podlej skleničkou bílého vína a peč pěkně do červena.",
+        "Maso vyjmi a do výpeku dej opéct vařené brambory s česnekem a zelenou petrželkou."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173352.jpg"
+}

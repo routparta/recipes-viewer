@@ -1,0 +1,28 @@
+{
+  "title": "Halušky",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "3–4 min (vaření)",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "syrové brambory",
+        "hladká mouka (dle potřeby)",
+        "sůl",
+        "voda (na vaření)"
+      ],
+      "steps": [
+        "Nastrouhat syrové brambory (nebo namixovat), vložit na cedník, aby vytekla voda.",
+        "Podle potřeby dát hladkou mouku a sůl, vypracovat těsto.",
+        "Mokrou lžící vykrajovat válečky a házet do vroucí osolené vody. Jakmile vyplavou, vařit 3–4 minuty."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_172837.jpg"
+}

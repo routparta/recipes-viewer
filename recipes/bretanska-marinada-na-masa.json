@@ -1,0 +1,32 @@
+{
+  "title": "Bretaňská marináda na masa",
+  "general": {
+    "category": "Ostatní",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "máslo",
+        "trocha oleje",
+        "1 lžíce hořčice",
+        "zelená část z řapíkatého celeru",
+        "utřený česnek",
+        "sůl",
+        "šalotky",
+        "vývar nebo víno (na podlití)"
+      ],
+      "steps": [
+        "Rozpusť máslo v troše oleje, přidej hořčici, zelenou část z řapíkatého celeru, česnek a sůl.",
+        "Ještě teplým pokryj maso a nech přes noc macerovat.",
+        "Vlož do pekáče, oblož šalotkami, podlij vývarem nebo vínem a upeč v troubě."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173416.jpg"
+}

@@ -5,12 +5,12 @@
     "portions": 4,
     "difficulty": "Snadné",
     "prep_time": "30 minut",
-    "color": "yellow"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Těsto a vaření",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "250 g měkkého tvarohu",
         "1 ks vejce",

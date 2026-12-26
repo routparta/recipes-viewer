@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "yellow"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Knedlíky ovocné (šišky)",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "40 dkg polohrubé mouky",
         "1/2 l mléka",
@@ -25,7 +25,7 @@
     },
     {
       "name": "Knedlíky z odpalovaného těsta",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "1/2 l mléka",
         "25 dkg hrubé mouky",

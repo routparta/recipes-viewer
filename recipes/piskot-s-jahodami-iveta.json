@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "red"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Piškot",
-      "color": "red",
+      "color": "green",
       "ingredients": [
         "6 žloutků",
         "5 lžic polohrubé mouky",
@@ -24,7 +24,7 @@
     },
     {
       "name": "Poleva",
-      "color": "red",
+      "color": "green",
       "ingredients": [
         "3/4 l dřeně (jahodové)",
         "1/4 l vody",

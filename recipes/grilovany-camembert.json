@@ -1,0 +1,31 @@
+{
+  "title": "Grilovaný camembert",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "cca 7 min (grilování)",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "camembert v dřevěné krabičce",
+        "máslo",
+        "petrželka",
+        "bílý pepř",
+        "1 stroužek česneku",
+        "sůl",
+        "rohlíky"
+      ],
+      "steps": [
+        "Sýr vyjmi z dřevěné krabičky, papír zahoď a vrať sýr do krabičky. Nahoře ho prořízni do kříže.",
+        "Potři bylinkovým máslem (petrželka, bílý pepř, česnek, sůl).",
+        "Společně s polovinami rohlíků dej grilovat na rošt na cca 7 minut. Sýr nabírej rohlíkem."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173424.jpg"
+}

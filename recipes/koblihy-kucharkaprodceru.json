@@ -5,12 +5,12 @@
     "portions": "20 koblih",
     "difficulty": null,
     "prep_time": null,
-    "color": "yellow"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Těsto",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "500 g hladké mouky (pozn. přepočet: 750 g)",
         "35 g droždí (pozn. přepočet: 52,5 g)",
@@ -37,7 +37,7 @@
     },
     {
       "name": "Náplň mák",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "100 ml mléka",
         "60 g krupicového cukru",

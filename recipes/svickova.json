@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "brown"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Nálev a marinování",
-      "color": "brown",
+      "color": "green",
       "ingredients": [
         "1 l vody",
         "sůl",
@@ -34,7 +34,7 @@
     },
     {
       "name": "Pečení a omáčka",
-      "color": "brown",
+      "color": "green",
       "ingredients": [
         "máslo",
         "1 cibule",

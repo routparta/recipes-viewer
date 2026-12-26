@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "red"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Nálev",
-      "color": "red",
+      "color": "green",
       "ingredients": [
         "1 l vody",
         "1/2 l octa",
@@ -26,7 +26,7 @@
     },
     {
       "name": "Řepa a sterilování",
-      "color": "red",
+      "color": "green",
       "ingredients": [
         "uvařená červená řepa"
       ],

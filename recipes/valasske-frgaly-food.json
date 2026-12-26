@@ -1,0 +1,77 @@
+{
+  "title": "Valašské frgály dle časopisu F.O.O.D.",
+  "general": {
+    "category": "Dezerty",
+    "portions": "4",
+    "difficulty": "Střední",
+    "prep_time": "75 minut",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "green",
+      "ingredients": [
+        "400 g hladká mouka",
+        "200 g hrubá mouka",
+        "1 špetka sůl",
+        "120 g moučkový cukr",
+        "120 g rozpuštěné máslo",
+        "citronová kůra",
+        "150 ml mléko",
+        "30 g droždí",
+        "máslo rozpuštěné (na pokapání)"
+      ],
+      "steps": [
+        "Z části vlažného mléka, droždí, trošky cukru a mouky si připravte kvásek.",
+        "Přidejte jej k mouce se solí a zbylými surovinami a zpracujte na vláčné, nepříliš tuhé těsto.",
+        "Po vykynutí těsto rozdělte na zhruba 4 díly. Na moukou posypaném vále vyválejte kulaté placky a dejte na plech vyložený pečicím papírem.",
+        "Potřete připravenou náplní, posypte drobenkou smíchanou z uvedených surovin.",
+        "Pečte v troubě předehřáté na 180 °C. Ještě horké pokapejte rozpuštěným máslem s trochou rumu."
+      ]
+    },
+    {
+      "name": "Náplň (hrušková/jablečná)",
+      "color": "green",
+      "ingredients": [
+        "300 g sušené hrušky",
+        "200 g sušená jablka",
+        "150 g cukr",
+        "badyán",
+        "hnědý rum (možno)"
+      ],
+      "steps": [
+        "Uvařte všechno sušené ovoce ve vodě s kořením. Sceďte a umelte na masovém mlýnku.",
+        "Podle potřeby zřeďte trochou vývaru, ve kterém se ovoce vařilo, a rumem."
+      ]
+    },
+    {
+      "name": "Drobenka",
+      "color": "green",
+      "ingredients": [
+        "250 g polohrubá mouka",
+        "200 g máslo",
+        "200 g moučkový cukr",
+        "hnědý rum"
+      ],
+      "steps": []
+    },
+    {
+      "name": "Tip: Zelná náplň",
+      "color": "green",
+      "ingredients": [
+        "500 g najemno nakrouhaného zelí",
+        "sůl",
+        "40 g másla",
+        "50 g cukru",
+        "50 g namočených rozinek",
+        "mletá skořice"
+      ],
+      "steps": [
+        "Zelí spařte a ve velmi malém množství vody poduste doměkka s troškou soli.",
+        "Přidejte máslo, cukr, namočené rozinky, ochuťte mletou skořicí, možná i malinko dosolte a po vychladnutí naneste na koláčové těsto a upečte."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_174017.jpg"
+}

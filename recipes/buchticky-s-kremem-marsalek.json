@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "yellow"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Těsto",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "500 g hladké mouky",
         "250 g mléka",
@@ -30,7 +30,7 @@
     },
     {
       "name": "Krém",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "1 l plnotučného mléka",
         "75 g cukru krupice",

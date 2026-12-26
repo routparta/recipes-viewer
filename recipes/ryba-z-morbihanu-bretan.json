@@ -1,0 +1,31 @@
+{
+  "title": "Ryba z Morbihanu (Bretaň)",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "plátky ryby",
+        "máslo",
+        "sůl",
+        "bílý pepř",
+        "sterilovaný celer",
+        "šlehačka",
+        "camembert"
+      ],
+      "steps": [
+        "Plátky ryby dej do máslem vymaštěného pekáčku, posol a opepři bílým pepřem.",
+        "Posyp okapaným sterilovaným celerem, zalij šlehačkou a posyp nakrájeným camembertem.",
+        "Dej zapéct do rozpálené trouby."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173424.jpg"
+}

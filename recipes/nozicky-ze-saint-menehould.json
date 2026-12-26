@@ -1,0 +1,30 @@
+{
+  "title": "Nožičky ze Saint Menehould",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "8 hod (vaření)",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "vepřové nožky",
+        "sůl",
+        "pepř",
+        "divoké koření",
+        "zelenina",
+        "kukuřičná strouhanka"
+      ],
+      "steps": [
+        "Vepřové nožky důkladně očisti, rozřízni, řez osol a opepři, svaž provázkem k sobě.",
+        "Vař v osolené vodě spolu s divokým kořením a zeleninou mírným varem (mijoter) 8 hodin.",
+        "Poté provázek přeřízni a každou půlku ještě vařící obal v kukuřičné strouhance a dej péct do trouby dozlatova."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173416.jpg"
+}

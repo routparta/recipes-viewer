@@ -1,0 +1,44 @@
+{
+  "title": "Domácí vafle",
+  "general": {
+    "category": "Sladká jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "375 ml mléka",
+        "1/2 lžičky soli",
+        "1,5 lžíce cukru krupice",
+        "3 vejce",
+        "440 ml hladké mouky",
+        "8 lžic oleje",
+        "1/2 balíčku prášku do pečiva",
+        "šlehačka (na ozdobu)",
+        "džem, marmeláda nebo čokoládová poleva (na potření)"
+      ],
+      "steps": [
+        "Rozklepneme vejce a oddělíme bílky od žloutků. Z bílků ušleháme tuhý sníh.",
+        "V míse smícháme mouku, sůl, cukr, prášek do pečiva a zašleháme žloutky, olej a mléko. Šleháme, dokud těsto není úplně hladké.",
+        "Lehce vmícháme sníh a ve vaflovači upečeme. Ještě vlažné potíráme a zdobíme."
+      ]
+    },
+    {
+      "name": "Ruční poznámky na listu (variace / přepočty)",
+      "color": "green",
+      "ingredients": [
+        "Poznámka 1: 450 ml mléka, 3 vejce, 3 lžíce másla",
+        "Poznámka 2: 330 polohrubé mouky, 1,5 pdp, 3 lžíce krupice, sůl",
+        "Poznámka 0,6 / 0,4: 3 vejce, 300 g / 210 g polohrubé, špetka soli, 1 vanilkový cukr",
+        "Poznámka vpravo dole (jiný recept/chleba): 550 g hladké, 550 g žitné, droždí, 1,5 lžíce soli, kmín, 750 ml vody, ocet"
+      ],
+      "steps": []
+    }
+  ],
+  "source": "IMG_20261226_172559.jpg"
+}

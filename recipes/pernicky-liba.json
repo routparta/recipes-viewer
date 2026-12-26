@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "brown"
+    "color": "green"
   },
   "sections": [
     {
       "name": "1. den",
-      "color": "brown",
+      "color": "green",
       "ingredients": [
         "1/4 kg rozpuštěného medu",
         "10 dkg cukru",
@@ -23,7 +23,7 @@
     },
     {
       "name": "2. den",
-      "color": "brown",
+      "color": "green",
       "ingredients": [
         "1 lžička jedlé sody nebo amonia",
         "1 lžička rozemletého koření (zázvor, hřebíček, skořice, anýz, badyán)",

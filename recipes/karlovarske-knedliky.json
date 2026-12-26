@@ -1,0 +1,32 @@
+{
+  "title": "Karlovarské knedlíky",
+  "general": {
+    "category": "Přílohy",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "asi 20 minut (vaření)",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "400 g staršího bílého pečiva (housky)",
+        "250 ml čerstvého mléka (3,5 % tuku)",
+        "150 g másla",
+        "4 vejce M",
+        "sůl",
+        "muškátový oříšek",
+        "listová petržel"
+      ],
+      "steps": [
+        "Pečivo nakrájené na kostičky osolte, přidejte nasekanou listovou petržel, muškátový oříšek, přelijte vlažným mlékem a rozpuštěným máslem a promíchejte.",
+        "Přidejte žloutky a sníh z bílků a lehce zamíchejte. Těsto vložte na 5 minut do lednice.",
+        "Těsto naneste na potravinovou fólii, zabalte, po stranách utáhněte a poté ještě zabalte do alobalu.",
+        "Vložte do vroucí vody a vařte podle velikosti asi 20 minut. V polovině vaření knedlíky otočte. Podávejte nakrájené na plátky."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_174103.jpg"
+}

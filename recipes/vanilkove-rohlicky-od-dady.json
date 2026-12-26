@@ -1,0 +1,29 @@
+{
+  "title": "Vanilkové rohlíčky (od Dády)",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Těsto a pečení",
+      "color": "green",
+      "ingredients": [
+        "28 dkg hladké mouky (2x: 56 dkg)",
+        "21 dkg másla (2x: 42 dkg)",
+        "11 dkg cukru moučka (2x: 22 dkg)",
+        "11 dkg ořechů (2x: 22 dkg)",
+        "citronová kůra",
+        "cukr moučka + vanilkový cukr (na obalení)"
+      ],
+      "steps": [
+        "Z uvedených surovin vypracujeme těsto, tvarujeme rohlíčky.",
+        "Pečeme při 140–150 °C a ještě teplé obalujeme v cukru s vanilkovým cukrem."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173025.jpg"
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Křehké těsto na koláč",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "200 g hladké mouky (prosáté)",
+        "100 g másla",
+        "3 lžíce studeného mléka",
+        "špetka soli"
+      ],
+      "steps": [
+        "Do prosáté mouky nasekej máslo, přidej mléko a špetku soli.",
+        "Vypracuj do koule, zabal do folie a dej vychladit do lednice."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173352.jpg"
+}

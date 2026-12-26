@@ -1,0 +1,32 @@
+{
+  "title": "Vařená kaše",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "1/2 l mléka",
+        "2 vanilkové pudinky",
+        "2 vanilkové cukry",
+        "10 dkg másla",
+        "10 dkg cukru",
+        "1/4 kg másla (na utření)",
+        "15 dkg cukru (na utření)",
+        "rum (dle chuti)"
+      ],
+      "steps": [
+        "Na plotně uvařit mléko, pudinky, vanilkové cukry, 10 dkg másla a 10 dkg cukru.",
+        "Po vychladnutí vmíchat do pěny utřeného 1/4 kg másla a 15 dkg cukru.",
+        "Podle chuti přidat rum."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173044.jpg"
+}

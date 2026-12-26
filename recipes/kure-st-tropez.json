@@ -1,0 +1,32 @@
+{
+  "title": "Kuře St. Tropez",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "40 min (pečení)",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "kuře",
+        "olivový olej",
+        "sůl",
+        "pepř",
+        "nahrubo rozsekaný česnek",
+        "provensálské koření",
+        "rajčata",
+        "vypeckované olivy"
+      ],
+      "steps": [
+        "Kuře naporcuj na malé kousky, osol, opepři a vlož na pekáč vymaštěný olivovým olejem.",
+        "Posyp česnekem a provensálským kořením, do mezírek nacpi čtvrtky rajčat i se slupkou.",
+        "Peč v troubě 40 minut, těsně před koncem přisyp vypeckované olivy."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173424.jpg"
+}

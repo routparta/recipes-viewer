@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "brown"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Suroviny a příprava",
-      "color": "brown",
+      "color": "green",
       "ingredients": [
         "1 díl jater (1 kg)",
         "3 díly tučného masa (bůček, lalok apod., 3 kg)",
@@ -33,7 +33,7 @@
     },
     {
       "name": "Zavařování",
-      "color": "brown",
+      "color": "green",
       "ingredients": [],
       "steps": [
         "Naplnit sklenice – jen do půlky.",

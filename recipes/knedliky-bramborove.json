@@ -1,0 +1,29 @@
+{
+  "title": "Knedlíky bramborové",
+  "general": {
+    "category": "Přílohy",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "5–8 minut (vaření)",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Těsto a vaření",
+      "color": "green",
+      "ingredients": [
+        "1 kg brambor",
+        "25 dkg hrubé mouky",
+        "8 dkg krupice",
+        "1 vejce",
+        "1 lžička soli",
+        "mléko"
+      ],
+      "steps": [
+        "Tvaroh (pozn. v zápisu zřejmě překlep/poznámka 'Tvaroh vmícháme do mouky') vmícháme do mouky, v míse rozmačkáme brambory, přidáme krupici, sůl a vejce, s mlékem zaděláme měkké těsto.",
+        "Vaříme v proudu vody 5–8 minut."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_172803.jpg"
+}

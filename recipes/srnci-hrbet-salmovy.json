@@ -1,0 +1,35 @@
+{
+  "title": "Srnčí hřbet (slaný, v želatině)",
+  "general": {
+    "category": "Ostatní",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "20 dkg měkkého salámu",
+        "2 malé majolky",
+        "1 bílý jogurt",
+        "6 vařených vajec",
+        "sůl",
+        "pepř",
+        "vegeta",
+        "zelenina",
+        "3 lžíce želatiny",
+        "2 dcl vody",
+        "kečup (na pokapání)"
+      ],
+      "steps": [
+        "Želatinu nechat nabobtnat ve 2 dcl vody, pak nahřát (nevařit) a smíchat s připravenou směsí ze salámu, majolek, jogurtu, vajec, zeleniny a koření.",
+        "Dát do formy (srnčí hřbet) a nechat ztuhnout.",
+        "Před podáváním pokapat kečupem."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_172718.jpg"
+}

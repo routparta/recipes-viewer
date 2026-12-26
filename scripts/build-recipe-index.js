@@ -3,7 +3,7 @@ import path from "node:path";
 
 const rootDirectory = path.resolve(import.meta.dirname, "..");
 const recipeDirectory = path.join(rootDirectory, "recipes");
-const imageDirectory = path.join(rootDirectory, "recipe-images");
+const imageDirectory = path.join(rootDirectory, "img", "recipes");
 const recipeIndexPath = path.join(rootDirectory, "recipe-index.json");
 const supportedImageExtensions = new Set([".avif", ".gif", ".jpeg", ".jpg", ".png", ".webp"]);
 

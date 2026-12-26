@@ -1,0 +1,61 @@
+{
+  "title": "Nebe v hubě",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "green",
+      "ingredients": [
+        "500 g hladké mouky",
+        "200 g cukru",
+        "2 vejce",
+        "200 g másla",
+        "2 lžíce medu",
+        "2 lžičky sody",
+        "2 lžičky mléka"
+      ],
+      "steps": [
+        "Zaděláme těsto, rozdělíme na 2 poloviny a rozválíme na plechy.",
+        "Jednu placku ihned pečeme 10–15 min na 175 °C (horkovzdušná trouba s ventilátorem), na druhou placku naskládáme směs."
+      ]
+    },
+    {
+      "name": "Směs (ořechová)",
+      "color": "green",
+      "ingredients": [
+        "250–350 g nasekaných ořechů a mandlí",
+        "80 g cukru",
+        "120 g másla",
+        "3 lžíce medu"
+      ],
+      "steps": [
+        "Směs dáme na pánev a osmažíme dozlatova. Ještě teplou naneseme na druhou neupečenou placku.",
+        "Placku s ořechy pečeme rovněž 10–15 min na 175 °C (horkovzdušná trouba s ventilátorem)."
+      ]
+    },
+    {
+      "name": "Krém a dokončení",
+      "color": "green",
+      "ingredients": [
+        "3 dcl mléka",
+        "1 a 1/2 lžíce hladké mouky",
+        "1 a 1/2 lžíce Solamylu",
+        "100 g cukru (lze dát méně)",
+        "250 g másla",
+        "vanilkový cukr",
+        "rum (cca 1–1,5 dcl)"
+      ],
+      "steps": [
+        "Mléko, mouku, Solamyl a cukr uvařit a vychladit. Chladnou směs postupně přimíchat do 250 g másla s vanilkovým cukrem.",
+        "První upečenou a vychlazenou placku postříkáme rumem, necháme vsáknout, potřeme krémem, přiložíme druhým upečeným plátem s ořechy. Necháme uležet do druhého dne."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173102.jpg"
+}

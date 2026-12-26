@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "brown"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Krém",
-      "color": "brown",
+      "color": "green",
       "ingredients": [
         "1/2 másla",
         "20 dkg cukru",
@@ -25,7 +25,7 @@
     },
     {
       "name": "Piškot a dokončení",
-      "color": "brown",
+      "color": "green",
       "ingredients": [
         "6 vajec",
         "12 dkg cukru",

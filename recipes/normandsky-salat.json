@@ -1,0 +1,27 @@
+{
+  "title": "Normandský salát",
+  "general": {
+    "category": "Ostatní",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "camembert",
+        "smetana",
+        "salát",
+        "vlašské ořechy"
+      ],
+      "steps": [
+        "Ořež z camembertu tvrdou kůru a nakrájej ji na kousky.",
+        "Měkkou část rozpusť se smetanou na pánvi a přelij na rozebraný salát s kousky kůry a vlašskými ořechy. Posyp sýrovou krustičkou."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173416.jpg"
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Medovník (Olinka Hynková)",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "10 min (pečení)",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "green",
+      "ingredients": [
+        "260 g Hery",
+        "5 lžic medu",
+        "200 g cukru krupice",
+        "400 g hladké mouky",
+        "1 lžička sody",
+        "3 vejce"
+      ],
+      "steps": [
+        "V horké vodní lázni rozpustíme za stálého míchání tuk s medem a cukrem.",
+        "Poté postupně přidáváme mouku se sodou a vejce. Směs našleháme do řídkého těsta.",
+        "Na pečicím papíru z něj vytvoříme v tenké vrstvě 6 kol a pečeme v předehřáté troubě při 170 °C asi 10 minut.",
+        "Upečené plátky poklademe na sebe a okraje stejnoměrně odkrojíme podle talíře. (Lze dělat i řezy ze 3 dílů na plechy.)"
+      ]
+    },
+    {
+      "name": "Krém a dokončení",
+      "color": "green",
+      "ingredients": [
+        "300 g másla",
+        "1 slazené kondenzované mléko (v konzervě)"
+      ],
+      "steps": [
+        "Kondenzované mléko v konzervě vaříme 120 min ve vodní lázni, až zkaramelizuje.",
+        "Po vychladnutí šleháme s máslem do hladka.",
+        "Plátky potřeme krémem a navrstvíme na sebe do tvaru dortu. Odřezky těsta rozdrobíme v mixéru a posypeme jimi vrchní vrstvu korpusu."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173508.jpg"
+}

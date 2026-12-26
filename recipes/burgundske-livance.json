@@ -1,0 +1,28 @@
+{
+  "title": "Burgundské lívance",
+  "general": {
+    "category": "Přílohy",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "klasické lívancové těsto",
+        "stejné množství nastrouhaných vařených brambor",
+        "sůl",
+        "anglická slanina (na kostičky)",
+        "tuk na smažení"
+      ],
+      "steps": [
+        "Lívancové těsto smíchej se stejným množstvím nastrouhaných vařených brambor, osol a přidej na kostičky nakrájenou anglickou slaninu.",
+        "Smaž na tuku malé placičky. Podávej jako přílohu k masu a salátu."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173416.jpg"
+}

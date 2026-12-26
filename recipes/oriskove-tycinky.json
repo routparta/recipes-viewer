@@ -1,0 +1,29 @@
+{
+  "title": "Oříškové tyčinky",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "16 dkg cukru",
+        "28 dkg hladké mouky",
+        "24 dkg ořechů",
+        "24 dkg másla",
+        "kakao",
+        "krém (na slepení)",
+        "čokoláda (na polití)"
+      ],
+      "steps": [
+        "Na strojek dělat tyčinky, slepit krémem a polít čokoládou."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173004.jpg"
+}

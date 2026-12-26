@@ -1,0 +1,39 @@
+{
+  "title": "Houbová pikantní směs na topinky",
+  "general": {
+    "category": "Zavařování",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "cca 55 min (vaření + sterilizace)",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "1 kg hub",
+        "slaná voda (na povaření)",
+        "1,5 dcl oleje",
+        "1/4 kg cibule",
+        "1/2 kg nakrájených paprik",
+        "1/2 kg oloupaných rajčat",
+        "1 malý kečup",
+        "1 lžička kari",
+        "1 lžička grilovacího koření",
+        "1 lžička soli",
+        "1 lžička sladké papriky",
+        "1 lžička pálivé papriky",
+        "1 lžička vegety",
+        "3 stroužky česneku"
+      ],
+      "steps": [
+        "Houby nadrobno nakrájíme, 5 minut povaříme ve slané vodě a propláchneme studenou vodou (lze i pomlít na strojku na maso).",
+        "Na oleji zpěníme cibuli, přidáme papriky, rajčata, kečup, veškeré koření, sůl, vegetu a česnek.",
+        "Vše dusíme 1/2 hodiny, pak přidáme houby, promícháme a ještě chvilku provaříme.",
+        "Plníme do sklenic a sterilujeme 20 minut."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173607.jpg"
+}

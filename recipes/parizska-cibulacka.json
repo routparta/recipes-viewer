@@ -1,0 +1,30 @@
+{
+  "title": "Pařížská cibulačka",
+  "general": {
+    "category": "Polévky",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "olej",
+        "cibule",
+        "silný vývar",
+        "1 lžíce bílého vína",
+        "topinky z bagety",
+        "strouhaný sýr"
+      ],
+      "steps": [
+        "Na kolečka nakrájenou cibuli osmaž na oleji pěkně dohněda (nepřipálit).",
+        "Dej porci na dno zapékací misky, zalij silným vývarem a přidej lžíci bílého vína.",
+        "Navrch dej topinky z bagety, hustě zasyp strouhaným sýrem a prudce zapeč v troubě."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173424.jpg"
+}

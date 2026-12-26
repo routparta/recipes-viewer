@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "yellow"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Korpus",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "5 vajec",
         "10 dkg cukru",
@@ -23,7 +23,7 @@
     },
     {
       "name": "Náplň a dokončení",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "šlehačka",
         "1/2 vanilkového cukru",

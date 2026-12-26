@@ -1,0 +1,34 @@
+{
+  "title": "Domácí chleba",
+  "general": {
+    "category": "Pečivo",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "cca 40 min (pečení)",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "1 kg hladké mouky",
+        "600 ml vlažné vody",
+        "2 lžičky soli",
+        "2 lžíce kmínu",
+        "1 kostka droždí",
+        "2 lžíce oleje",
+        "kostka cukru (na kvásek)",
+        "vejce (na potření)",
+        "kmín (na posypání)"
+      ],
+      "steps": [
+        "Do vlažné vody dáme kostku cukru, rozdrolíme droždí a necháme nakynout.",
+        "Do mísy dáme mouku, sůl, kmín, přidáme olej a kvásek. Vypracujeme hladké těsto, přikryjeme utěrkou a necháme na teplém místě kynout asi 45 minut.",
+        "Vytvarujeme bochánek a necháme pod utěrkou ještě asi 30 minut kynout.",
+        "Troubu předehřejeme na 225 °C. Bochánek třikrát nařízneme, potřeme vejcem, posypeme kmínem a pečeme ve spodní části trouby 15 minut. Potom snížíme teplotu na 200 °C a dopékáme 25 minut."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_174308.jpg, IMG_20261226_174326.jpg"
+}

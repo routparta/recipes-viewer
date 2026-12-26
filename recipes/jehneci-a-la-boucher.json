@@ -1,0 +1,34 @@
+{
+  "title": "Jehněčí a la Boucher",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "cca 1 hod 15 min",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "jehněčí maso",
+        "mouka",
+        "sůl",
+        "pepř",
+        "olej",
+        "máslo",
+        "tymián",
+        "nahrubo nakrájený česnek",
+        "1 lžíce protlaku",
+        "šálek silného vývaru"
+      ],
+      "steps": [
+        "Naporcuj jehněčí na větší kousky, obal v mouce smíchané se solí a pepřem, prudce osmaž na oleji s máslem.",
+        "Vyrovnej do pekáče, posyp tymiánem a česnekem, přidej protlak, podlij vývarem a dus pod poklicí asi 45 minut.",
+        "Dej dopéct do rozpálené trouby na slabou půlhodinku."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173416.jpg"
+}

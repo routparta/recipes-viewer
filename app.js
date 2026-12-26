@@ -22,6 +22,18 @@ const siteTitle = "Kuchařka Aleny Urbanové";
 const recipes = [];
 const selectedRecipeIds = new Set();
 const recipeImageFiles = new Map();
+const defaultCategoryImages = {
+  "Dezerty": "dezerty.svg",
+  "Hlavní jídla": "hlavni-jidla.svg",
+  "Pečivo": "pecivo.svg",
+  "Polévky": "polevky.svg",
+  "Pomazánky": "pomazanky.svg",
+  "Nápoje": "napoje.svg",
+  "Přílohy": "prilohy.svg",
+  "Sladká jídla": "sladka-jidla.svg",
+  "Zavařování": "zavarovani.svg",
+  "Ostatní": "ostatni.svg",
+};
 const cookbookColors = {
   blue: "#edf2f8",
   brown: "#f5eee7",
@@ -78,25 +90,35 @@ function getRecipeImage(recipeId) {
   if (!fileName) return null;
   return {
     fileName,
-    url: new URL(`./recipe-images/${encodeURIComponent(fileName)}`, document.baseURI).href,
+    url: new URL(`./img/recipes/${encodeURIComponent(fileName)}`, document.baseURI).href,
   };
+}
+
+function getDefaultCategoryImage(category) {
+  const fileName = defaultCategoryImages[category] || defaultCategoryImages.Ostatní;
+  return new URL(`./img/default/${fileName}`, document.baseURI).href;
 }
 
 async function loadTileImage(element) {
   const { recipeId } = element.dataset;
   const image = getRecipeImage(recipeId);
-  if (!image) return;
+  const imageUrls = [
+    ...(image ? [image.url] : []),
+    getDefaultCategoryImage(element.dataset.category),
+  ];
 
-  try {
-    const img = document.createElement("img");
-    img.src = image.url;
-    img.alt = "";
-    img.loading = "lazy";
-    await img.decode();
-    if (!element.isConnected) return;
-    element.replaceChildren(img);
-  } catch (error) {
-    console.error(`Could not load image for recipe ${recipeId}:`, error);
+  for (const url of imageUrls) {
+    try {
+      const img = document.createElement("img");
+      img.src = url;
+      img.alt = "";
+      await img.decode();
+      if (!element.isConnected) return;
+      element.replaceChildren(img);
+      return;
+    } catch (error) {
+      console.error(`Could not load tile image for recipe ${recipeId} from ${url}:`, error);
+    }
   }
 }
 
@@ -160,7 +182,7 @@ function renderRecipes() {
     return `
       <article class="recipe-card">
         <a class="recipe-card-link" href="#recipe/${escapeHtml(encodeURIComponent(id))}" aria-label="Otevřít recept ${escapeHtml(data.title || id)}">
-          <span class="card-image" data-recipe-id="${escapeHtml(id)}"><span class="tile-placeholder">${escapeHtml(data.title || id)}</span></span>
+          <span class="card-image" data-recipe-id="${escapeHtml(id)}" data-category="${escapeHtml(data.general?.category || "Ostatní")}"><span class="tile-placeholder">${escapeHtml(data.title || id)}</span></span>
           <span class="card-content">
             <span class="card-category">${escapeHtml(data.general?.category || "Bez kategorie")}</span>
             <span class="card-title">${escapeHtml(data.title || id)}</span>

@@ -1,0 +1,52 @@
+{
+  "title": "Podrážka",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "green",
+      "ingredients": [
+        "3 obdélníkové dortové oplatky",
+        "6 bílků",
+        "25 dkg cukru",
+        "4 žloutky",
+        "20 dkg mletých ořechů",
+        "5 vrchovatých polévkových lžic strouhanky",
+        "1/2 balíčku prášku do pečiva"
+      ],
+      "steps": [
+        "Na plech si rozložíme dortové oplatky a na ně dáme těsto.",
+        "Ušleháme 6 bílků, do kterých zašleháme cukr, do toho zamícháme 4 žloutky, mleté ořechy, strouhanku a prášek do pečiva.",
+        "Upečeme a necháme vychladnout."
+      ]
+    },
+    {
+      "name": "Krém a dokončení",
+      "color": "green",
+      "ingredients": [
+        "2 dcl mléka",
+        "1 sáček vanilkového cukru",
+        "1 dcl uvařené silné kávy",
+        "1 pudingový prášek",
+        "15 dkg práškového cukru",
+        "1 máslo",
+        "2 žloutky",
+        "hrst sekaných ořechů (na posypání)",
+        "čokoládová poleva (na postříkání řezu)"
+      ],
+      "steps": [
+        "Uvaříme kašičku z mléka, vanilkového cukru, pudingového prášku a silné kávy.",
+        "Ušleháme máslo s cukrem a 2 žloutky a postupně zašleháme vychladlou kašičku.",
+        "Krém natřeme na vychladnutou placku, posypeme sekanými ořechy a postříkáme čokoládou.",
+        "Necháme v lednici ztuhnout a krájíme řezy."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173630.jpg"
+}

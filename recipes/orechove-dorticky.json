@@ -1,0 +1,26 @@
+{
+  "title": "Ořechové dortíčky",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny",
+      "color": "green",
+      "ingredients": [
+        "24 dkg mouky",
+        "16 dkg másla",
+        "8 dkg ořechů",
+        "8 dkg cukru",
+        "3 dkg kakaa",
+        "1 vanilkový sáček"
+      ],
+      "steps": []
+    }
+  ],
+  "source": "IMG_20261226_173004.jpg"
+}

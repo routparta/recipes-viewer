@@ -1,0 +1,35 @@
+{
+  "title": "Hrudky z ovesných vloček",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "8 dkg tuku",
+        "8 dkg cukru",
+        "1 vejce",
+        "1/2 lžičky prášku do pečiva",
+        "8 dkg vloček",
+        "10 dkg hladké mouky",
+        "5 dkg rozinek",
+        "vanilka",
+        "citronová kůra",
+        "rum",
+        "špetka skořice",
+        "nasekané ořechy",
+        "kandované ovoce"
+      ],
+      "steps": [
+        "Na pečicí papír tvoříme menší hrudky a pečeme ve středně vyhřáté troubě."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_174215.jpg"
+}

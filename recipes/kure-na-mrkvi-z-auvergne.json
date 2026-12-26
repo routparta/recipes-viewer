@@ -1,0 +1,32 @@
+{
+  "title": "Kuře na mrkvi z Auvergne",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "50 min",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "kuře",
+        "sůl",
+        "pepř",
+        "olej",
+        "plátky libové anglické slaniny",
+        "karotka",
+        "šálek vývaru",
+        "kuřecí jatýrka"
+      ],
+      "steps": [
+        "Kuře rozčtvrť, osol, opepři a opeč na oleji ze všech stran.",
+        "Dno pekáče pokryj plátky anglické slaniny, přidej vrstvu nakrájené karotky, na to porce kuřete, podlej vývarem a dus na mírném ohni 40 minut.",
+        "Před koncem sejmi poklici, přidej kuřecí jatýrka a dej na posledních 10 minut do rozpálené trouby."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173424.jpg"
+}

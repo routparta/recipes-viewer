@@ -1,0 +1,47 @@
+{
+  "title": "Medovníkové kuličky",
+  "general": {
+    "category": "Dezerty",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": "cca 10 min (pečení)",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "green",
+      "ingredients": [
+        "500 g hladké mouky",
+        "2 vejce",
+        "2 lžičky sody",
+        "60 g rozpuštěného másla",
+        "4 lžíce medu",
+        "200 g cukru moučka"
+      ],
+      "steps": [
+        "Rozpuštěné máslo přelijeme do větší misky, přidáme tekutý med (pokud je zcukernatělý, rozpustíme).",
+        "Přidáme cukr, vejce a mícháme, aby se ingredience spojily. Poté přidáme mouku smíchanou se sodou a vytvoříme těsto.",
+        "Těsto rozdělíme na poloviny a rozválíme na pečicím papíře 2 placky na 2 plechy.",
+        "Placky pečeme na 180 °C cca 10 minut. Poté necháme vychladnout na lince."
+      ]
+    },
+    {
+      "name": "Krém a dokončení",
+      "color": "green",
+      "ingredients": [
+        "1 plechovka (necelých 400 ml) karamelového kondenzovaného mléka",
+        "250 g změklého másla",
+        "vlašské ořechy (na obalování, volitelně)"
+      ],
+      "steps": [
+        "V misce smícháme karamelové kondenzované mléko v plechovce (již se nevaří) a změklé nebo nastrouhané máslo.",
+        "Vychladlé těsto nalámeme do mixéru a rozmixujeme na drobečky.",
+        "Dvě hrsti drobků dáme stranou na obalování, zbytek nasypeme do misky s krémem a pečlivě promícháme.",
+        "Přikryjeme potravinovou fólií a dáme na 1–2 hodiny do lednice.",
+        "Z připravené směsi tvarujeme kuličky, obalíme v drobcích (lze přidat i rozmixované vlašské ořechy) a dáváme do papírových košíčků."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173124.jpg"
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Šampaňská šunka",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "uzená krkovice",
+        "šampaňské"
+      ],
+      "steps": [
+        "Uzenou krkovici uvař a ještě horkou přelož do pekáčku a zalij do poloviny šampaňským.",
+        "Dej zapéct do rozpálené trouby, až se šampaňské vypaří."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173416.jpg"
+}

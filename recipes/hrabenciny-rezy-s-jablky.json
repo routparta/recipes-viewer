@@ -1,0 +1,45 @@
+{
+  "title": "Hraběnčiny řezy s jablky",
+  "general": {
+    "category": "Dezerty",
+    "portions": "6 porcí",
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Těsto",
+      "color": "green",
+      "ingredients": [
+        "200 g másla",
+        "4 ks žloutků",
+        "200 g cukru moučka",
+        "450 g polohrubé mouky",
+        "6 g kypřicího prášku do pečiva"
+      ],
+      "steps": [
+        "Žloutky utřeme s cukrem moučka, smícháme s polohrubou moukou, práškem do pečiva a změklým máslem/tukem.",
+        "Třetinu těsta dáme do mrazáku. Zbytek vyválíme na pečicím papíře na velký plech."
+      ]
+    },
+    {
+      "name": "Náplň a dokončení",
+      "color": "green",
+      "ingredients": [
+        "600 g jablek",
+        "50 g rozinek",
+        "4 ks bílků",
+        "100 g ořechů",
+        "200 g cukru krystal",
+        "1 lžička mleté skořice (dle chuti)"
+      ],
+      "steps": [
+        "Oloupaná jablka nakrájíme na malé kostky, rozložíme na těsto a posypeme skořicí, rozinkami a nasekanými ořechy.",
+        "Z bílků ušleháme sníh, zašleháme cukr a rozetřeme na jablka.",
+        "Navrch nastrouháme ztuhlé těsto z mrazáku. Pečeme při 180 °C, až povrch zrůžoví. Podáváme vychladlé."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_174431.jpg"
+}

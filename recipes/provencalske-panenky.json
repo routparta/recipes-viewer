@@ -1,0 +1,34 @@
+{
+  "title": "Provencálské panenky",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "vepřová panenka",
+        "sůl",
+        "1 bílý jogurt",
+        "1 vajíčko",
+        "1 lžička olivového oleje",
+        "1 lžíce dijonské hořčice",
+        "1 rozetřený stroužek česneku",
+        "provensálské koření",
+        "strouhanka",
+        "parmezán",
+        "olej (na smažení)"
+      ],
+      "steps": [
+        "Panenku nakrájej na centimetrové plátky, nenaklepávej, mírně posol a dej macerovat do marinády z jogurtu, vajíčka, oleje, hořčice, česneku, soli a provensálského koření.",
+        "Po hodině vyjmi, obal ve směsi strouhanky a parmezánu, uprav rukou do řízečků a usmaž v oleji."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173424.jpg"
+}

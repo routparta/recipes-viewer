@@ -1,0 +1,35 @@
+{
+  "title": "Houbový guláš (babička Přílpěcová)",
+  "general": {
+    "category": "Hlavní jídla",
+    "portions": null,
+    "difficulty": null,
+    "prep_time": null,
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Suroviny a postup",
+      "color": "green",
+      "ingredients": [
+        "sádlo",
+        "cibule",
+        "trochu slaniny nebo bůčku (může se vyndat)",
+        "paprika",
+        "houby",
+        "brambory",
+        "voda",
+        "maso",
+        "sůl",
+        "feferonka",
+        "mouka (na zahuštění)"
+      ],
+      "steps": [
+        "Na sádle orestovat cibuli, trochu slaniny nebo bůčku (lze vyndat), papriku, houby a brambory.",
+        "Zalít vodou, přidat maso, sůl a feferonku.",
+        "Zahustit moukou."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_172816.jpg"
+}

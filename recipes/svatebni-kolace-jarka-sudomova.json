@@ -1,0 +1,54 @@
+{
+  "title": "Svatební koláče (Jarka Sudomová)",
+  "general": {
+    "category": "Pečivo",
+    "portions": "asi 260 ks",
+    "difficulty": null,
+    "prep_time": "10–12 min (pečení)",
+    "color": "green"
+  },
+  "sections": [
+    {
+      "name": "Náplně a posypka",
+      "color": "green",
+      "ingredients": [
+        "náplně: tvaroh (2–3 kostky na 1 kg mouky), hrušky, povidla, mák",
+        "10 dkg másla (posypka)",
+        "15 dkg hladké mouky (posypka)",
+        "20 dkg moučkového cukru (posypka)",
+        "1–2 vejce + trochu mléka (na potření)",
+        "rozinky namočené v rumu",
+        "máslo a rum v poměru 1:1 (na maštění po upečení)",
+        "moučkový cukr s vanilkovým cukrem (na pocukrování)",
+        "sádlo (na vymazání plechů)"
+      ],
+      "steps": [
+        "Připravíme sladké náplně z tvarohu, hrušek, povidel nebo máku.",
+        "Na posypku smícháme máslo, hladkou mouku a moučkový cukr (nebo nastrouháme na struhadle)."
+      ]
+    },
+    {
+      "name": "Těsto (kvásek + majonéza)",
+      "color": "green",
+      "ingredients": [
+        "1 kg hladké mouky (nahřáté)",
+        "špetka soli",
+        "citrónová kůra",
+        "1,5 kostky droždí",
+        "lžíce cukru (cca 4 dkg)",
+        "asi 1/2 l vlažného mléka",
+        "6–8 žloutků",
+        "8 dkg moučkového cukru",
+        "400 g oleje"
+      ],
+      "steps": [
+        "Do důlku v mouce dáme droždí, cukr, zalijeme vlažným mlékem a uděláme kvásek.",
+        "Z žloutků, 8 dkg moučkového cukru a postupného přilévání 400 g oleje vyšleháme majonézu do zhoustnutí.",
+        "Do majonézy vysypeme mouku s kváskem, solí a citronovou kůrou, dobře promícháme. Po 10 minutách přemícháme a necháme asi 1 hodinu kynout.",
+        "Na pomoučený vál vykrajujeme malé koláčky (velikosti čajové lžičky), naplníme, zabalíme, namočíme v rozšlehaném vejci, v posypu a dáme na plech alespoň 10 minut kynout.",
+        "Pečeme při 180 °C asi 10–12 minut. Ještě teplé namastíme rozpuštěným máslem s rumem (1:1) a pocukrujeme."
+      ]
+    }
+  ],
+  "source": "IMG_20261226_173922.jpg"
+}

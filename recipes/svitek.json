@@ -5,12 +5,12 @@
     "portions": null,
     "difficulty": null,
     "prep_time": null,
-    "color": "yellow"
+    "color": "green"
   },
   "sections": [
     {
       "name": "Suroviny",
-      "color": "yellow",
+      "color": "green",
       "ingredients": [
         "5 vajec",
         "1/2 l mléka",
