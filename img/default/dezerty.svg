@@ -1,13 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
   <rect width="640" height="420" fill="#edf4e9"/>
-  <circle cx="520" cy="90" r="52" fill="#dce8d3"/>
-  <ellipse cx="320" cy="326" rx="190" ry="28" fill="#d5e2ce"/>
-  <path d="M206 282h232l-18 25H224z" fill="#fffefa" stroke="#526647" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M238 274c16-42 32-76 50-120 36 42 65 74 105 120z" fill="#e6c99c" stroke="#526647" stroke-width="8" stroke-linejoin="round"/>
-  <path d="m275 208 36 17 26-21 25 22 17-11 20 59H240z" fill="#f3dfbb"/>
-  <path d="M288 169c8-22 26-31 45-23 13-27 53-18 55 12 23 10 16 39-5 43-12 2-23-4-28-14-17 16-43 13-51-4-15 2-23-3-16-14z" fill="#fffefa" stroke="#526647" stroke-width="7" stroke-linejoin="round"/>
-  <circle cx="327" cy="153" r="8" fill="#71885f"/>
-  <circle cx="356" cy="162" r="8" fill="#71885f"/>
-  <path d="M285 251c5-18 18-21 26-5 8-16 21-13 25 5-1 16-25 27-25 27s-25-11-26-27z" fill="#71885f"/>
-  <path d="M179 319h282" stroke="#526647" stroke-width="8" stroke-linecap="round"/>
+  <defs>
+    <pattern id="poppy" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#62564d"/>
+      <circle cx="3" cy="4" r="1.5" fill="#302c29"/>
+      <circle cx="10" cy="10" r="1.5" fill="#302c29"/>
+    </pattern>
+    <pattern id="curd" width="22" height="22" patternUnits="userSpaceOnUse">
+      <rect width="22" height="22" fill="#f3e7d0"/>
+      <path d="M3 13c4-5 8-5 12 0" fill="none" stroke="#fffefa" stroke-width="3" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <ellipse cx="320" cy="356" rx="255" ry="17" fill="#d5e2ce"/>
+  <ellipse cx="320" cy="276" rx="270" ry="48" fill="#fffefa" stroke="#526647" stroke-width="8"/>
+  <path d="M77 155v30a148 78 0 0 0 296 0v-30z" fill="#c99d68" stroke="#526647" stroke-width="8" stroke-linejoin="round"/>
+  <ellipse cx="225" cy="155" rx="148" ry="78" fill="#dfbd87" stroke="#526647" stroke-width="7"/>
+  <path d="M225 155 225 103a120 52 0 0 0-120 52z" fill="url(#poppy)" stroke="#a8865c" stroke-width="4"/>
+  <path d="M225 155 345 155A120 52 0 0 0 225 103z" fill="url(#curd)" stroke="#a8865c" stroke-width="4"/>
+  <path d="M225 155 225 207a120 52 0 0 0 120-52z" fill="url(#poppy)" stroke="#a8865c" stroke-width="4"/>
+  <path d="M225 155 105 155a120 52 0 0 0 120 52z" fill="url(#curd)" stroke="#a8865c" stroke-width="4"/>
+  <ellipse cx="225" cy="155" rx="148" ry="78" fill="none" stroke="#526647" stroke-width="7"/>
+  <path d="M405 204c0-18 16-32 37-32h52c20 0 36 11 42 27l16 30c5 11 0 23-12 29l-42 20c-14 7-29 7-43 0l-37-19c-10-5-15-16-15-27z" fill="#d4aa72" stroke="#526647" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M409 201c2-16 17-29 37-29h48c18 0 33 10 40 26l-62 35z" fill="#f0dcb8"/>
+  <path d="M432 189c9-6 18-7 27-3m17-10c8-4 16-4 24 0m-53 34c8-5 16-6 23-3" fill="none" stroke="#fffefa" stroke-width="6" stroke-linecap="round"/>
 </svg>
