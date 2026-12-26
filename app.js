@@ -70,6 +70,7 @@ function recipeText(recipe) {
   return normalize([
     recipe.title,
     recipe.general?.category,
+    recipe.general?.author,
     recipe.general?.portions,
     recipe.general?.difficulty,
     recipe.general?.prep_time,
@@ -240,6 +241,7 @@ function renderRecipeDetail(id) {
 
   const general = recipe.general ?? {};
   const meta = [
+    general.author ? `Autor: ${general.author}` : "",
     general.category,
     general.portions ? `${general.portions} porcí` : "",
     general.difficulty,
@@ -290,6 +292,7 @@ function renderCookbookRecipe({ id, data }, image, index, startOnOddPage) {
   const recipe = data;
   const general = recipe.general ?? {};
   const meta = [
+    general.author ? `<strong>Autor:</strong> ${escapeHtml(general.author)}` : "",
     general.category ? `<strong>Kategorie:</strong> ${escapeHtml(general.category)}` : "",
     general.portions ? `<strong>Porce:</strong> ${escapeHtml(general.portions)}` : "",
     general.difficulty ? `<strong>Obtížnost:</strong> ${escapeHtml(general.difficulty)}` : "",

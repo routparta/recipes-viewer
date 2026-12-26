@@ -15,6 +15,9 @@ help panel describing search, PDF, and export features.
 ## Recipe and image files
 
 - Store recipes as `recipes/<id>.json`.
+- Store a known recipe author as `general.author`; omit it when the author is
+  unknown. The author is shown with the recipe's general information and is
+  included in search.
 - Store matching recipe images in `img/recipes/` using the recipe ID as the
   image filename (for example, `img/recipes/lisko-orechove-beze-s-mascarpone.jpg`).
 - Category fallback illustrations for recipe tiles are stored in `img/default/`.
