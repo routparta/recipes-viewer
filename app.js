@@ -42,6 +42,10 @@ const cookbookColors = {
   yellow: "#faf7e8",
 };
 let welcomeDismissed = false;
+let screenWakeLock = null;
+let screenWakeLockRequest = null;
+let screenWakeLockEnabled = false;
+let screenWakeLockRetryOnVisible = false;
 
 function cookbookColor(color) {
   return Object.hasOwn(cookbookColors, color) ? cookbookColors[color] : "#fffefa";
@@ -232,6 +236,7 @@ function selectVisibleRecipeCards() {
 }
 
 function renderRecipeDetail(id) {
+  stopScreenWakeLock();
   const recipe = recipes.find((item) => item.id === id)?.data;
   if (!recipe) {
     recipeDetail.innerHTML = '<h2 id="recipe-page-title">Recept nebyl nalezen</h2>';
@@ -266,6 +271,11 @@ function renderRecipeDetail(id) {
           <ol>${section.steps.map((step) => `<li>${escapeHtml(step)}</li>`).join("")}</ol>` : ""}
       </section>`).join("")}
     <div class="recipe-actions">
+        <label class="screen-wake-lock-option">
+          <input class="screen-wake-lock-checkbox" type="checkbox">
+          Zabránit zhasnutí displeje
+        </label>
+        <p class="screen-wake-lock-status" role="status" aria-live="polite"></p>
       <p class="recipe-action-status" role="status" aria-live="polite"></p>
       <button class="button button-pdf" type="button" data-recipe-pdf="${escapeHtml(id)}">Vytvořit PDF</button>
       <button class="button button-export" type="button" data-recipe-export="${escapeHtml(id)}">Exportovat recept</button>
@@ -733,9 +743,90 @@ function showRecipeActionStatus(message, isError = false) {
   actionStatus.classList.toggle("status-error", isError);
 }
 
+function showScreenWakeLockStatus(message, isError = false) {
+  const wakeLockStatus = recipeDetail.querySelector(".screen-wake-lock-status");
+  if (!wakeLockStatus) return;
+  wakeLockStatus.textContent = message;
+  wakeLockStatus.classList.toggle("status-error", isError);
+}
+
+function releaseScreenWakeLock() {
+  if (!screenWakeLock) return;
+  const lock = screenWakeLock;
+  screenWakeLock = null;
+  lock.release().catch((error) => {
+    console.error("Could not release screen wake lock:", error);
+  });
+}
+
+function stopScreenWakeLock() {
+  screenWakeLockEnabled = false;
+  screenWakeLockRetryOnVisible = false;
+  const checkbox = recipeDetail.querySelector(".screen-wake-lock-checkbox");
+  if (checkbox) checkbox.checked = false;
+  showScreenWakeLockStatus("");
+  releaseScreenWakeLock();
+}
+
+function failScreenWakeLock(message, error) {
+  if (error) console.error("Could not acquire screen wake lock:", error);
+  screenWakeLockEnabled = false;
+  const checkbox = recipeDetail.querySelector(".screen-wake-lock-checkbox");
+  if (checkbox) checkbox.checked = false;
+  showScreenWakeLockStatus(message, true);
+}
+
+async function requestScreenWakeLock() {
+  if (!screenWakeLockEnabled || recipePage.hidden || document.visibilityState !== "visible") return;
+  if (screenWakeLock && !screenWakeLock.released) return;
+  if (screenWakeLockRequest) return screenWakeLockRequest;
+  if (!("wakeLock" in navigator)) {
+    failScreenWakeLock("Tato funkce není v prohlížeči dostupná. Zkuste stránku otevřít přes HTTPS v jiném prohlížeči.");
+    return;
+  }
+
+  const request = (async () => {
+    try {
+      const lock = await navigator.wakeLock.request("screen");
+      if (!screenWakeLockEnabled || recipePage.hidden || document.visibilityState !== "visible") {
+        await lock.release();
+        return;
+      }
+      screenWakeLock = lock;
+      lock.addEventListener("release", () => {
+        if (screenWakeLock === lock) screenWakeLock = null;
+      });
+      showScreenWakeLockStatus("");
+    } catch (error) {
+      if (screenWakeLockEnabled) {
+        failScreenWakeLock("Zámku displeje se nepodařilo zabránit. Zkontrolujte HTTPS a oprávnění prohlížeče.", error);
+      }
+    }
+  })();
+  screenWakeLockRequest = request;
+  try {
+    await request;
+  } finally {
+    if (screenWakeLockRequest === request) {
+      screenWakeLockRequest = null;
+      const shouldRetry = screenWakeLockRetryOnVisible;
+      screenWakeLockRetryOnVisible = false;
+      if (
+        shouldRetry
+        && screenWakeLockEnabled
+        && !screenWakeLock
+        && document.visibilityState === "visible"
+      ) {
+        void requestScreenWakeLock();
+      }
+    }
+  }
+}
+
 function renderCurrentPage() {
   const recipeId = currentRecipeId();
   const showingRecipe = recipeId !== null;
+  if (!showingRecipe) stopScreenWakeLock();
   recipeListView.hidden = showingRecipe;
   recipePage.hidden = !showingRecipe;
   siteFooter.hidden = showingRecipe;
@@ -935,6 +1026,22 @@ recipeDetail.addEventListener("click", (event) => {
   if (pdfButton) createRecipePdf(pdfButton.dataset.recipePdf, pdfButton);
   const exportRecipeButton = event.target.closest("[data-recipe-export]");
   if (exportRecipeButton) exportSingleRecipe(exportRecipeButton.dataset.recipeExport, exportRecipeButton);
+});
+recipeDetail.addEventListener("change", (event) => {
+  if (!(event.target instanceof HTMLInputElement) || !event.target.matches(".screen-wake-lock-checkbox")) return;
+  screenWakeLockEnabled = event.target.checked;
+  showScreenWakeLockStatus("");
+  if (screenWakeLockEnabled) void requestScreenWakeLock();
+  else {
+    screenWakeLockRetryOnVisible = false;
+    releaseScreenWakeLock();
+  }
+});
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible" && screenWakeLockEnabled) {
+    if (screenWakeLockRequest) screenWakeLockRetryOnVisible = true;
+    else void requestScreenWakeLock();
+  }
 });
 window.addEventListener("popstate", handleHistoryChange);
 welcomeScreen.addEventListener("click", dismissWelcomeScreen);

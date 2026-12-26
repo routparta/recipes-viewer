@@ -379,6 +379,7 @@ h1, h2, h3 { font-family: "Playfair Display", serif; }
   padding-top: 20px;
   border-top: 1px solid var(--line);
 }
+.screen-wake-lock-option, .screen-wake-lock-status { display: none; }
 .recipe-action-status { flex-basis: 100%; margin: 0; color: var(--muted); font-size: .85rem; }
 .recipe-action-status:empty { display: none; }
 @media (max-width: 760px) {
@@ -386,6 +387,18 @@ h1, h2, h3 { font-family: "Playfair Display", serif; }
   .controls { grid-template-columns: 1fr; }
   .recipe-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
   .card-image { height: 175px; }
+  .screen-wake-lock-option {
+    display: flex;
+    flex-basis: 100%;
+    align-items: center;
+    gap: 9px;
+    color: var(--green);
+    font-size: .9rem;
+    cursor: pointer;
+  }
+  .screen-wake-lock-option input { width: 18px; height: 18px; margin: 0; accent-color: var(--green); }
+  .screen-wake-lock-status:not(:empty) { display: block; flex-basis: 100%; margin: 0; color: var(--muted); font-size: .85rem; }
+  .screen-wake-lock-status.status-error { color: #a34432; }
 }
 
 @media (max-width: 520px) {

@@ -11,6 +11,9 @@ page numbers. Individual recipe pages offer a PDF of that recipe without a
 cover or contents page, plus an archive containing only that recipe and its
 image when available. The question-mark button in the header opens a compact
 help panel describing search, PDF, and export features.
+On mobile recipe pages, the cooking-mode checkbox can keep the screen awake
+when the browser supports the Screen Wake Lock API and the site is served over
+HTTPS.
 
 ## Recipe and image files
 
