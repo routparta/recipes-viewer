@@ -24,13 +24,19 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Install build dependencies
+        run: npm ci
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
       - name: Generate recipe index
         run: npm run build-recipe-index
       - name: Assemble site
         run: |
           mkdir dist
-          cp index.html app.js styles.css recipe-index.json dist/
+          cp index.html app.js cookbook.js styles.css recipe-index.json dist/
           cp -R img recipes dist/
+      - name: Pre-render cookbook recipe pages
+        run: npm run build-cookbook-pages -- dist
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact

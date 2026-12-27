@@ -3,3 +3,5 @@ node_modules/
 service-account*.json
 dist/
 recipe-index.json
+cookbook-pages.json
+cookbook-pages/

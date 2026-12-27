@@ -28,14 +28,17 @@ HTTPS.
 - The welcome image is `img/title.jpg`.
 
 The browser cannot list files in a static directory, so `recipe-index.json`
-contains the recipe IDs and image filenames. The GitHub Pages workflow
-generates this file automatically during deployment; adding or removing a
+contains the recipe IDs and image filenames. The GitHub Pages workflow also
+pre-renders recipe pages for fast cookbook PDF generation. Adding or removing a
 recipe or image only requires pushing the changed files.
 
-To run the app locally, rebuild the index with Node.js 22 or later:
+To build the app locally, use Node.js 22 or later and install Chromium for
+Playwright:
 
 ```sh
-npm run build-recipe-index
+npm ci
+npx playwright install chromium
+npm run build
 ```
 
 ## Run and deploy

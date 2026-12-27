@@ -1,3 +1,5 @@
+import { renderCookbookDocument as renderCookbookTemplate } from "./cookbook.js";
+
 const recipeGrid = document.querySelector("#recipe-grid");
 const recipeListView = document.querySelector("#recipe-list-view");
 const recipePage = document.querySelector("#recipe-page");
@@ -22,6 +24,7 @@ const siteTitle = "Kuchařka Aleny Urbanové";
 const recipes = [];
 const selectedRecipeIds = new Set();
 const recipeImageFiles = new Map();
+const cookbookPageImages = new Map();
 const defaultCategoryImages = {
   "Dezerty": "dezerty.svg",
   "Hlavní jídla": "hlavni-jidla.svg",
@@ -34,22 +37,11 @@ const defaultCategoryImages = {
   "Zavařování": "zavarovani.svg",
   "Ostatní": "ostatni.svg",
 };
-const cookbookColors = {
-  blue: "#edf2f8",
-  brown: "#f5eee7",
-  green: "#edf4e9",
-  red: "#f7ece9",
-  yellow: "#faf7e8",
-};
 let welcomeDismissed = false;
 let screenWakeLock = null;
 let screenWakeLockRequest = null;
 let screenWakeLockEnabled = false;
 let screenWakeLockRetryOnVisible = false;
-
-function cookbookColor(color) {
-  return Object.hasOwn(cookbookColors, color) ? cookbookColors[color] : "#fffefa";
-}
 
 function escapeHtml(value = "") {
   return String(value).replace(/[&<>"']/g, (character) => ({
@@ -298,258 +290,6 @@ function sortCookbookRecipes(selectedRecipes, sortMode) {
   });
 }
 
-function renderCookbookRecipe({ id, data }, image, index, startOnOddPage) {
-  const recipe = data;
-  const general = recipe.general ?? {};
-  const meta = [
-    general.author ? `<strong>Autor:</strong> ${escapeHtml(general.author)}` : "",
-    general.category ? `<strong>Kategorie:</strong> ${escapeHtml(general.category)}` : "",
-    general.portions ? `<strong>Porce:</strong> ${escapeHtml(general.portions)}` : "",
-    general.difficulty ? `<strong>Obtížnost:</strong> ${escapeHtml(general.difficulty)}` : "",
-    general.prep_time ? `<strong>Doba přípravy:</strong> ${escapeHtml(general.prep_time)}` : "",
-  ].filter(Boolean);
-  const headerColor = cookbookColor(general.color);
-  const imageMarkup = image
-    ? `<img class="recipe-image" src="${escapeHtml(image.url)}" alt="">`
-    : "";
-
-  return `
-    <section class="recipe${startOnOddPage ? " recipe-start-right" : ""}">
-      <header class="recipe-heading" style="--section-background: ${headerColor}">
-        <div>
-          <h1 id="recipe-${index + 1}">${escapeHtml(recipe.title || id)}</h1>
-          ${meta.length ? `<p class="recipe-meta">${meta.join(" <span aria-hidden=\"true\">|</span> ")}</p>` : ""}
-        </div>
-        ${imageMarkup}
-      </header>
-      ${(recipe.sections ?? []).map((section, index) => {
-    const sectionColor = cookbookColor(section.color || general.color);
-    return `
-        <section class="recipe-section" style="--section-background: ${sectionColor}">
-          <h2>${escapeHtml(section.name || `Část ${index + 1}`)}</h2>
-          ${section.ingredients?.length ? `
-            <h3>Suroviny</h3>
-            <ul>${section.ingredients.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>` : ""}
-          ${section.steps?.length ? `
-            <h3>Postup</h3>
-            <ol>${section.steps.map((step) => `<li>${escapeHtml(step)}</li>`).join("")}</ol>` : ""}
-        </section>`;
-  }).join("")}
-    </section>`;
-}
-
-function renderCookbookContents(selectedRecipes, sortMode) {
-  if (sortMode === "alphabetical") {
-    return `
-      <ul class="contents-list">
-        ${selectedRecipes.map(({ id, data }, index) => `
-          <li>
-            <a href="#recipe-${index + 1}">${escapeHtml(data.title || id)}</a>
-            <span class="contents-page" data-target="#recipe-${index + 1}"></span>
-          </li>`).join("")}
-      </ul>`;
-  }
-
-  const categories = [];
-  selectedRecipes.forEach((recipe, index) => {
-    const category = recipe.data.general?.category || "Bez kategorie";
-    let group = categories.at(-1);
-    if (!group || group.name !== category) {
-      group = { name: category, recipes: [] };
-      categories.push(group);
-    }
-    group.recipes.push({ recipe, index });
-  });
-
-  return categories.map(({ name, recipes: categoryRecipes }) => `
-    <section class="contents-category">
-      <h2>${escapeHtml(name)}</h2>
-      <ul class="contents-list">
-        ${categoryRecipes.map(({ recipe, index }) => `
-          <li>
-            <a href="#recipe-${index + 1}">${escapeHtml(recipe.data.title || recipe.id)}</a>
-            <span class="contents-page" data-target="#recipe-${index + 1}"></span>
-          </li>`).join("")}
-      </ul>
-    </section>`).join("");
-}
-
-function renderCookbookDocument(
-  selectedRecipes,
-  images,
-  sortMode,
-  startOnOddPage,
-  coverImageUrl,
-  { includeCover = true, includeContents = true, numberPages = true } = {},
-) {
-  return `<!doctype html>
-    <html lang="cs">
-      <head>
-        <meta charset="utf-8">
-        <title>${escapeHtml(siteTitle)}</title>
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-        <style>
-          @page {
-            size: A4;
-            margin: 14mm 14mm 18mm;
-          }
-          @page :right {
-            @bottom-left { content: none; }
-            @bottom-right {
-              content: ${numberPages ? "counter(page)" : "none"};
-              color: #777168;
-              font-family: "DM Sans", Arial, sans-serif;
-              font-size: 9pt;
-            }
-          }
-          @page :left {
-            @bottom-left {
-              content: ${numberPages ? "counter(page)" : "none"};
-              color: #777168;
-              font-family: "DM Sans", Arial, sans-serif;
-              font-size: 9pt;
-            }
-            @bottom-right { content: none; }
-          }
-          @page :blank {
-            @bottom-left { content: none; }
-            @bottom-right { content: none; }
-          }
-          @page :first {
-            @bottom-left { content: none; }
-            @bottom-right { content: none; }
-          }
-          * { box-sizing: border-box; }
-          body {
-            margin: 0;
-            color: #171717;
-            font-family: "DM Sans", Arial, sans-serif;
-            font-size: 11pt;
-            line-height: 1.25;
-            -webkit-print-color-adjust: exact;
-            print-color-adjust: exact;
-          }
-          .cover {
-            display: grid;
-            width: 100%;
-            height: 265mm;
-            align-content: center;
-            justify-items: center;
-            gap: 12mm;
-            break-after: page;
-          }
-          .cover h1 {
-            margin: 0;
-            font-size: 40pt;
-            line-height: 1.1;
-            text-align: center;
-            text-transform: uppercase;
-          }
-          .cover-author {
-            margin: 0;
-            color: #b7794d;
-            font-family: "Playfair Display", Georgia, serif;
-            font-size: 33pt;
-            line-height: 1.1;
-            text-align: center;
-          }
-          .cover-image-frame {
-            padding: 3mm;
-            border: 1px solid #d6c6ab;
-            border-radius: 2mm;
-            background: #fffefa;
-          }
-          .cover-image {
-            display: block;
-            width: 145mm;
-            height: 97mm;
-            border-radius: 1mm;
-            object-fit: cover;
-          }
-          .recipe { break-before: ${includeCover ? "page" : "auto"}; }
-          .recipe-start-right { page-break-before: right; break-before: right; }
-          .recipe-heading, .recipe-section {
-            margin-bottom: 4mm;
-            padding: 5mm;
-            border: 1px solid #222;
-            border-radius: 4mm;
-            background: var(--section-background, #fffefa);
-          }
-          .recipe-heading {
-            display: flex;
-            align-items: flex-start;
-            justify-content: space-between;
-            gap: 6mm;
-          }
-          .recipe-heading > div { flex: 1; min-width: 0; }
-          h1, h2, h3 { font-family: "Playfair Display", Georgia, serif; }
-          h1 { margin: 0 0 5mm; font-size: 25pt; line-height: 1.12; }
-          h2 { margin: 0 0 1.5mm; font-size: 17pt; line-height: 1.2; }
-          h3 { margin: 2mm 0 .5mm; font-size: 12pt; line-height: 1.2; }
-          .recipe-meta { display: flex; flex-wrap: wrap; gap: 1mm 3mm; margin: 0; }
-          .recipe-meta span { color: #777; }
-          .recipe-image { width: 48mm; max-height: 38mm; border-radius: 3mm; object-fit: cover; }
-          .recipe-section { break-inside: avoid; }
-          ul, ol { margin: 0; padding-left: 6mm; }
-          .recipe-section ul, .recipe-section ol { line-height: 1.2; }
-          .recipe-section li { margin: 0; padding: 0 0 0 1mm; }
-          .table-of-contents h1 { margin-bottom: 8mm; }
-          .contents-category { margin-bottom: 6mm; break-inside: avoid; }
-          .contents-category h2 { margin-bottom: 2mm; }
-          .contents-list { list-style: none; padding: 0; }
-          .contents-list li {
-            display: flex;
-            align-items: baseline;
-            gap: 2mm;
-            margin-bottom: 1.5mm;
-          }
-          .contents-list a {
-            display: flex;
-            flex: 1;
-            align-items: baseline;
-            min-width: 0;
-            color: inherit;
-            text-decoration: underline;
-            text-decoration-color: #b7794d;
-            text-underline-offset: 1mm;
-          }
-          .contents-list a::after {
-            flex: 1;
-            margin: 0 2mm;
-            border-bottom: 1px dotted currentColor;
-            content: "";
-          }
-          .contents-page {
-            color: #625e57;
-            font-family: "DM Mono", monospace;
-          }
-          .contents-page::before { content: target-counter(attr(data-target), page); }
-        </style>
-      </head>
-      <body>
-        ${includeCover ? `<section class="cover">
-          <h1>Kuchařka</h1>
-          <div class="cover-image-frame">
-            <img class="cover-image" src="${escapeHtml(coverImageUrl)}" alt="">
-          </div>
-          <h2 class="cover-author">Aleny Urbanové</h2>
-        </section>` : ""}
-        ${includeContents ? `<section class="table-of-contents">
-          <h1>Obsah</h1>
-          ${renderCookbookContents(selectedRecipes, sortMode)}
-        </section>` : ""}
-        ${selectedRecipes.map((item, index) => renderCookbookRecipe(
-    item,
-    images[index],
-    index,
-    includeCover && startOnOddPage,
-  )).join("")}
-      </body>
-    </html>`;
-}
-
 function loadCookbookScript(targetWindow, src, errorMessage) {
   return new Promise((resolve, reject) => {
     const script = targetWindow.document.createElement("script");
@@ -558,6 +298,83 @@ function loadCookbookScript(targetWindow, src, errorMessage) {
     script.addEventListener("error", () => reject(new Error(errorMessage)), { once: true });
     targetWindow.document.head.append(script);
   });
+}
+
+async function loadPdfLibraries(targetWindow) {
+  await loadCookbookScript(
+    targetWindow,
+    "https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js",
+    "Could not load the PDF rendering library.",
+  );
+  await loadCookbookScript(
+    targetWindow,
+    "https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.2/jspdf.umd.min.js",
+    "Could not load the PDF download library.",
+  );
+}
+
+async function paginateCookbookDocument(targetWindow, selectedRecipes, options) {
+  const images = selectedRecipes.map(({ id }) => getRecipeImage(id));
+  targetWindow.document.open();
+  targetWindow.document.write(renderCookbookTemplate(
+    selectedRecipes,
+    images,
+    options.sortMode ?? "alphabetical",
+    options.startOnOddPage ?? false,
+    options.coverImageUrl ?? "",
+    options,
+  ));
+  targetWindow.document.close();
+  await Promise.all(Array.from(targetWindow.document.images, (image) => image.decode()));
+  await targetWindow.document.fonts.ready;
+  targetWindow.PagedConfig = { auto: false };
+  await loadCookbookScript(
+    targetWindow,
+    "https://unpkg.com/pagedjs@0.5.0/dist/paged.polyfill.js",
+    "Could not load the print pagination library.",
+  );
+  if (typeof targetWindow.PagedPolyfill?.preview !== "function") {
+    throw new Error("Print pagination library did not initialize.");
+  }
+  await targetWindow.PagedPolyfill.preview();
+}
+
+async function renderPdfPage(pdf, targetWindow, page, pageWidth, pageHeight) {
+  const canvas = await targetWindow.html2canvas(page, {
+    backgroundColor: "#ffffff",
+    scale: 1.5,
+    useCORS: true,
+  });
+  try {
+    const imageBlob = await new Promise((resolve, reject) => {
+      canvas.toBlob((blob) => {
+        if (blob) resolve(blob);
+        else reject(new Error("Could not encode a PDF page image."));
+      }, "image/jpeg", 0.85);
+    });
+    pdf.addImage(
+      new targetWindow.Uint8Array(await imageBlob.arrayBuffer()),
+      "JPEG",
+      0,
+      0,
+      pageWidth,
+      pageHeight,
+    );
+  } finally {
+    canvas.width = 0;
+    canvas.height = 0;
+  }
+}
+
+function triggerPdfDownload(pdf, fileName) {
+  const downloadUrl = URL.createObjectURL(pdf.output("blob"));
+  const downloadLink = document.createElement("a");
+  downloadLink.href = downloadUrl;
+  downloadLink.download = fileName;
+  document.body.append(downloadLink);
+  downloadLink.click();
+  downloadLink.remove();
+  window.setTimeout(() => URL.revokeObjectURL(downloadUrl), 60_000);
 }
 
 function createPdfFrame() {
@@ -651,16 +468,100 @@ async function downloadCookbookPdf(
     }
   }
 
-  const downloadWindow = window;
-  const downloadDocument = document;
-  const downloadUrl = URL.createObjectURL(pdf.output("blob"));
-  const downloadLink = downloadDocument.createElement("a");
-  downloadLink.href = downloadUrl;
-  downloadLink.download = fileName;
-  downloadDocument.body.append(downloadLink);
-  downloadLink.click();
-  downloadLink.remove();
-  downloadWindow.setTimeout(() => URL.revokeObjectURL(downloadUrl), 60_000);
+  triggerPdfDownload(pdf, fileName);
+}
+
+async function downloadPreparedCookbookPdf(targetWindow, selectedRecipes, options) {
+  const { document: cookbookDocument } = targetWindow;
+  const pages = Array.from(cookbookDocument.querySelectorAll(".pagedjs_page"));
+  if (pages.length === 0) throw new Error("Cookbook front matter did not produce any pages.");
+  if (typeof targetWindow.html2canvas !== "function") {
+    throw new Error("PDF rendering library did not initialize.");
+  }
+  const { jsPDF } = targetWindow.jspdf ?? {};
+  if (typeof jsPDF !== "function") throw new Error("PDF download library did not initialize.");
+
+  const pdf = new jsPDF({ orientation: "portrait", unit: "mm", format: "a4" });
+  const pageWidth = pdf.internal.pageSize.getWidth();
+  const pageHeight = pdf.internal.pageSize.getHeight();
+  const recipePageNumbers = new Map();
+  let pageCount = pages.length;
+  selectedRecipes.forEach(({ id }, index) => {
+    const recipePages = cookbookPageImages.get(id);
+    if (!recipePages?.length) throw new Error(`No pre-rendered pages found for recipe ${id}.`);
+    if (options.startOnOddPage && (pageCount + 1) % 2 === 0) pageCount++;
+    recipePageNumbers.set(`recipe-${index + 1}`, pageCount + 1);
+    pageCount += recipePages.length;
+  });
+
+  for (const [pageIndex, page] of pages.entries()) {
+    if (pageIndex > 0) pdf.addPage();
+    await renderPdfPage(pdf, targetWindow, page, pageWidth, pageHeight);
+  }
+
+  for (const [recipeIndex, { id }] of selectedRecipes.entries()) {
+    cookbookButton.textContent = `Skládám PDF (${recipeIndex + 1}/${selectedRecipes.length})…`;
+    const nextPageNumber = pdf.getNumberOfPages() + 1;
+    if (options.startOnOddPage && nextPageNumber % 2 === 0) pdf.addPage();
+
+    for (const fileName of cookbookPageImages.get(id)) {
+      const response = await fetch(new URL(fileName, document.baseURI));
+      if (!response.ok) {
+        throw new Error(`Could not load a pre-rendered page for recipe ${id} (${response.status}).`);
+      }
+      const imageData = new targetWindow.Uint8Array(await response.arrayBuffer());
+      pdf.addPage();
+      pdf.addImage(imageData, "JPEG", 0, 0, pageWidth, pageHeight);
+      if (options.numberPages !== false) {
+        const pageNumber = pdf.getNumberOfPages();
+        pdf.setTextColor(119, 113, 104);
+        pdf.setFontSize(9);
+        pdf.text(
+          String(pageNumber),
+          pageNumber % 2 === 1 ? pageWidth - 14 : 14,
+          pageHeight - 8,
+          { align: pageNumber % 2 === 1 ? "right" : "left" },
+        );
+      }
+    }
+  }
+
+  for (const [pageIndex, page] of pages.entries()) {
+    const pageBounds = page.getBoundingClientRect();
+    for (const link of page.querySelectorAll('.table-of-contents a[href^="#recipe-"]')) {
+      const targetId = link.getAttribute("href").slice(1);
+      const targetPageNumber = recipePageNumbers.get(targetId);
+      if (!targetPageNumber) throw new Error("A cookbook contents link has no recipe page.");
+      pdf.setPage(pageIndex + 1);
+      for (const bounds of link.getClientRects()) {
+        pdf.link(
+          (bounds.left - pageBounds.left) * pageWidth / pageBounds.width,
+          (bounds.top - pageBounds.top) * pageHeight / pageBounds.height,
+          bounds.width * pageWidth / pageBounds.width,
+          bounds.height * pageHeight / pageBounds.height,
+          { pageNumber: targetPageNumber },
+        );
+      }
+
+      const pageNumberElement = link.nextElementSibling;
+      if (!(pageNumberElement instanceof targetWindow.HTMLElement)) {
+        throw new Error("A cookbook contents entry has no page number element.");
+      }
+      if (options.numberPages !== false) {
+        const bounds = pageNumberElement.getBoundingClientRect();
+        pdf.setTextColor(98, 94, 87);
+        pdf.setFontSize(9);
+        pdf.text(
+          String(targetPageNumber),
+          (bounds.right - pageBounds.left) * pageWidth / pageBounds.width,
+          (bounds.bottom - pageBounds.top) * pageHeight / pageBounds.height,
+          { align: "right" },
+        );
+      }
+    }
+  }
+
+  triggerPdfDownload(pdf, options.fileName ?? "kucharka-aleny-urbanove.pdf");
 }
 
 async function createCookbookPdf() {
@@ -677,10 +578,11 @@ async function createCookbookPdf() {
   let frame;
   try {
     frame = createPdfFrame();
-    await renderAndDownloadPdf(frame.contentWindow, selectedRecipes, {
+    await renderAndDownloadPreparedCookbookPdf(frame.contentWindow, selectedRecipes, {
       sortMode,
       startOnOddPage,
       coverImageUrl: new URL("./img/title.jpg", document.baseURI).href,
+      includeRecipes: false,
     });
   } catch (error) {
     console.error("Could not create cookbook PDF:", error);
@@ -693,40 +595,15 @@ async function createCookbookPdf() {
 }
 
 async function renderAndDownloadPdf(printWindow, selectedRecipes, options) {
-  const images = selectedRecipes.map(({ id }) => getRecipeImage(id));
-  printWindow.document.open();
-  printWindow.document.write(renderCookbookDocument(
-    selectedRecipes,
-    images,
-    options.sortMode ?? "alphabetical",
-    options.startOnOddPage ?? false,
-    options.coverImageUrl ?? "",
-    options,
-  ));
-  printWindow.document.close();
-  await Promise.all(Array.from(printWindow.document.images, (image) => image.decode()));
-  await printWindow.document.fonts.ready;
-  printWindow.PagedConfig = { auto: false };
-  await loadCookbookScript(
-    printWindow,
-    "https://unpkg.com/pagedjs@0.5.0/dist/paged.polyfill.js",
-    "Could not load the print pagination library.",
-  );
-  if (typeof printWindow.PagedPolyfill?.preview !== "function") {
-    throw new Error("Print pagination library did not initialize.");
-  }
-  await printWindow.PagedPolyfill.preview();
-  await loadCookbookScript(
-    printWindow,
-    "https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js",
-    "Could not load the PDF rendering library.",
-  );
-  await loadCookbookScript(
-    printWindow,
-    "https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.2/jspdf.umd.min.js",
-    "Could not load the PDF download library.",
-  );
+  await paginateCookbookDocument(printWindow, selectedRecipes, options);
+  await loadPdfLibraries(printWindow);
   await downloadCookbookPdf(printWindow, options);
+}
+
+async function renderAndDownloadPreparedCookbookPdf(targetWindow, selectedRecipes, options) {
+  await paginateCookbookDocument(targetWindow, selectedRecipes, options);
+  await loadPdfLibraries(targetWindow);
+  await downloadPreparedCookbookPdf(targetWindow, selectedRecipes, options);
 }
 
 async function createRecipePdf(recipeId, button) {
@@ -926,6 +803,35 @@ async function loadRecipes() {
       throw new Error("Recipe index contains an invalid or duplicate recipe ID.");
     }
 
+    const cookbookPagesResponse = await fetch(new URL("./cookbook-pages.json", document.baseURI));
+    if (!cookbookPagesResponse.ok) {
+      throw new Error(`Could not load cookbook page index (${cookbookPagesResponse.status})`);
+    }
+    const cookbookPagesIndex = await cookbookPagesResponse.json();
+    if (
+      !cookbookPagesIndex
+      || cookbookPagesIndex.version !== 1
+      || !cookbookPagesIndex.recipes
+      || typeof cookbookPagesIndex.recipes !== "object"
+      || Array.isArray(cookbookPagesIndex.recipes)
+    ) {
+      throw new Error("Cookbook page index has an invalid format.");
+    }
+    const cookbookPageEntries = Object.entries(cookbookPagesIndex.recipes);
+    if (
+      cookbookPageEntries.length !== recipeIds.length
+      || cookbookPageEntries.some(([id, pageFiles]) => (
+        !recipeIds.includes(id)
+        || !Array.isArray(pageFiles)
+        || pageFiles.length === 0
+        || pageFiles.some((fileName) => !/^cookbook-pages\/\d+-\d+\.jpg$/.test(fileName))
+      ))
+    ) {
+      throw new Error("Cookbook page index contains invalid recipe page files.");
+    }
+    cookbookPageImages.clear();
+    cookbookPageEntries.forEach(([id, pageFiles]) => cookbookPageImages.set(id, pageFiles));
+
     const imageEntries = Object.entries(index.images);
     if (imageEntries.some(([id, fileName]) => (
       !isSafeFileName(id)
@@ -968,7 +874,7 @@ async function loadRecipes() {
     renderCurrentPage();
   } catch (error) {
     console.error("Could not load recipes:", error);
-    setStatus("Recepty se nepodařilo načíst. Zkontrolujte recipe-index.json a soubory v recipes/.", true);
+    setStatus("Recepty se nepodařilo načíst. Zkontrolujte recipe-index.json, cookbook-pages.json a soubory v recipes/.", true);
   }
 }
 

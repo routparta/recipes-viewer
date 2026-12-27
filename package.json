@@ -6,6 +6,11 @@
     "node": ">=22"
   },
   "scripts": {
-    "build-recipe-index": "node scripts/build-recipe-index.js"
+    "build": "npm run build-recipe-index && npm run build-cookbook-pages",
+    "build-recipe-index": "node scripts/build-recipe-index.js",
+    "build-cookbook-pages": "node scripts/build-cookbook-pages.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
   }
 }
