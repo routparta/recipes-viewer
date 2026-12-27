@@ -561,6 +561,26 @@ function loadCookbookScript(targetWindow, src, errorMessage) {
   });
 }
 
+function createPdfFrame() {
+  const frame = document.createElement("iframe");
+  frame.setAttribute("aria-hidden", "true");
+  frame.tabIndex = -1;
+  Object.assign(frame.style, {
+    position: "fixed",
+    left: "-10000px",
+    top: "0",
+    width: "210mm",
+    height: "297mm",
+    border: "0",
+  });
+  document.body.append(frame);
+  if (!frame.contentWindow) {
+    frame.remove();
+    throw new Error("Could not create the PDF rendering frame.");
+  }
+  return frame;
+}
+
 async function downloadCookbookPdf(
   targetWindow,
   { fileName = "kucharka-aleny-urbanove.pdf", numberPagesWhenMultiple = false } = {},
@@ -588,10 +608,23 @@ async function downloadCookbookPdf(
     if (pageIndex > 0) pdf.addPage();
     const canvas = await targetWindow.html2canvas(page, {
       backgroundColor: "#ffffff",
-      scale: 2,
+      scale: 1.5,
       useCORS: true,
     });
-    pdf.addImage(canvas.toDataURL("image/jpeg", 0.95), "JPEG", 0, 0, pageWidth, pageHeight);
+    const imageBlob = await new Promise((resolve, reject) => {
+      canvas.toBlob((blob) => {
+        if (blob) resolve(blob);
+        else reject(new Error("Could not encode a PDF page image."));
+      }, "image/jpeg", 0.85);
+    });
+    pdf.addImage(
+      new targetWindow.Uint8Array(await imageBlob.arrayBuffer()),
+      "JPEG",
+      0,
+      0,
+      pageWidth,
+      pageHeight,
+    );
     canvas.width = 0;
     canvas.height = 0;
     if (numberPagesWhenMultiple && pages.length > 1) {
@@ -619,8 +652,8 @@ async function downloadCookbookPdf(
     }
   }
 
-  const downloadWindow = targetWindow.opener ?? targetWindow;
-  const downloadDocument = downloadWindow.document;
+  const downloadWindow = window;
+  const downloadDocument = document;
   const downloadUrl = URL.createObjectURL(pdf.output("blob"));
   const downloadLink = downloadDocument.createElement("a");
   downloadLink.href = downloadUrl;
@@ -642,26 +675,19 @@ async function createCookbookPdf() {
 
   cookbookButton.disabled = true;
   cookbookButton.textContent = "Vytvářím PDF…";
-  const printWindow = window.open("", "_blank");
-  if (!printWindow) {
-    setStatus("Pro vytvoření PDF povolte v prohlížeči vyskakovací okna.", true);
-    cookbookButton.disabled = selectedRecipeIds.size === 0;
-    cookbookButton.textContent = `Vytvořit PDF (${selectedRecipeIds.size})`;
-    return;
-  }
-
+  let frame;
   try {
-    await renderAndDownloadPdf(printWindow, selectedRecipes, {
+    frame = createPdfFrame();
+    await renderAndDownloadPdf(frame.contentWindow, selectedRecipes, {
       sortMode,
       startOnOddPage,
       coverImageUrl: new URL("./img/title.jpg", document.baseURI).href,
     });
-    printWindow.close();
   } catch (error) {
     console.error("Could not create cookbook PDF:", error);
-    printWindow.close();
     setStatus("PDF se nepodařilo vytvořit. Zkontrolujte připojení a zkuste to znovu.", true);
   } finally {
+    frame?.remove();
     cookbookButton.disabled = selectedRecipeIds.size === 0;
     cookbookButton.textContent = `Vytvořit PDF (${selectedRecipeIds.size})`;
   }
@@ -709,28 +735,21 @@ async function createRecipePdf(recipeId, button) {
   if (!recipe) return;
   button.disabled = true;
   button.textContent = "Vytvářím PDF…";
-  const printWindow = window.open("", "_blank");
-  if (!printWindow) {
-    showRecipeActionStatus("Pro vytvoření PDF povolte v prohlížeči vyskakovací okna.", true);
-    button.disabled = false;
-    button.textContent = "Vytvořit PDF";
-    return;
-  }
-
+  let frame;
   try {
-    await renderAndDownloadPdf(printWindow, [recipe], {
+    frame = createPdfFrame();
+    await renderAndDownloadPdf(frame.contentWindow, [recipe], {
       fileName: `recept-${recipeId}.pdf`,
       includeCover: false,
       includeContents: false,
       numberPages: false,
       numberPagesWhenMultiple: true,
     });
-    printWindow.close();
   } catch (error) {
     console.error("Could not create recipe PDF:", error);
-    printWindow.close();
     showRecipeActionStatus("PDF se nepodařilo vytvořit. Zkontrolujte připojení a zkuste to znovu.", true);
   } finally {
+    frame?.remove();
     button.disabled = false;
     button.textContent = "Vytvořit PDF";
   }
