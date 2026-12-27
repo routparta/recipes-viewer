@@ -495,7 +495,6 @@ function renderCookbookDocument(
           ul, ol { margin: 0; padding-left: 6mm; }
           .recipe-section ul, .recipe-section ol { line-height: 1.2; }
           .recipe-section li { margin: 0; padding: 0 0 0 1mm; }
-          .table-of-contents { break-before: page; }
           .table-of-contents h1 { margin-bottom: 8mm; }
           .contents-category { margin-bottom: 6mm; break-inside: avoid; }
           .contents-category h2 { margin-bottom: 2mm; }
@@ -537,16 +536,16 @@ function renderCookbookDocument(
           </div>
           <h2 class="cover-author">Aleny Urbanové</h2>
         </section>` : ""}
+        ${includeContents ? `<section class="table-of-contents">
+          <h1>Obsah</h1>
+          ${renderCookbookContents(selectedRecipes, sortMode)}
+        </section>` : ""}
         ${selectedRecipes.map((item, index) => renderCookbookRecipe(
     item,
     images[index],
     index,
     includeCover && startOnOddPage,
   )).join("")}
-        ${includeContents ? `<section class="table-of-contents">
-          <h1>Obsah</h1>
-          ${renderCookbookContents(selectedRecipes, sortMode)}
-        </section>` : ""}
       </body>
     </html>`;
 }
